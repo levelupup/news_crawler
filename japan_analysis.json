@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29 03:15:11",
+  "generated": "2026-11-29 07:15:11",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,40 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 37,
-  "events": 14,
+  "input_titles": 49,
+  "events": 16,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 7.4,
-    "stage2_name_score": 26.5,
-    "total": 33.9
+    "stage1_cluster": 9.7,
+    "stage2_name_score": 33.9,
+    "total": 43.6
   },
   "stories": [
     {
-      "event": "Resonac先進封裝絕緣膜量產",
-      "score": 72,
-      "reason": "關鍵先進封裝材料量產，提升供應鏈自主性",
-      "tags": [
-        "半導體材料",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 05:01:11",
-      "titles": [
-        "先端半導体パッケージ用途で先駆け…レゾナック、「感光性絶縁フィルム」来年めど量産"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/50931"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "DRAM短缺2027年將更嚴峻",
-      "score": 65,
-      "reason": "全球記憶體供需預測，影響下游採購策略",
+      "event": "DRAM供不應求至2027年",
+      "score": 80,
+      "reason": "全球記憶體供需預測，直接影響日本裝置與材料訂單",
       "tags": [
         "記憶體",
         "供應鏈"
@@ -62,12 +41,36 @@
       ]
     },
     {
-      "event": "三菱電機協作AI資料中心冷卻",
-      "score": 58,
-      "reason": "AI基礎設施關鍵散熱技術，具產業應用價值",
+      "event": "Resonac量產感光性絕緣膜",
+      "score": 75,
+      "reason": "鎧俠供應鏈關鍵材料量產，具產業指標意義",
       "tags": [
-        "AI算力",
-        "電子零組件"
+        "半導體材料",
+        "擴產投資"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-11-29 05:01:11",
+      "titles": [
+        "先端半導体パッケージ用途で先駆け…レゾナック、「感光性絶縁フィルム」来年めど量産",
+        "島津製作所が半導体装置向け「分子ポンプ」増強、三条工場メッキ2.5倍"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/50931",
+        "https://newswitch.jp/p/50933"
+      ],
+      "sources": [
+        "newswitch",
+        "newswitch"
+      ]
+    },
+    {
+      "event": "三菱電機協推AI液冷技術",
+      "score": 65,
+      "reason": "AI伺服器散熱關鍵技術，影響資料中心建置成本",
+      "tags": [
+        "電子零組件",
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
@@ -83,51 +86,51 @@
       ]
     },
     {
-      "event": "三菱材料促進鎢資源迴圈",
-      "score": 55,
-      "reason": "關鍵半導體材料供應穩定性提升",
+      "event": "功率半導體需求隨EV激增",
+      "score": 65,
+      "reason": "確認功率半導體在電動車中之核心地位與成長潛力",
       "tags": [
-        "半導體材料",
-        "供應鏈"
+        "車用電子",
+        "半導體"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-28 13:31:11",
+      "max_crawled_at": "2026-11-29 04:01:11",
       "titles": [
-        "調達難の「タングステン」、三菱マテリアルが循環促進"
+        "パワー半導体はEVの中で何してる？ 搭載数1500超でガソリン車の3倍 5:00"
       ],
       "urls": [
-        "https://newswitch.jp/p/50917"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "三菱商事自烏茲別克採購鎢",
-      "score": 52,
-      "reason": "關鍵礦物來源多元化，強化資源安全",
-      "tags": [
-        "半導體材料",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 16:31:11",
-      "titles": [
-        "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点 17:15"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUA0508S0V01C26A1000000/"
+        "https://www.nikkei.com/article/DGXZQOUC237IL0T21C26A0000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
+      "event": "AMADA協日立推AI工廠自動化",
+      "score": 60,
+      "reason": "實體AI應用於製造現場，提升生產力之關鍵趨勢",
+      "tags": [
+        "機器人",
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-29 05:01:11",
+      "titles": [
+        "自律型AI実装で工場高度化、アマダと日立製作所が協業"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/50938"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
       "event": "日本政府擬定資料中心指南",
-      "score": 50,
-      "reason": "影響資料中心建設規範與能源效率標準",
+      "score": 55,
+      "reason": "基礎設施建設規範，影響電力與土地資源分配",
       "tags": [
         "電子政策",
         "AI算力"
@@ -146,30 +149,72 @@
       ]
     },
     {
-      "event": "豐田電裝展示工廠自動化技術",
-      "score": 48,
-      "reason": "車廠展示自動化技術，反映製造業轉型趨勢",
+      "event": "三菱金屬促進鎢迴圈利用",
+      "score": 55,
+      "reason": "關鍵材料回收技術，強化供應鏈韌性與永續性",
       "tags": [
-        "機器人",
-        "車用電子"
+        "半導體材料",
+        "擴產投資"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-28 10:00:13",
+      "max_crawled_at": "2026-11-28 13:31:11",
       "titles": [
-        "「からくり」で工場カイゼン トヨタやデンソー、展示会で生産性競う 11:00"
+        "調達難の「タングステン」、三菱マテリアルが循環促進"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOFD246VG0U6A121C2000000/"
+        "https://newswitch.jp/p/50917"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "日本放寬AI視覺檢查法規",
+      "score": 50,
+      "reason": "監管鬆綁有利於AI檢測裝置在製造業之普及應用",
+      "tags": [
+        "電子政策",
+        "半導體設備"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-28 07:01:11",
+      "titles": [
+        "政府が目視や検査のAI代替へ規制見直し「5原則」を提示"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2611/27/news095.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "三菱商事中亞採購鎢礦",
+      "score": 50,
+      "reason": "關鍵半導體材料鎢之供應鏈多元化，降低地緣風險",
+      "tags": [
+        "半導體材料",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-28 16:31:11",
+      "titles": [
+        "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点 17:15"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUA0508S0V01C26A1000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "NVIDIA晶片涉中國資料中心爭議",
+      "event": "NVIDIA晶片流入中國資料中心",
       "score": 45,
-      "reason": "涉及美國出口管制與日本供應鏈合規風險",
+      "reason": "涉及出口管制與供應鏈合規，影響日本設備商",
       "tags": [
         "半導體",
         "供應鏈"
@@ -188,9 +233,9 @@
       ]
     },
     {
-      "event": "安立光測量系統獲臺灣MSS採用",
-      "score": 42,
-      "reason": "日本測試設備打入臺灣矽光產業鏈",
+      "event": "安立光測量系統獲臺灣採用",
+      "score": 40,
+      "reason": "矽光子測試設備訂單，反映先進封裝需求增長",
       "tags": [
         "半導體設備",
         "供應鏈"
@@ -209,30 +254,9 @@
       ]
     },
     {
-      "event": "日本放寬AI視覺檢查監管",
+      "event": "NEC招募防衛AI研究夥伴",
       "score": 40,
-      "reason": "法規鬆綁有利自動化裝置與軟體匯入",
-      "tags": [
-        "電子政策",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 07:01:11",
-      "titles": [
-        "政府が目視や検査のAI代替へ規制見直し「5原則」を提示"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2611/27/news095.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "NEC招募國防新興企業合作",
-      "score": 35,
-      "reason": "國防電子領域合作，具戰略意義但規模有限",
+      "reason": "防衛領域電子技術開發，具戰略意義但規模尚不明",
       "tags": [
         "防衛宇宙",
         "電子政策"
@@ -251,9 +275,30 @@
       ]
     },
     {
-      "event": "堀場發售小型拉曼光譜儀",
+      "event": "豐田展示會推工廠改善技術",
+      "score": 35,
+      "reason": "製造現場自動化技術展示，屬產業應用推廣性質",
+      "tags": [
+        "機器人",
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-28 10:00:13",
+      "titles": [
+        "「からくり」で工場カイゼン トヨタやデンソー、展示会で生産性競う 11:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOFD246VG0U6A121C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "堀場發售小型拉曼分光儀",
       "score": 30,
-      "reason": "新產品發布，針對特定檢測市場",
+      "reason": "新產品發表，屬單一產品線更新，影響範圍有限",
       "tags": [
         "半導體設備",
         "電子零組件"
@@ -272,11 +317,11 @@
       ]
     },
     {
-      "event": "NIKKEI舉辦半導體展望論壇",
-      "score": 10,
-      "reason": "媒體活動，無實質產業影響或投資承諾",
+      "event": "NIKKEI發布半導體展望報告",
+      "score": 20,
+      "reason": "媒體觀點與預測，非具體產業事件或政策變動",
       "tags": [
-        "電子政策"
+        "半導體"
       ],
       "coherent": true,
       "size": 1,
@@ -292,11 +337,11 @@
       ]
     },
     {
-      "event": "埼玉電池主題學術演講活動",
-      "score": 5,
-      "reason": "學術交流活動，無具體商業或技術突破",
+      "event": "埼玉企業家協會舉辦電池主題演講",
+      "score": 3,
+      "reason": "業界協會舉辦學術演講，非產業重大事件。",
       "tags": [
-        "電池"
+        "電子政策"
       ],
       "coherent": true,
       "size": 1,
