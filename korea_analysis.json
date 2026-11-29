@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28 21:15:11",
+  "generated": "2026-11-29 09:15:11",
   "window_days": 2,
   "sources": [
     "businesskorea",
@@ -9,376 +9,154 @@
     "yonhap",
     "zdkorea"
   ],
-  "input_titles": 307,
-  "events": 47,
+  "input_titles": 75,
+  "events": 13,
   "timings_seconds": {
-    "stage1_cluster": 13.7,
-    "stage2_name_score": 135.8,
-    "total": 149.5
+    "stage1_cluster": 10.4,
+    "stage2_name_score": 38.3,
+    "total": 48.7
   },
   "stories": [
     {
-      "event": "美國擬對韓國半導體等加徵關稅",
-      "score": 92,
-      "reason": "潛在關稅直接衝擊韓國半導體出口，屬重大貿易政策風險。",
+      "event": "美確認輝達GB300違規運往中國",
+      "score": 85,
+      "reason": "出口管制執法影響全球AI晶片供應鏈與韓國HBM需求。",
       "tags": [
-        "電子政策",
+        "半導體",
         "供應鏈"
       ],
       "coherent": false,
-      "size": 5,
-      "max_crawled_at": "2026-11-28 05:31:11",
+      "size": 4,
+      "max_crawled_at": "2026-11-29 09:01:11",
       "titles": [
-        "관세 앞세워 반도체 공장 유치 나선 美…국내 반도체 업계도 촉각",
-        "美는 왜 한국 자동차·반도체·석유화학을 지목했나 [15% 방어전②]",
-        "\"반도체는 美 수요 대응, 석화는 공급과잉 해소\"…정부, 美관세 대응 논리 짠다",
-        "수출 1조 달러 '가격 효과'에 기댔다…산업硏 \"비반도체 물량 늘려야\"",
-        "트럼프, 내달 4일 TSMC 美 신규 공장 착공식 참석…반도체 투자 부각"
+        "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+        "\"엔비디아 블랙웰 中 반입 확인…앨리스 황 연계 시설\"",
+        "WSJ \"美정보당국, 젠슨 황 불륜 상대 간첩 증거 찾지 못해\"",
+        "中암시장서 엔비디아 'B300' 서버값 5배 폭등…대당 40억원 돌파"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003885969",
-        "https://www.newsis.com/view/NISX20261126_0003885096",
-        "https://www.newsis.com/view/NISX20261126_0003884269",
-        "https://www.newsis.com/view/NISX20261127_0003885504",
-        "https://www.newsis.com/view/NISX20261127_0003885402"
+        "https://zdnet.co.kr/view/?no=20261129025205",
+        "https://www.newsis.com/view/NISX20261128_0003886949",
+        "https://zdnet.co.kr/view/?no=20261128130441",
+        "https://zdnet.co.kr/view/?no=20261128113257"
       ],
       "sources": [
+        "zdkorea",
         "newsis",
-        "newsis",
-        "newsis",
-        "newsis",
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "湖南半導體園區12月進駐簽約",
+      "score": 75,
+      "reason": "韓國半導體產業版圖擴張，供應鏈本土化關鍵一步。",
+      "tags": [
+        "擴產投資",
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-29 08:31:11",
+      "titles": [
+        "'호남 반도체 본궤도' 12월초 산단 입주협약…소부장도 담나"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261127_0003886673"
+      ],
+      "sources": [
         "newsis"
       ]
     },
     {
-      "event": "美參院擬延長半導體投資稅收抵免",
-      "score": 85,
-      "reason": "美國關鍵半導體補貼法案延期，影響全球供應鏈成本結構。",
-      "tags": [
-        "電子政策",
-        "擴產投資"
-      ],
-      "coherent": false,
-      "size": 3,
-      "max_crawled_at": "2026-11-27 19:01:11",
-      "titles": [
-        "Samsung’s Lee Presses Musk for More in Memory Chip Supply Talks",
-        "U.S. Senate Moves to Extend Semiconductor Investment Tax Credit",
-        "Taiwan Gains Ground In Automotive DRAM"
-      ],
-      "urls": [
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282349",
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282410",
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282407"
-      ],
-      "sources": [
-        "businesskorea",
-        "businesskorea",
-        "businesskorea"
-      ]
-    },
-    {
-      "event": "GS東海啟動1.2GW AI資料中心專案",
-      "score": 75,
-      "reason": "韓國首個GW級AI資料中心開工，標誌基礎設施建設里程碑。",
-      "tags": [
-        "AI算力",
-        "擴產投資"
-      ],
-      "coherent": false,
-      "size": 4,
-      "max_crawled_at": "2026-11-28 14:31:11",
-      "titles": [
-        "GS 동해 AI데이터센터 첫삽...메가프로젝트 첫 GW급 착공",
-        "'1단계만 15조·최대 120조'…허태수號 GS그룹, 동해 1.2GW AI데이터센터 첫 삽",
-        "李대통령 \"동해 AI데이터센터, 글로벌 기업 투자 이끄는 마중물”",
-        "LG CNS, 데이터센터 국내 최초 안전대상 수상…해외 공략도 가속"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261128143956",
-        "https://www.newsis.com/view/NISX20261127_0003886621",
-        "https://zdnet.co.kr/view/?no=20261128144348",
-        "https://zdnet.co.kr/view/?no=20261127111238"
-      ],
-      "sources": [
-        "zdkorea",
-        "newsis",
-        "zdkorea",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "三星SDI獲ESS大標，韓電能瓜分",
+      "event": "GS東海1.2GW AI資料中心動工",
       "score": 70,
-      "reason": "大型ESS訂單確認，影響韓國電池廠產能利用率與營收。",
+      "reason": "兆元級基礎設施投資，確立韓國AI硬體競爭力。",
       "tags": [
-        "電池",
-        "擴產投資"
-      ],
-      "coherent": false,
-      "size": 5,
-      "max_crawled_at": "2026-11-27 16:31:11",
-      "titles": [
-        "삼성SDI, '정부 ESS 3차전' 63% 수주…SK온 37% 확보",
-        "2조원 ESS 물량 양분…삼성SDI·SK온, 국내 공장 가동 탄력",
-        "SK온, 3차 ESS 중앙계약시장서 443㎿ 확보…\"전체 37% 차지\"",
-        "Samsung SDI Wins Majority of 2 Trillion Won ESS Tender",
-        "LFP 힘주는 K양극재, ESS 이어 전기차 수주 경쟁 임박"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261126190726",
-        "https://zdnet.co.kr/view/?no=20261127160222",
-        "https://www.newsis.com/view/NISX20261127_0003885718",
-        "https://www.thelec.net/news/articleView.html?idxno=15979",
-        "https://zdnet.co.kr/view/?no=20261126173017"
-      ],
-      "sources": [
-        "zdkorea",
-        "zdkorea",
-        "newsis",
-        "thelec",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "韓國擬定 AI 機器人學習資料國家標準",
-      "score": 65,
-      "reason": "政府制定資料標準，影響AI產業基礎設施規範。",
-      "tags": [
-        "電子政策",
+        "擴產投資",
         "AI算力"
       ],
       "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-11-27 16:31:11",
+      "size": 4,
+      "max_crawled_at": "2026-11-29 07:31:11",
       "titles": [
-        "AI 로봇 학습 데이터 국가표준 만든다…내년 상반기 제정",
-        "로봇·피지컬 AI 입법 속도 내는데…안전·책임 기준 '제각각'"
+        "허태수 \"해돋이 넘어 AI 미래 보는 명소로\"…GS 동해 데이터센터 착공",
+        "'1단계만 15조·최대 120조'…허태수號 GS그룹, 동해 1.2GW AI데이터센터 첫 삽",
+        "GS 동해 AI데이터센터 첫삽...메가프로젝트 첫 GW급 착공",
+        "李대통령 \"동해 AI데이터센터, 글로벌 기업 투자 이끄는 마중물”"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261126_0003885039",
-        "https://zdnet.co.kr/view/?no=20261127164348"
+        "https://zdnet.co.kr/view/?no=20261129002157",
+        "https://www.newsis.com/view/NISX20261127_0003886621",
+        "https://zdnet.co.kr/view/?no=20261128143956",
+        "https://zdnet.co.kr/view/?no=20261128144348"
       ],
       "sources": [
+        "zdkorea",
         "newsis",
+        "zdkorea",
         "zdkorea"
       ]
     },
     {
-      "event": "SK海力士現金激增預示大規模股東回報",
+      "event": "三星開發工廠自動化機器人技術",
       "score": 65,
-      "reason": "SK海力士財務狀況改善，預示未來資本配置與股東回報策略。",
-      "tags": [
-        "記憶體",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 09:01:11",
-      "titles": [
-        "SK하이닉스 순현금 1년도 안 돼 7.8배 급증…내년 100조+α 주주환원 기대"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003885715"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "KT Cloud建設安山110MW AI資料中心",
-      "score": 65,
-      "reason": "電信巨頭擴大AI基礎設施，反映國內算力需求增長。",
-      "tags": [
-        "AI算力",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 09:01:11",
-      "titles": [
-        "KT Cloud to Build 110MW AI Data Center Cluster in Ansan"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=15938"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "SGC E&C獲龍仁半導體廠建案",
-      "score": 65,
-      "reason": "明確的半導體設施建設訂單，關聯龍仁叢集擴產。",
+      "reason": "提升半導體製造效率與自動化關鍵技術自主。",
       "tags": [
         "擴產投資",
         "供應鏈"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-27 09:31:11",
+      "max_crawled_at": "2026-11-29 05:30:11",
       "titles": [
-        "SGC E&amp;C, 1200억원 규모 용인 반도체 캠퍼스 신축 수주"
+        "Samsung develops core robot technologies with factories as first target"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003885817"
+        "https://biz.chosun.com/en/en-it/2026/11/29/KSP5HS7NMRELNAOGG46QZCICJY/"
       ],
       "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "三星電子發放創紀錄30兆韓元股息",
-      "score": 60,
-      "reason": "大規模股東回報反映半導體週期復甦，影響投資者預期。",
-      "tags": [
-        "記憶體",
-        "擴產投資"
-      ],
-      "coherent": false,
-      "size": 3,
-      "max_crawled_at": "2026-11-27 17:31:11",
-      "titles": [
-        "Samsung Pays Record 30 Trillion Won Dividend, Foreign Investors to Receive 15 Trillion Won",
-        "삼성전자, 오늘 역대 최대 30조 배당금 지급…추가 주주환원도 예고",
-        "SK hynix and Samsung chip employees accrue large third-quarter bonuses"
-      ],
-      "urls": [
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282380",
-        "https://www.newsis.com/view/NISX20261127_0003886060",
-        "https://biz.chosun.com/en/en-it/2026/11/27/ZTWBREDJZFAQNOKCUBQE5QOHNU/"
-      ],
-      "sources": [
-        "businesskorea",
-        "newsis",
         "chosunbiz"
       ]
     },
     {
-      "event": "三星電子預期AI SSD需求爆發",
+      "event": "美國鎖定韓汽車半導體石化",
       "score": 60,
-      "reason": "三星對AI基礎設施儲存需求的強勁預期，顯示市場動能。",
+      "reason": "關稅威脅直接衝擊韓國核心出口產業結構。",
       "tags": [
-        "記憶體",
-        "擴產投資"
+        "電子政策",
+        "供應鏈"
       ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-11-27 15:01:11",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-28 05:31:11",
       "titles": [
-        "삼성전자 \"AI 인프라용 SSD 수요 폭발 예상치 못했다\"",
-        "삼성전자·화웨이, '반도체 올림픽' ISSCC 2027서 차세대 HBM 정면승부"
+        "美는 왜 한국 자동차·반도체·석유화학을 지목했나 [15% 방어전②]"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261127121806",
-        "https://www.newsis.com/view/NISX20261127_0003886029"
+        "https://www.newsis.com/view/NISX20261126_0003885096"
       ],
       "sources": [
-        "zdkorea",
         "newsis"
       ]
     },
     {
-      "event": "SK海力士協力商 CNS Systems 專利侵權訴訟敗訴",
-      "score": 60,
-      "reason": "關鍵裝置供應商法律風險，影響供應鏈穩定性。",
-      "tags": [
-        "半導體設備",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 13:31:11",
-      "titles": [
-        "'SK하이닉스 협력사' BKM, CNS시스템즈의 특허 1건 침해 입증 무산"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261128131611"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "韓國電池裝置商展現復甦跡象",
+      "event": "三星LG轉戰B2B AI資料中心",
       "score": 55,
-      "reason": "電池裝置行業復甦訊號，影響上游裝置供應商營收預期。",
+      "reason": "傳統電子巨頭轉型基礎設施，影響未來市場格局。",
       "tags": [
-        "電池材料",
-        "半導體設備"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 15:01:11",
-      "titles": [
-        "Korean Battery Equipment Makers Show Signs of Recovery"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=15955"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "Wavice獲天馬光學元件追加訂單",
-      "score": 55,
-      "reason": "關鍵半導體裝置元件獲得追加訂單，顯示需求強勁。",
-      "tags": [
-        "半導體設備",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 07:01:11",
-      "titles": [
-        "Wavice Wins Follow-Up Order for Cheonma Components"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=15946"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "華為以磁鐵技術挑戰三星摺疊屏優勢",
-      "score": 55,
-      "reason": "競爭對手在關鍵元件技術突破，影響面板供應鏈格局。",
-      "tags": [
-        "顯示面板",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 15:01:11",
-      "titles": [
-        "화웨이, 자석으로 폴더블폰 주름 잡는다…삼성 뛰어넘나"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127133504"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "三星LG轉戰B2B資料中心業務",
-      "score": 50,
-      "reason": "傳統家電巨頭轉向B2B資料中心，反映產業轉型與新市場開拓。",
-      "tags": [
-        "顯示面板",
+        "擴產投資",
         "AI算力"
       ],
       "coherent": false,
       "size": 2,
       "max_crawled_at": "2026-11-28 11:00:58",
       "titles": [
-        "\"최신 TV, 반값에 드립니다\"…삼성·LG, '美 블랙프라이데이' 연말 대목 잡아라",
+        "재계 인사 키워드는 'AI·로보틱스'…미래 먹거리에 힘 실었다 [인사로 본 재계 코어②]",
         "거세지는 中 추격·원가 압박…삼성·LG, '빌딩·AI 데이터센터' B2B로 돌파구 찾는다"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003886553",
+        "https://www.newsis.com/view/NISX20261127_0003885876",
         "https://www.newsis.com/view/NISX20261127_0003886655"
       ],
       "sources": [
@@ -387,339 +165,70 @@
       ]
     },
     {
-      "event": "Inometry 稱方形電池檢測裝置需求增",
+      "event": "SK推K-AI聯盟目標千億韓元",
       "score": 50,
-      "reason": "反映電池製造裝置市場趨勢，關聯供應鏈動態。",
+      "reason": "產業聯盟整合資源，推動韓國AI生態系發展。",
       "tags": [
-        "電池材料",
-        "半導體設備"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 15:01:11",
-      "titles": [
-        "이노메트리 \"각형 배터리 검사 장비 수요 증가\""
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127143000"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "中國黑市輝達B300伺服器價格暴漲",
-      "score": 45,
-      "reason": "反映美國出口管制下中國獲取高階算力的困難與成本上升。",
-      "tags": [
-        "AI算力",
-        "供應鏈"
-      ],
-      "coherent": false,
-      "size": 7,
-      "max_crawled_at": "2026-11-28 12:01:11",
-      "titles": [
-        "\"中에 AI 컴퓨팅 자원 조금이라도 빌려주면 엔비디아 칩 못 산다\"",
-        "中암시장서 엔비디아 'B300' 서버값 5배 폭등…대당 40억원 돌파",
-        "U.S. Restrictions Against China Flood Market with Nvidia B300 Chips",
-        "FT \"엔비디아, 동남아 4개국 GPU 서버 출하 중단\"",
-        "[AI는 지금] 미국 기술 봉쇄에 중국 AI 개발 '급제동'…신모델 출시 차질",
-        "Chinese-Controlled Firms Used as Conduits for Nvidia’s Advanced AI Chips",
-        "\"엔비디아 블랙웰 中 반입 확인…앨리스 황 연계 시설\""
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003885389",
-        "https://zdnet.co.kr/view/?no=20261128113257",
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282408",
-        "https://zdnet.co.kr/view/?no=20261127102706",
-        "https://zdnet.co.kr/view/?no=20261127104944",
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282372",
-        "https://www.newsis.com/view/NISX20261128_0003886949"
-      ],
-      "sources": [
-        "newsis",
-        "zdkorea",
-        "businesskorea",
-        "zdkorea",
-        "zdkorea",
-        "businesskorea",
-        "newsis"
-      ]
-    },
-    {
-      "event": "三星LG競逐AI機器人人才",
-      "score": 45,
-      "reason": "企業人事與戰略佈局，非單一重大產能事件。",
-      "tags": [
-        "半導體設備",
-        "擴產投資"
-      ],
-      "coherent": false,
-      "size": 5,
-      "max_crawled_at": "2026-11-28 06:00:23",
-      "titles": [
-        "삼성·LG, 美서 '피지컬 AI·로봇' 인재 영입전…\"개발자부터 영업맨까지 다 뽑는다\"",
-        "재계 인사 키워드는 'AI·로보틱스'…미래 먹거리에 힘 실었다 [인사로 본 재계 코어②]",
-        "삼성전자, M&amp;A 전담조직 신설에…'로봇 빅딜' 기대감 솔솔",
-        "Samsung Humanoid Plans Fuel Robot Stock Rally, but Supply-Chain Entry Remains Key",
-        "류재철 LG전자 사장 \"CES서 공개할 휴머노이드 열심히 준비\""
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261126_0003885129",
-        "https://www.newsis.com/view/NISX20261127_0003885876",
-        "https://www.newsis.com/view/NISX20261127_0003885886",
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282376",
-        "https://zdnet.co.kr/view/?no=20261127125050"
-      ],
-      "sources": [
-        "newsis",
-        "newsis",
-        "newsis",
-        "businesskorea",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "迪諾提西亞推出 Seahorse AI 儲存",
-      "score": 45,
-      "reason": "企業級AI儲存新品發布，影響資料基礎設施供應鏈。",
-      "tags": [
-        "AI算力",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-11-27 16:31:11",
-      "titles": [
-        "디노티시아, '씨홀스 AI 스토리지' 출시…기업용 AI 데이터 인프라 시장 공략",
-        "Dinotisia launches Seahorse AI Storage, seeks sales partners"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127161245",
-        "https://biz.chosun.com/en/en-it/2026/11/27/CHDX25G24VBQFCCQRTZBIZVQKA/"
-      ],
-      "sources": [
-        "zdkorea",
-        "chosunbiz"
-      ]
-    },
-    {
-      "event": "Exicon共享專利並出售部分股權",
-      "score": 40,
-      "reason": "裝置商技術合作與股權變動，顯示供應鏈內部調整。",
-      "tags": [
-        "半導體設備"
-      ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-11-27 22:00:27",
-      "titles": [
-        "엑시콘, 반도체 검사장비 국책과제 특허 삼성전자와 공유",
-        "엑시콘, \"와이씨·'전략투자자'에 샘씨엔에스 지분 10% 양도\"...745억원"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127221442",
-        "https://zdnet.co.kr/view/?no=20261127194330"
-      ],
-      "sources": [
-        "zdkorea",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Lotte Energy Materials獲品質認證",
-      "score": 40,
-      "reason": "電池材料供應商獲得質量認可，鞏固供應鏈地位。",
-      "tags": [
-        "電池材料",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 15:01:11",
-      "titles": [
-        "Lotte Energy Materials Recognized for Quality Competitiveness"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=15980"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "三星 MX 事業部開發室組織重組",
-      "score": 40,
-      "reason": "大型企業內部組織調整，影響軟體開發效率。",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 16:31:11",
-      "titles": [
-        "삼성 MX사업부, 개발실→개발1·2실 개편...개발1실, SW 담당"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127160457"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Doosan重啟AI與半導體技術戰略",
-      "score": 35,
-      "reason": "傳統企業進入AI領域，顯示產業跨界趨勢，但規模尚不明確。",
-      "tags": [
-        "AI算力",
+        "AI軟體",
         "擴產投資"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-27 10:31:11",
+      "max_crawled_at": "2026-11-29 09:01:11",
       "titles": [
-        "박정원號 두산, 32년 만에 '힙지로' 화려한 복귀…\"힙한 AI·반도체 미래기술로 새 시대\""
+        "SK \"K-AI 얼라이언스, 회원사 100개·기업가치 100조로 키울 것\""
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003885779"
+        "https://www.newsis.com/view/NISX20261129_0003887436"
       ],
       "sources": [
         "newsis"
       ]
     },
     {
-      "event": "LG電子美國部門獲利回升",
-      "score": 35,
-      "reason": "財務業績改善，反映市場表現而非產業結構性變化。",
-      "tags": [
-        "擴產投資"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 05:30:11",
-      "titles": [
-        "LG Electronics' US unit returns to profit on premium sales, tariff refunds"
-      ],
-      "urls": [
-        "https://biz.chosun.com/en/en-it/2026/11/27/WFVITOVKGRCWJF67X3IA66EPH4/"
-      ],
-      "sources": [
-        "chosunbiz"
-      ]
-    },
-    {
-      "event": "研華推出 UniCAM 機器人視覺模組",
-      "score": 35,
-      "reason": "工業自動化元件發布，屬邊緣硬體應用層面。",
+      "event": "AI資料中心用電挑戰再生能源",
+      "score": 45,
+      "reason": "影響韓國AI基礎設施建設成本與能源政策走向。",
       "tags": [
         "電子政策"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-27 15:01:11",
+      "max_crawled_at": "2026-11-28 19:01:11",
       "titles": [
-        "Advantech Launches UniCAM for Robotics and Physical AI"
+        "\"24시간 AI 데이터센터, 재생에너지는 역부족\"…전 석유공사 사장의 일침"
       ],
       "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=15962"
+        "https://www.newsis.com/view/NISX20261124_0003880253"
       ],
       "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "RableUp 發布端側 AI 'AI:GO 2.0'",
-      "score": 35,
-      "reason": "端側AI軟體更新，屬邊緣計算應用層面。",
-      "tags": [
-        "AI算力",
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 15:31:11",
-      "titles": [
-        "클라우드 없이 내 PC서 AI 돌린다…래블업, 'AI:GO 2.0' 출시"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127153208"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "臺灣經濟成長率上修，半導體出口創高",
-      "score": 30,
-      "reason": "反映臺灣半導體產業景氣，間接影響韓國供應鏈競爭格局。",
-      "tags": [
-        "半導體",
-        "供應鏈"
-      ],
-      "coherent": false,
-      "size": 3,
-      "max_crawled_at": "2026-11-27 22:31:11",
-      "titles": [
-        "[올댓차이나] 대만 올해 성장률 전망 11.05%→13.28% 상향…\"AI 반도체·서버 수출 호조\"",
-        "[올댓차이나] 대만 증시, TSMC 저가 매수에 사흘째 상승 마감…0.40%↑",
-        "[올댓차이나] 10월 홍콩 수출 130조원·65.6%↑…\"AI 제품 수요 확대에 사상 최대\""
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003886925",
-        "https://www.newsis.com/view/NISX20261127_0003886814",
-        "https://www.newsis.com/view/NISX20261127_0003886534"
-      ],
-      "sources": [
-        "newsis",
-        "newsis",
         "newsis"
       ]
     },
     {
-      "event": "華為自研AI晶片業務擴張",
-      "score": 30,
-      "reason": "競爭對手動態，間接影響韓國供應鏈但非直接事件。",
+      "event": "三星LG美黑五促銷新款電視",
+      "score": 40,
+      "reason": "終端產品銷售策略，反映顯示面板市場動向。",
       "tags": [
-        "半導體"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 14:30:11",
-      "titles": [
-        "Huawei builds AI chip business as US sanctions spur self-reliance"
-      ],
-      "urls": [
-        "https://biz.chosun.com/en/en-it/2026/11/27/TWNN3PDQUJCMDDEN4EHW4XK7JQ/"
-      ],
-      "sources": [
-        "chosunbiz"
-      ]
-    },
-    {
-      "event": "韓進資訊拓展資料中心與公共IT業務",
-      "score": 30,
-      "reason": "IT服務商業務擴張，屬軟體與服務層面。",
-      "tags": [
-        "AI軟體"
+        "顯示面板"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-27 12:31:11",
+      "max_crawled_at": "2026-11-28 08:01:11",
       "titles": [
-        "[인터뷰] 한진정보통신, 대외 사업 확장 본격화…데이터센터·공공·학원·미디어 IT 공략"
+        "\"최신 TV, 반값에 드립니다\"…삼성·LG, '美 블랙프라이데이' 연말 대목 잡아라"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261127113543"
+        "https://www.newsis.com/view/NISX20261127_0003886553"
       ],
       "sources": [
-        "zdkorea"
+        "newsis"
       ]
     },
     {
-      "event": "華為 HarmonyOS 安裝量突破一億臺",
-      "score": 30,
-      "reason": "競爭對手生態系規模擴張，間接影響韓國手機市場。",
+      "event": "華為HarmonyOS達一億臺規模",
+      "score": 35,
+      "reason": "競爭對手生態系擴張，間接影響韓國手機市場。",
       "tags": [
         "AI軟體"
       ],
@@ -737,218 +246,47 @@
       ]
     },
     {
-      "event": "AI資料中心能源挑戰",
-      "score": 25,
-      "reason": "基礎設施議題，非韓國特定硬體製造或政策決策。",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 19:01:11",
-      "titles": [
-        "\"24시간 AI 데이터센터, 재생에너지는 역부족\"…전 석유공사 사장의 일침"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261124_0003880253"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "韓越戰略經濟合作討論",
-      "score": 25,
-      "reason": "外交層面合作意向，缺乏具體硬體投資細節。",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 10:00:55",
-      "titles": [
-        "산업장관, 베트남과 첨단산업 전략적 경제 협력 논의"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261127_0003885506"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "分析再生能源契約市場關鍵訊號",
-      "score": 25,
-      "reason": "能源成本關聯製造業，但屬宏觀經濟分析。",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 12:30:11",
-      "titles": [
-        "재생에너지 계약시장이 지켜야 할 두 가지 시장 신호"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261128123034"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Team Spartan 推出企業 AI 能力診斷平臺",
-      "score": 25,
-      "reason": "B2B SaaS 平臺發布，屬軟體服務層面。",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 11:00:49",
-      "titles": [
-        "팀스파르타, 기업용 AI 역량 진단 플랫폼 ‘AXPI’ 홈페이지 오픈"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127104121"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Studio MetaK 深化 AI 影像製作技術",
-      "score": 20,
-      "reason": "內容創作軟體技術升級，屬應用層面。",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 3,
-      "max_crawled_at": "2026-11-27 12:31:11",
-      "titles": [
-        "김광집 스튜디오메타케이 대표 \"AI 시대에도 창작의 중심은 사람\"",
-        "스튜디오메타케이, AI 영상 제작 기술 고도화…상업 콘텐츠 적용 확대",
-        "공장이 원하는 AI 따로 있다…산업 특화 AI 경쟁 본격화"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127104449",
-        "https://zdnet.co.kr/view/?no=20261127101209",
-        "https://zdnet.co.kr/view/?no=20261127113130"
-      ],
-      "sources": [
-        "zdkorea",
-        "zdkorea",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "KIST公開9項新技術",
-      "score": 20,
-      "reason": "技術轉移，規模與產業影響力尚待觀察。",
+      "event": "SK海力士協力商專利侵權敗訴",
+      "score": 30,
+      "reason": "單一供應鏈法律糾紛，對整體產業影響有限。",
       "tags": [
         "半導體材料"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-27 11:00:49",
-      "titles": [
-        "KIST, 유망기술 9건 공개…헤일리온코리아와 기술이전 협약도"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127113000"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "NIA討論AI法律框架",
-      "score": 20,
-      "reason": "法規討論階段，無具體約束力或硬體影響。",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 20:31:11",
-      "titles": [
-        "AI 격차가 삶의 격차로 이어질 수도…NIA, 법제도 개선 논의"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127175932"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Galaxy S27/A38外觀洩密",
-      "score": 15,
-      "reason": "產品設計洩密，屬消費電子資訊，非產業核心事件。",
-      "tags": [
-        "顯示面板"
-      ],
-      "coherent": false,
-      "size": 2,
       "max_crawled_at": "2026-11-28 13:31:11",
       "titles": [
-        "갤럭시S27 울트라·프로 모형 나란히 포착…후면 디자인 보니",
+        "'SK하이닉스 협력사' BKM, CNS시스템즈의 특허 1건 침해 입증 무산"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261128131611"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星Galaxy A38規格曝光",
+      "score": 25,
+      "reason": "中階手機發布，對產業鏈影響較小。",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-28 13:31:11",
+      "titles": [
         "보급형 갤럭시A38, 어떻게 나올까"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261127084258",
         "https://zdnet.co.kr/view/?no=20261128071744"
       ],
       "sources": [
-        "zdkorea",
         "zdkorea"
       ]
     },
     {
-      "event": "加拿大雲端政策啟示",
-      "score": 15,
-      "reason": "外國政策分析，非韓國本土直接影響。",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 11:00:49",
-      "titles": [
-        "[유미's 픽] 캐나다, 자국 클라우드 쓰면 '파격 지원'…韓 AI 정책 시사점은"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127111611"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Hyneation提出ICS安全策略",
-      "score": 15,
-      "reason": "資訊安全策略發布，屬軟體/服務層面。",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 20:31:11",
-      "titles": [
-        "휴네시온, 빛가람 컨퍼런스서 ICS 공급망 보안 전략 제시"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127185210"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "AIM Intelligence 獲選年度最佳創企",
-      "score": 15,
-      "reason": "企業獎項頒發，無實質產業結構改變。",
+      "event": "AIMI獲選年度最佳AI新創",
+      "score": 20,
+      "reason": "新創獎項對整體產業供應鏈影響有限。",
       "tags": [
         "AI軟體"
       ],
@@ -962,139 +300,6 @@
         "https://zdnet.co.kr/view/?no=20261128204247"
       ],
       "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "專家警告三星股價或達4萬韓元",
-      "score": 10,
-      "reason": "純金融市場預測與股價波動，無實質產業影響。",
-      "tags": [
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 4,
-      "max_crawled_at": "2026-11-28 17:01:11",
-      "titles": [
-        "\"삼성전자 주가 4만원대까지 갈 수 있어\"…전문가 경고",
-        "\"머스크도 줄 섰다\"는데…삼성전자 주가는 왜 '지지부진'할까",
-        "삼성전자·SK하이닉스 급락에 매수 고민…전문가 \"아직 바닥 확인 안 돼\"",
-        "日증시, AI·반도체주 저가 매수세 유입에 일제히 상승"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261128_0003887218",
-        "https://www.newsis.com/view/NISX20261127_0003885425",
-        "https://www.newsis.com/view/NISX20261128_0003887029",
-        "https://www.newsis.com/view/NISX20261127_0003886496"
-      ],
-      "sources": [
-        "newsis",
-        "newsis",
-        "newsis",
-        "newsis"
-      ]
-    },
-    {
-      "event": "新加坡中東AI策略引關注",
-      "score": 10,
-      "reason": "海外市場動態，對韓國硬體供應鏈影響有限。",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-11-27 20:31:11",
-      "titles": [
-        "싱가포르가 택한 AI 전략은 '활용'…한국 기업에 러브콜",
-        "\"두바이보다 아부다비\"…한국 AI 기업 중동 진출 전략 다시 짜야"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261127152832",
-        "https://zdnet.co.kr/view/?no=20261127173207"
-      ],
-      "sources": [
-        "zdkorea",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "韓國公平交易委擬罰蘋果AI廣告",
-      "score": 10,
-      "reason": "僅涉及廣告合規，對硬體產業鏈無實質影響。",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 11:00:49",
-      "titles": [
-        "South Korea’s KFTC Seeks Up to 53.6 Billion Won Fine Over Apple AI Ads"
-      ],
-      "urls": [
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282367"
-      ],
-      "sources": [
-        "businesskorea"
-      ]
-    },
-    {
-      "event": "Panmnesia參與AI聯盟會議",
-      "score": 10,
-      "reason": "一般性行業活動，無具體硬體投資或技術突破。",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 21:31:11",
-      "titles": [
-        "Panmnesia Joins AI Infrastructure Panel at 'K-AI Alliance Seoul Meetup 2026'"
-      ],
-      "urls": [
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=282415"
-      ],
-      "sources": [
-        "businesskorea"
-      ]
-    },
-    {
-      "event": "森尼爾感測器2027年營收目標",
-      "score": 5,
-      "reason": "非核心半導體或電池，屬一般電子元件。",
-      "tags": [
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-27 15:01:11",
-      "titles": [
-        "Sanil Sensor Targets Over 20% Revenue Growth in 2027"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=15967"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "哈曼推出JBL高階揚聲器",
-      "score": 0,
-      "reason": "消費音響產品，無產業鏈影響。",
-      "tags": [],
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-11-28 09:01:11",
-      "titles": [
-        "Harman targets luxury audio market with 258 million won JBL speakers",
-        "2억5천짜리 'JBL 서밋 에베레스트' 스피커 들어보니"
-      ],
-      "urls": [
-        "https://biz.chosun.com/en/en-it/2026/11/27/OAPPHY4YUZBRNOPFRKG26KSFLA/",
-        "https://zdnet.co.kr/view/?no=20261127165831"
-      ],
-      "sources": [
-        "chosunbiz",
         "zdkorea"
       ]
     }
