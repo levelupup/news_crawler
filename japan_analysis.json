@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29 23:15:11",
+  "generated": "2026-11-30 03:15:11",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,64 +10,40 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 57,
-  "events": 18,
+  "input_titles": 26,
+  "events": 8,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 8.0,
-    "stage2_name_score": 38.5,
-    "total": 46.4
+    "stage1_cluster": 7.2,
+    "stage2_name_score": 16.5,
+    "total": 23.7
   },
   "stories": [
     {
-      "event": "Resonac感光絕緣膜量產及島津增產分子泵",
-      "score": 65,
-      "reason": "關鍵製程材料與檢測裝置擴產，提升供應鏈韌性",
+      "event": "島津增產半導體分子泵裝置",
+      "score": 72,
+      "reason": "關鍵製程裝置供應商擴大產能，強化供應鏈",
       "tags": [
         "半導體設備",
-        "半導體材料"
+        "擴產投資"
       ],
-      "coherent": false,
-      "size": 2,
+      "coherent": true,
+      "size": 1,
       "max_crawled_at": "2026-11-29 05:01:11",
       "titles": [
-        "先端半導体パッケージ用途で先駆け…レゾナック、「感光性絶縁フィルム」来年めど量産",
         "島津製作所が半導体装置向け「分子ポンプ」増強、三条工場メッキ2.5倍"
       ],
       "urls": [
-        "https://newswitch.jp/p/50931",
         "https://newswitch.jp/p/50933"
       ],
       "sources": [
-        "newswitch",
         "newswitch"
       ]
     },
     {
-      "event": "DRAM供不應求至2027年預測",
-      "score": 55,
-      "reason": "全球記憶體市場供需趨勢對產業規劃具重大影響",
-      "tags": [
-        "記憶體",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 10:00:13",
-      "titles": [
-        "不足のDRAM「2027年にさらに逼迫」 マイクロン日本法人トップ"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "住友化學韓國設半導體藥液開發據點",
-      "score": 55,
-      "reason": "關鍵材料供應商海外佈局，強化供應鏈響應速度",
+      "event": "住友化學設韓半導體藥液據點",
+      "score": 70,
+      "reason": "關鍵材料供應商海外佈局，強化客戶響應速度",
       "tags": [
         "半導體材料",
         "擴產投資"
@@ -86,12 +62,75 @@
       ]
     },
     {
-      "event": "Amada與日立協作AI工廠自動化",
-      "score": 50,
-      "reason": "實體AI應用於製造現場，推動產業智慧化升級",
+      "event": "記憶體價格下跌鎧俠獲利受壓",
+      "score": 68,
+      "reason": "記憶體市場波動影響日本大廠營收與戰略",
+      "tags": [
+        "記憶體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-30 03:01:11",
+      "titles": [
+        "キオクシアに迫るメモリー価格の下落 市場に利益予想引き下げの動き"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB26BBB0W6A121C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "松下AI機器人實證200工廠",
+      "score": 65,
+      "reason": "松下推動實體AI應用，具產業示範效應",
       "tags": [
         "機器人",
-        "電子零組件"
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-30 01:00:11",
+      "titles": [
+        "パナソニックHD、AIロボ競争へ総力戦 世界200工場を実証現場に 2:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUF19C6K0Z11C26A1000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "廣島岡山推動半導體與氫能",
+      "score": 62,
+      "reason": "地方產業聚落轉型，涉及半導體與能源電子",
+      "tags": [
+        "電子政策",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-11-30 01:00:11",
+      "titles": [
+        "広島・岡山の備後地域、ものづくり新時代へ 水素燃料船もウエハーも 2:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCC1663V0W6A111C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "阿瑪達與日立協作AI自動化",
+      "score": 60,
+      "reason": "裝置大廠匯入AI提升製造效率，具產業意義",
+      "tags": [
+        "機器人",
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
@@ -107,74 +146,12 @@
       ]
     },
     {
-      "event": "日本政府擬定資料中心整備指南",
-      "score": 50,
-      "reason": "政府引導基礎設施建設，影響產業投資環境",
-      "tags": [
-        "電子政策",
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 10:00:13",
-      "titles": [
-        "データセンター整備めぐり 政府が関係者向け指針策定へ"
-      ],
-      "urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261128de82863"
-      ],
-      "sources": [
-        "nhk_jp"
-      ]
-    },
-    {
-      "event": "NVIDIA晶片涉美中資資料中心爭議",
-      "score": 45,
-      "reason": "涉及美國出口管制與供應鏈合規風險",
-      "tags": [
-        "半導體",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 02:31:11",
-      "titles": [
-        "NVIDIA先端半導体、アリス氏関与の中国データセンターが設置 米報道 3:24"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGN27BWO0X21C26A1000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "日本擬修AI法強制重大風險報告",
-      "score": 45,
-      "reason": "法規變動影響AI企業合規成本與營運模式",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-29 12:31:11",
-      "titles": [
-        "政府の有識者会議、AI法改正へ方向性　事業者に重大リスク報告を罰則付きで義務化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/732182"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "EV功率半導體搭載量激增分析",
-      "score": 45,
-      "reason": "揭示車用晶片需求結構性增長，影響產能規劃",
+      "event": "車用功率半導體需求激增分析",
+      "score": 55,
+      "reason": "揭示車用晶片趨勢，影響日系元件廠策略",
       "tags": [
         "車用電子",
-        "半導體"
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
@@ -190,208 +167,24 @@
       ]
     },
     {
-      "event": "NEC徵求防衛新興技術實證合作",
+      "event": "瑞士擬引進日本防衛無人機",
       "score": 45,
-      "reason": "日本防衛產業鏈整合，涉及電子系統與技術應用。",
+      "reason": "防衛技術輸出，關聯無人機與電子系統應用",
       "tags": [
         "防衛宇宙",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 05:31:11",
-      "titles": [
-        "NEC、防衛新興を支援…実証研究の協力先公募"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/50926"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "三菱電機與大氣社推進液冷技術",
-      "score": 40,
-      "reason": "解決AI資料中心散熱瓶頸，支援算力基礎建設",
-      "tags": [
-        "AI算力",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 13:31:11",
-      "titles": [
-        "三菱電機と大気社、AIデータセンター向け冷却技術で協業　二相式液冷の実用化推進"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/732146"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "日本放寬AI視覺檢測監管限制",
-      "score": 40,
-      "reason": "放寬管制有利於半導體與製造業匯入AI技術",
-      "tags": [
-        "電子政策",
-        "半導體設備"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 07:01:11",
-      "titles": [
-        "政府が目視や検査のAI代替へ規制見直し「5原則」を提示"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2611/27/news095.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "豐田電裝展示工廠自動化技術",
-      "score": 35,
-      "reason": "車廠展示自動化技術，反映製造業轉型趨勢",
-      "tags": [
-        "機器人",
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 10:00:13",
-      "titles": [
-        "「からくり」で工場カイゼン トヨタやデンソー、展示会で生産性競う 11:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOFD246VG0U6A121C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "三菱材料促進鎢資源迴圈利用",
-      "score": 35,
-      "reason": "關鍵原材料供應穩定性措施，具長期戰略意義",
-      "tags": [
-        "半導體材料",
         "供應鏈"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-11-28 13:31:11",
+      "max_crawled_at": "2026-11-29 23:30:25",
       "titles": [
-        "調達難の「タングステン」、三菱マテリアルが循環促進"
+        "スイス国防省高官「日本の防衛企業を誘致」 ドローン技術で協業意欲 0:01"
       ],
       "urls": [
-        "https://newswitch.jp/p/50917"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "三菱商事自烏茲別克採購鎢",
-      "score": 35,
-      "reason": "關鍵礦物供應鏈多元化，影響半導體與防衛材料。",
-      "tags": [
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 16:31:11",
-      "titles": [
-        "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点 17:15"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUA0508S0V01C26A1000000/"
+        "https://www.nikkei.com/article/DGXZQOGR27BD50X21C26A1000000/"
       ],
       "sources": [
         "nikkei_jp"
-      ]
-    },
-    {
-      "event": "安立光測量系統獲臺灣MSSCORPS採用",
-      "score": 30,
-      "reason": "單一裝置訂單，對整體產業鏈影響有限",
-      "tags": [
-        "半導體設備"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 12:30:11",
-      "titles": [
-        "アンリツの光測定システム、台湾MSSCORPSが採用　シリコンフォトニクス試験で協力関係強化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/732133"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "堀場發售小型拉曼光譜儀Ramilon",
-      "score": 25,
-      "reason": "新產品發布，針對特定檢測市場，影響範圍有限",
-      "tags": [
-        "半導體設備"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 11:00:58",
-      "titles": [
-        "堀場製作所、プローブ型ラマン分光装置「Ramilon」発売　小型・軽量のエントリーモデル"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/732118"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "日經發布半導體技術展望活動",
-      "score": 10,
-      "reason": "媒體活動與預測，非實質產業變動或投資",
-      "tags": [
-        "半導體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 08:01:11",
-      "titles": [
-        "NIKKEI Tech Foresight 半導体の今と27年展望 読者限定LIVE、予習・復習に10本"
-      ],
-      "urls": [
-        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC270CE0X21C26A1000000"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "橋本集團高管聽電池主題演講",
-      "score": 10,
-      "reason": "企業內部技術交流，無具體投資或產能變動。",
-      "tags": [
-        "電池"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-11-28 04:01:11",
-      "titles": [
-        "かけはし／埼玉、上期役員会で東京理大駒場教授が電池テーマに講演"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/798310"
-      ],
-      "sources": [
-        "nikkan"
       ]
     }
   ]
