@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03 11:00:42",
+  "generated": "2026-12-03 23:00:42",
   "window_days": 3,
   "sources": [
     "boi_thailand",
@@ -11,301 +11,166 @@
     "vir_vietnam",
     "vnexpress"
   ],
-  "input_titles": 297,
-  "out_of_scope_rows": 58,
-  "events": 26,
-  "gated_out": 16,
+  "input_titles": 390,
+  "out_of_scope_rows": 67,
+  "events": 35,
+  "gated_out": 17,
   "score_floor": 55,
   "timings_seconds": {
-    "stage1_cluster": 9.8,
-    "stage2_name_score": 126.2,
-    "total": 136.0
+    "stage1_cluster": 14.1,
+    "stage2_name_score": 147.1,
+    "total": 161.2
   },
   "stories": [
     {
-      "event": "馬來西亞拒絕美國晶片出口限制條件",
-      "country": "MY",
+      "event": "越南中國合資建廠擴產汽車與半導體",
+      "country": "VN",
+      "score": 91,
+      "score_model": 85,
+      "breadth_bonus": 6,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 11,
+      "mirror_urls": 1,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-01",
+      "recur_days": 3,
+      "tags": [
+        "跨國投資",
+        "擴產"
+      ],
+      "reason": "實體製造擴產，涉及汽車與半導體供應鏈。",
+      "coherent": true,
+      "size": 14,
+      "max_crawled_at": "2026-12-03 21:01:42",
+      "titles": [
+        "Vietnam-China JV launches autos factory, starts building chip, robotics plants - ET CIO",
+        "Vietnam-China joint venture: Why are the two countries joining hands to build car, semiconductor and robotics plants?",
+        "Vietnam and China Expand Technology Partnership with New Semiconductor and Robotics Manufacturing Projects - Bold News",
+        "Vietnam and China’s Chery Launch $319m Auto Plant, Expand Into Semiconductors and Robotics - Tekedia",
+        "China’s Chery Opens $319 Million Vietnam Car Project as Partnership Expands Into Chips and Robotics",
+        "Geleximco-Chery venture says it launched $319 million auto plant near Hanoi - Digg",
+        "Vietnam Launches $875M Automotive and Tech Plant Project – ICO Optics",
+        "Geleximco and Chery Launch Integrated Auto, Chip and Robot Production Hub in Vietnam | Finexus",
+        "Chery-Geleximco JV opens 120,000-unit car plant in Hung Yen, Vietnam",
+        "New $105M Vietnam Plant Boosts Tech Manufacturing Growth – ICO Optics",
+        "Vietnam advances $75m semiconductor packaging facility | IN Electronics & Design",
+        "Geleximco and Chery break ground on $75 million semiconductor plant in Vietnam - Vietnam Economic Times",
+        "Vietnam-China joint venture to build car, chip and robotics factories - IDNFinancials",
+        "Vietnam-China joint venture: Why are the two countries joining hands to build car, semiconductor and robotics plants? - Livemint"
+      ],
+      "urls": [
+        "https://cio.economictimes.indiatimes.com/news/corporate-news/vietnam-china-jv-launches-autos-factory-starts-building-chip-robotics-plants/136284367",
+        "https://www.livemint.com/news/world/vietnamchina-joint-venture-why-are-the-two-countries-joining-hands-to-build-car-semiconductor-and-robotics-plants-11796062104515.html",
+        "https://boldnewsonline.com/vietnam-and-china-expand-technology-partnership-with-new-semiconductor-and-robotics-manufacturing-projects/",
+        "https://www.tekedia.com/vietnam-and-chinas-chery-launch-319m-auto-plant-expand-into-semiconductors-and-robotics/",
+        "https://cn.ibtimes.com/chery-geleximco-open-vietnam-automotive-plant-1812876",
+        "https://digg.com/world-business/7448quq8",
+        "https://www.ico-optics.org/vietnam-launches-875m-automotive-and-tech-plant-project/",
+        "https://api.finexus.net/api/news/events/ed5a5e9d-d812-46c0-abb9-de87286b8555/html",
+        "https://finance.yahoo.com/technology/articles/chery-geleximco-jv-opens-120-175535994.html",
+        "https://www.ico-optics.org/new-105m-vietnam-plant-boosts-tech-manufacturing-growth/",
+        "https://www.inelectronics.co.uk/vietnam-advances-75m-semiconductor-packaging-facility/",
+        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc0hWa0h0eW5zQ3Nid3g5bWRhM3NVMFo2dUo5UHVCRUtRanJqMmpvMmVFSWlXdFBDTU5nRHo5SG9FWjkzY1FwYmhneGRMbXZRa2JraUttbk9weGNDRzktNGd2RHN5WVk2UThuUWpzSkNhY0d4b1Y5bG9lcHc0UFFvSC1fc29kNDRiLU9CWDFHa3J6WlFDaWxHdG5ubWFSMmZKd1c4cHczTnE?oc=5",
+        "https://www.idnfinancials.com/news/72468/vietnam-china-joint-venture-to-build-car-chip-and-robotics-factories",
+        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaldEZ0YwZDhBQzMxMVN6Nl9zTzREWFROakNQa2xqT19DZXA1LUpoazJBclZ6WHY5M0s3ZE9HT1VjNUlSUC1EdXljUnQ2UnVrODBRX2tDcmM1SC1KSUpHdEVKMkpxQmJEdnJIbjFCN25vaXVGTVhab2hMd01JUUI0b2lrd0l6SEJYbEVZRTdMRWc4cEhEdFJLcjVuR3NBY1U3eXkyNGtVbXlWMzU2aDJPTkR5ZUFjYXp2dkNlOHNFU1JfX2pXWlZuTjBkZVhkeXUtckh3SEZoeVRMckdVYjAtUUYxMUtPaGttcWQwczZOTFRuaXVNNzJzSnFCZC04QdIBgwJBVV95cUxQVlpVRDlNYkVjM0d1cGxjMDlkSm9GT3lDVWZGalRWdXpfLW10XzFPOTJydXpRNkdVVmdzeTRtcWZ5OWJyZ3dLNXJSRjFQdG5GYlJoZWJwT1gwM05TcU50c2tkeE5RdkoyWkRWNTI5Smt0NkY0R2tkT1llMWZzbTRzUkdNRV9Vczdfbmo3dGtkYlQ0cXd5dWNvSENHeUgwMjl2RXhfOXhNY1RQdTM4bHB5b2xNLVM1aFNKbS0yWG9WWWFaRy1VNTQ0WmlfM1I4Qk9fU2kyRC0xSlBlNFAxaXpPM25TejR0cWZSNmRtZWtnRjhISkxYYUhhMV9MVFREclVCN2dr?oc=5"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "西貢破土動工4.8億美元超大型資料中心",
+      "country": "VN",
       "score": 90,
       "score_model": 80,
       "breadth_bonus": 10,
       "recur_penalty": 0,
       "official_sources": [],
-      "independent_outlets": 23,
-      "mirror_urls": 6,
+      "independent_outlets": 19,
+      "mirror_urls": 2,
       "recur_flag": "",
-      "recur_first_seen": "2026-11-25",
-      "recur_days": 4,
-      "tags": [
-        "政策獎勵"
-      ],
-      "reason": "關鍵貿易政策影響供應鏈佈局決策",
-      "coherent": true,
-      "size": 38,
-      "max_crawled_at": "2026-12-02 18:30:42",
-      "titles": [
-        "Malaysia agrees to US chip export rule for American firms, draws line on non-US investors: PM Anwar - The Straits Times",
-        "Malaysia says it won’t limit foreign chip sales, respects US export rules — Briev",
-        "Malaysia rejects blanket US chip export restrictions on foreign investors - The Vibes",
-        "Malaysia Says It Will Enforce U.S. Chip Rules but Won’t Accept Investment Bans on China | Finexus",
-        "Anwar: Malaysia Won’t Accept US Chip Curbs On Non-American Investments",
-        "Malaysia rejects conditions restricting foreign chip investments - NST Online",
-        "Malaysia rejects any conditions restricting chip investments from other countries",
-        "Anwar: Malaysia will not restrict chip sales to China by non-US investors - NST Online",
-        "Malaysia Won't Agree to Curbs on Non-U.S. Companies' Chip Investments, Prime...",
-        "Malaysia Aligns with US Chip Export Rules While Protecting Non-US Investors | Perspecta News",
-        "Malaysia US Chip Export Rules & Investor Stance - CASRAI",
-        "Govt won't accept conditions restricting Chinese, other foreign firms from investing in Malaysia and manufacturing chips for their home markets — Anwar",
-        "Malaysia rejects any conditions restricting chip investments from other countries | The Star",
-        "Nvidia Faces Fresh Export Scrutiny as Malaysia Seeks Chip Buyer List",
-        "Malaysia asks US for list of Nvidia chip importers",
-        "Malaysia Walks a Fine Line as US-China Chip Rivalry Reaches Its Shores - ExpatGo",
-        "Malaysia Seeks US Help to Identify Nvidia AI Chip Importers",
-        "Malaysia seeks importer list from US to enforce Nvidia chip curbs - ET CIO SEA",
-        "Malaysia asks US for Nvidia chip buyer list to enforce curbs - The Business Times",
-        "Malaysia rejects US restrictions on other countries’ chip investments, says Anwar - The Malaysian Reserve",
-        "‘Malaysia must stay neutral on chips issue’ - The Star",
-        "‘Malaysia to comply with US rules on data centres’",
-        "US Export Controls Pressure Malaysia Data Centre Sector; RM123.5b Approved Investments - World Today Journal",
-        "Trump's AI Chip Controls and Malaysia's Data Centre Dilemma",
-        "Malaysia wants global chipmakers to do their part as US curbs export of advanced semiconductors",
-        "Malaysia asks US for list of Nvidia chip importers to enforce export controls",
-        "Malaysia open to US chip investments but rejects restrictions on other countries - The Sun Malaysia",
-        "Malaysia asks US for list of Nvidia chip importers to enforce export controls - South China Morning Post",
-        "Malaysia wants global chipmakers to do their part as US curbs export of advanced semiconductors - The Sun Malaysia",
-        "Malaysia Won't Agree to Curbs on Non-U.S. Companies' Chip Investments, Prime Minister Says",
-        "Malaysia Accepts US Chip Restrictions for American Firms but Rejects Limits on Other Investors | Business",
-        "Malaysia won’t get involved in US-China chips war, says Anwar - Free Malaysia Today",
-        "Malaysia rejects conditions barring China firms from chip investments",
-        "Malaysian Semiconductor Industry Seeks Clarity on US Chip Export Rules | Technology And Trade",
-        "Malaysia to support, comply with US rules on data centres — deputy minister - The Edge Malaysia",
-        "Malaysia to support, comply with US rules on data centres",
-        "'Malaysia must stay neutral on chips issue'"
-      ],
-      "urls": [
-        "https://www.straitstimes.com/asia/se-asia/malaysia-agrees-to-us-chip-export-rule-for-american-firms-draws-line-on-non-us-investors-pm-anwar",
-        "https://briev.ai/story/malaysia-says-it-wont-limit-foreign-chip-sales-respects-d98b8196",
-        "https://www.thevibes.com/articles/news/130207/malaysia-rejects-blanket-us-chip-export-restrictions-on-foreign-investors",
-        "https://api.finexus.net/api/news/events/0f30b067-3a6a-42da-99ee-5daedde3c1e5/html",
-        "https://www.lowyat.net/2026/410672/malaysia-chip-curbs-non-us-investments/",
-        "https://www.nst.com.my/amp/news/nation/2026/12/1589830/malaysia-rejects-conditions-restricting-foreign-chip-investments",
-        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUHk2ZTcwbUJwc1EyNzEwYlR3b1Fpd1I1a1FBR2dZSkZXUmdtRHpZOFJiaGJBRjhBenhWNGdsdnJESDJOYU1fcURfbWlQVGJMRlNNNkRlSEFrenhwbVhXMVNBYTUySkh5N1dlS2ItVFpnTU4zYlpVYUpVckhKeWs3R0F0OE90cnRaX2tCM2dKRkF6d2dCbl9nUDNBZWl2Rk5RNHNubHJBMFRCTGtBbGlBTWtPT0dGbDB5TFdZ0gG7AUFVX3lxTE9QeTZlNzBtQnBzUTI3MTBiVHdvUWl3UjVrUUFHZ1lKRldSZ21Eelk4UmJoYkFGOEF6eFY0Z2x2ckRIMk5hTV9xRF9taVBUYkxGU002RGVIQWt6eHBtWFcxU0FhNTJKSHk3V2VLYi1UWmdNTjNiWlVhSlVySEp5azdHQXQ4T3RydFpfa0IzZ0pGQXp3Z0JuX2dQM0FlaXZGTlE0c25sckEwVEJMa0FsaUFNa09PR0ZsMHlMV1k?oc=5",
-        "https://mediaselangor.com/en/2026/12/410204",
-        "https://www.nst.com.my/amp/news/nation/2026/11/1589505/anwar-malaysia-will-not-restrict-chip-sales-china-non-us-investors",
-        "https://www.morningstar.com/news/dow-jones/20261201319/malaysia-wont-agree-to-curbs-on-non-us-companies-chip-investments-prime-minister-says",
-        "https://perspecta.news/story/malaysia-aligns-with-us-chip-export-rules-while-protecting-1c129dd6-2f67-4c4f-81f0-803170dff7ff",
-        "https://casrai.org/news/malaysia-anwar-us-chip-export-rules-non-us-investors-2026",
-        "https://theedgemalaysia.com/node/828007",
-        "https://www.thestar.com.my/business/business-news/2026/12/01/malaysia-rejects-any-conditions-restricting-chip-investments-from-other-countries",
-        "https://www.gurufocus.com/news/9232146/nvidia-faces-fresh-export-scrutiny-as-malaysia-seeks-chip-buyer-list",
-        "https://www.yahoo.com/news/world/articles/malaysia-asks-us-list-nvidia-053621625.html",
-        "https://www.expatgo.com/2026/12/02/malaysia-walks-a-fine-line-as-us-china-chip-rivalry-reaches-its-shores/",
-        "https://www.unite.ai/malaysia-seeks-us-help-to-identify-nvidia-ai-chip-importers/",
-        "https://ciosea.economictimes.indiatimes.com/news/policy/malaysia-seeks-importer-list-from-us-to-enforce-nvidia-chip-curbs/136322570",
-        "https://www.businesstimes.com.sg/international/asean/malaysia-asks-us-nvidia-chip-buyer-list-enforce-curbs",
-        "https://themalaysianreserve.com/2026/12/01/malaysia-rejects-us-restrictions-on-other-countries-chip-investments-says-anwar/",
-        "https://www.thestar.com.my/news/nation/2026/12/02/malaysia-must-stay-neutral-on-chips-issue",
-        "https://mediaselangor.com/en/2026/11/410067",
-        "https://world-today-journal.com/us-export-controls-pressure-malaysia-data-centre-sector-rm123-5b-approved-investments/",
-        "https://fulcrum.sg/article/commentaries/trumps-ai-chip-controls-and-malaysias-data-centre-dilemma/",
-        "https://thesun.my/news/malaysia-wants-global-chipmakers-to-do-their-part-as-us-curbs-export-of-advanced-semiconductors/",
-        "https://www.msn.com/en-xl/news/other/malaysia-asks-us-for-list-of-nvidia-chip-importers-to-enforce-export-controls/ar-AA2iBMID?ocid=BingNewsVerp",
-        "https://thesun.my/news/malaysia-open-to-us-chip-investments-but-rejects-restrictions-on-other-countries/",
-        "https://amp.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls",
-        "https://thesun.my/business/malaysia-wants-global-chipmakers-to-do-their-part-as-us-curbs-export-of-advanced-semiconductors/",
-        "https://www.marketscreener.com/news/malaysia-won-t-agree-to-curbs-on-non-u-s-companies-chip-investments-prime-minister-says-ce7851dfd880f122",
-        "https://my.headtopics.com/news/malaysia-accepts-us-chip-restrictions-for-american-firms-90332411",
-        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1lqNHdBai02N3pTT252Z2FlamhJRjlFSV9jemh3TDJsZ0pycGNTc2dObnhXOFhnd0hDWFF1SkFjbWgtWlo5RGtvcmI0dURHWmVLa2RUV01FRjBINVh4M3Q3M1dlSVRsX1dDdk5uWUJPc190amJQNTFIb2g5RkFmTWZMSTA1elA5cGlzejdRNkR3cDBZUXlLNGw0SFh0OGNVWklzQTN3VUo1bElTWFptQURSQWpCc1BxSmVsbA?oc=5",
-        "https://www.msn.com/en-my/money/economy/malaysia-rejects-conditions-barring-china-firms-from-chip-investments/ar-AA2iAscy?ocid=BingNewsVerp",
-        "https://my.headtopics.com/news/malaysian-semiconductor-industry-seeks-clarity-on-us-chip-90363880",
-        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93RWduenZ5SjVyQTRvaVB3eTVaYkF4SFRTX25FdUJROUVCa3ZJLU9pbDBsdndYdS1JZVVVTER5N2VFaXpUX2dYZUhYSTd1ekl5?oc=5",
-        "https://thesun.my/news/malaysia-news/people-issues/malaysia-to-support-comply-with-us-rules-on-data-centres/",
-        "https://www.msn.com/en-my/news/national/malaysia-must-stay-neutral-on-chips-issue/ar-AA2iEtU5"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "edge_markets",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "AWS承諾60億美元投資馬來西亞AI資料中心",
-      "country": "MY",
-      "score": 88,
-      "score_model": 85,
-      "breadth_bonus": 3,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 4,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
+      "recur_first_seen": "2026-12-01",
+      "recur_days": 2,
       "tags": [
         "資料中心",
-        "跨國投資"
+        "擴產"
       ],
-      "reason": "大型跨國資料中心投資具產業影響力",
-      "coherent": false,
-      "size": 5,
-      "max_crawled_at": "2026-12-02 14:01:42",
-      "titles": [
-        "AWS sees Malaysia as emerging AI data centre hub - The Star",
-        "AWS’ US$6b investment commitment underpins Malaysia’s AI hub ambitions",
-        "Amazon Web sees Malaysia as emerging AI data centre hub - Free Malaysia Today",
-        "AI demand likely to sustain export growth this year - The Star",
-        "AI boom opens new opportunities for Malaysia-Taiwan semiconductor partnership - The Edge Malaysia"
-      ],
-      "urls": [
-        "https://www.thestar.com.my/business/business-news/2026/12/01/aws-sees-malaysia-as-emerging-ai-data-centre-hub",
-        "https://www.malaymail.com/news/money/2026/12/01/aws-us6b-investment-commitment-underpins-malaysias-ai-hub-ambitions/245437",
-        "https://www.freemalaysiatoday.com/category/business/2026/12/01/amazon-web-sees-malaysia-as-emerging-ai-data-centre-hub",
-        "https://www.thestar.com.my/business/business-news/2026/12/01/ai-demand-likely-to-sustain-export-growth-this-year",
-        "https://theedgemalaysia.com/node/827059"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "日本NGK投資6.2億令吉在馬建廠",
-      "country": "MY",
-      "score": 86,
-      "score_model": 85,
-      "breadth_bonus": 1,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 2,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "2026-12-02",
-      "recur_days": 1,
-      "tags": [
-        "擴產",
-        "跨國投資"
-      ],
-      "reason": "大型跨國製造業直接投資，具實質產業擴張意義。",
+      "reason": "大額實體投資落地具產業影響力",
       "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-02 22:30:42",
+      "size": 26,
+      "max_crawled_at": "2026-12-03 22:00:42",
       "titles": [
-        "NGK Corporation Dari Jepun Labur RM620.96 Juta Bina Kilang Di Malaysia | CariGold Forum",
-        "NGK Corporation dari Jepun labur RM620.96 juta bina kilang di Malaysia | Berita Harian"
-      ],
-      "urls": [
-        "https://carigold.com/forum/threads/ngk-corporation-dari-jepun-labur-rm620-96-juta-bina-kilang-di-malaysia.922396/",
-        "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1740161/ngk-corporation-dari-jepun-labur-rm62096-juta-bina-kilang-di"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "越南發布半導體產業優先投資決定案2320",
-      "country": "VN",
-      "score": 80,
-      "score_model": 70,
-      "breadth_bonus": 10,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 17,
-      "mirror_urls": 0,
-      "recur_flag": "new",
-      "recur_first_seen": "2026-10-09",
-      "recur_days": 22,
-      "tags": [
-        "政策獎勵",
-        "跨國投資"
-      ],
-      "reason": "國家級半導體戰略引導外商投資方向",
-      "coherent": false,
-      "size": 21,
-      "max_crawled_at": "2026-12-03 09:30:42",
-      "titles": [
-        "Vietnam cannot rely solely on chip assembly: Southeast Asian semiconductor industry leader - VnExpress International",
-        "Ahead of SEMIEXPO Vietnam 2026: What opportunities will Long Thanh Airport open up for Vietnam's semiconductor supply chain? - Vietnam.vn",
-        "Temasek Group wants to bring more data center projects to Vietnam.",
-        "Viet Nam emerges as world’s eighth largest chip exporter - en.baochinhphu.vn",
-        "Decision 2320/QD-TTg: Vietnam prioritizes foreign investment in 5 areas of the semiconductor and electronics industries - LuatVietnam",
-        "Ho Chi Minh City: Strengthening connections within the global semiconductor industry value chain. - Vietnam.vn",
-        "Vietnam Must Pivot to High-Value Chip Design to Sustain Semiconductor Growth — TechNewsReel",
         "Vietnam's Ho Chi Minh City to Break Ground on $480M Hyperscale Data Center",
-        "Singapore's Temasek seeks to bring more data center projects to Vietnam - Tuoi Tre News | The News Gateway to Vietnam",
-        "Long Thanh emerges as potential hyperscale data center hub amid AI boom",
-        "Vietnam steers foreign chip investment toward design, packaging, data centers",
-        "Vietnam Boosts Semiconductor Growth Through Strategic Global Partnerships – ICO Optics",
+        "Sembcorp JV breaks ground on 90 MW data centre in Vietnam - The Business Times",
+        "StarMason breaks ground on hyperscale data center campus in Ho Chi Minh City - W.Media",
         "Vietnam's $480 Million AI Data Center Is About to Break Ground",
-        "Data Centres & AI Are Reshaping the Value of Industrial Real Estate in Viet Nam",
-        "Vietnam Strengthens Strategic Cooperation With Japan in Technology, Investment and Industrial Development",
-        "Domestic investors expected to drive real estate M&A activity · Stockbiz",
+        "StarMason breaks ground on hyperscale data center campus in Ho Chi Minh City",
+        "Sembcorp joint venture breaks ground on US$480 million hyperscale data centre in Vietnam - The Straits Times",
         "Investing in Ho Chi Minh City - Vietnam Investment Review - VIR",
-        "Vietnam ranks among world's leading chip exporters - VnExpress International",
+        "Groundbreaking ceremony for a massive $480 million data center complex in Ho Chi Minh City. - Vietnam.vn",
+        "Vietnam Data Center Market to Reach USD 1.21 Billion by 2031",
+        "Temasek Group wants to bring more data center projects to Vietnam.",
+        "Sembcorp joint venture breaks ground on US$480 million hyperscale data centre in Vietnam",
+        "Long Thanh emerges as potential hyperscale data center hub amid AI boom",
+        "TechNode Global on Facebook: \"Vietnam HCMC to begin building $480M data center on December 3 Starmason, a joint venture of Singapo…\"",
+        "TP.HCM xây dựng trung tâm dữ liệu siêu lớn 480 triệu USD",
         "Temasek Holdings eyes investment in Vietnam's data center development - SGGP English Edition",
-        "Huy động nguồn lực quốc tế phát triển công nghiệp bán dẫn, điện tử Việt Nam"
+        "Data Centres & AI Are Reshaping the Value of Industrial Real Estate in Viet Nam",
+        "Vietnam’s $480 Million AI Data Center Is About to Break Ground - TechRepublic",
+        "Singapore's Temasek seeks to bring more data center projects to Vietnam - Tuoi Tre News | The News Gateway to Vietnam",
+        "Singapore's Sembcorp joint venture breaks ground on $480 million, 60 MW data center in Ho Chi Minh City - BigGo Finance",
+        "Savills  | Data Centres & AI Are Reshaping the Value of Industrial Real Estate in Viet Nam",
+        "Vietnam sets regional data centre hub goal for 2030 - South China Morning Post",
+        "Vietnam HCMC to begin building $480M data center on December 3 - TNGlobal",
+        "Domestic investors expected to drive real estate M&A activity · Stockbiz",
+        "Vietnam sets regional data centre hub goal for 2030"
       ],
       "urls": [
-        "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-cannot-rely-solely-on-chip-assembly-southeast-asian-semiconductor-industry-leader-5149256.html",
-        "https://www.vietnam.vn/en/truoc-them-semiexpo-viet-nam-2026-san-bay-long-thanh-mo-ra-co-hoi-gi-cho-chuoi-cung-ung-ban-dan-viet-nam",
-        "https://www.vietnam.vn/en/tap-doan-temasek-muon-dua-them-nhieu-du-an-trung-tam-du-lieu-den-viet-nam",
-        "https://en.baochinhphu.vn/viet-nam-emerges-as-worlds-eighth-largest-chip-exporter-111261201154411955.htm",
-        "https://english.luatvietnam.vn/legal-updates/decision-2320-qd-ttg-vietnam-prioritizes-foreign-investment-in-5-areas-of-the-semiconductor-and-electronics-industries-892-116435-article.html",
-        "https://www.vietnam.vn/en/tp-ho-chi-minh-tang-cuong-ket-noi-chuoi-gia-tri-cong-nghiep-ban-dan-toan-cau",
-        "https://technewsreel.com/semiconductors-and-chips/vietnam-must-pivot-to-high-value-chip-design-to-sustain-semiconductor-growth",
         "https://www.idcnova.com/news/Vietnams-Ho-Chi-Minh-City-to-Break-Ground-on-480M-Hyperscale-Data-Center",
-        "https://news.tuoitre.vn/singapores-temasek-seeks-to-bring-more-data-center-projects-to-vietnam-103261202135929687.htm",
-        "https://e.vnexpress.net/news/business/long-thanh-emerges-as-potential-hyperscale-data-center-hub-amid-ai-boom-5151117.html",
-        "https://www.digitimes.com/news/a20261202VL209/design-packaging-data-investment-testing.html?chid=10",
-        "https://www.ico-optics.org/vietnam-boosts-semiconductor-growth-through-strategic-global-partnerships/",
+        "https://www.businesstimes.com.sg/international/asean/sembcorp-joint-venture-breaks-ground-us480-million-hyperscale-data-centre-vietnam",
+        "https://w.media/starmason-breaks-ground-on-hyperscale-data-center-campus-in-ho-chi-minh-city/",
         "https://www.newsbreak.com/techrepublic-320365869/5043437587420-vietnam-s-480-million-ai-data-center-is-about-to-break-ground",
         "https://www.techrepublic.com/article/news-vietnam-ai-data-center-groundbreaking-apac/",
-        "https://www.savills.com.vn/blog/article/241120/vietnam-eng/data-centre-and-ai-are-reshaping-industrial-real-estate-in-viet-nam.aspx",
-        "https://wilayah.com.my/vietnam-strengthens-strategic-cooperation-with-japan-in-technology-investment-and-industrial-development/",
-        "https://stockbiz.vn/en/news/domestic-investors-expected-to-drive-real-estate-ma-activity/42972632",
+        "https://w.media/starmason-breaks-ground-on-hyperscale-data-center-campus-in-ho-chi-minh-city",
+        "https://www.straitstimes.com/business/sembcorp-joint-venture-breaks-ground-on-us480-million-hyperscale-data-centre-in-vietnam",
         "https://vir.com.vn/ho-chi-mininh-city-data-centre-set-to-break-ground-on-december-3-166084.html",
-        "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-ranks-among-world-s-leading-chip-exporters-5150616.html",
+        "https://www.vietnam.vn/en/dong-tho-to-hop-trung-tam-du-lieu-quy-mo-sieu-lon-480-trieu-usd-tai-tphcm",
+        "https://www.linkedin.com/pulse/vietnam-data-center-market-reach-usd-121-ynekc",
+        "https://www.vietnam.vn/en/tap-doan-temasek-muon-dua-them-nhieu-du-an-trung-tam-du-lieu-den-viet-nam",
+        "https://www.msn.com/en-sg/news/other/sembcorp-joint-venture-breaks-ground-on-us-480-million-hyperscale-data-centre-in-vietnam/ar-AA2iLAGw?ocid=BingNewsVerp",
+        "https://e.vnexpress.net/news/business/long-thanh-emerges-as-potential-hyperscale-data-center-hub-amid-ai-boom-5151117.html",
+        "https://www.facebook.com/TechNodeGlobal/posts/vietnam-hcmc-to-begin-building-480m-data-center-on-december-3starmason-a-joint-v/1614176380738244",
+        "https://thanhnien.vn/tphcm-xay-dung-trung-tam-du-lieu-sieu-lon-480-trieu-usd-185261203094450561.htm",
         "https://en.sggp.org.vn/temasek-holdings-eyes-investment-in-vietnams-data-center-development-post131369.html",
-        "https://via.gov.vn/tin-tuc/t25392/huy-dong-nguon-luc-quoc-te-phat-trien-cong-nghiep-ban-dan-dien-tu-viet-nam"
+        "https://www.savills.com.vn/blog/article/241120/vietnam-eng/data-centre-and-ai-are-reshaping-industrial-real-estate-in-viet-nam.aspx",
+        "https://www.techrepublic.com/article/news-vietnam-ai-data-center-groundbreaking-apac",
+        "https://news.tuoitre.vn/singapores-temasek-seeks-to-bring-more-data-center-projects-to-vietnam-103261202135929687.htm",
+        "https://finance.biggo.com/news/8225f8b6-7388-49ea-a0c8-7226bb176954",
+        "https://www.savills.com/blog/article/241120-1/vietnam-eng/data-centre-and-ai-are-reshaping-industrial-real-estate-in-viet-nam.aspx",
+        "https://amp.scmp.com/economy/global-economy/article/3376500/vietnam-sets-regional-data-centre-hub-goal-2030",
+        "https://www.scmp.com/economy/global-economy/article/3376500/vietnam-sets-regional-data-centre-hub-goal-2030",
+        "https://technode.global/2026/11/30/vietnam-hcmc-to-begin-building-480m-data-center-on-december-3/",
+        "https://stockbiz.vn/en/news/domestic-investors-expected-to-drive-real-estate-ma-activity/42972632",
+        "https://www.msn.com/en-xl/money/other/vietnam-sets-regional-data-centre-hub-goal-for-2030/ar-AA2iKSjY?ocid=BingNewsVerp"
       ],
       "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics",
         "sea_electronics",
         "sea_electronics",
@@ -326,11 +191,65 @@
         "sea_electronics",
         "sea_electronics",
         "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics"
       ]
     },
     {
-      "event": "馬來西亞重申不限制外國晶片投資",
+      "event": "AWS承諾60億美元建馬來西亞AI樞紐",
+      "country": "MY",
+      "score": 88,
+      "score_model": 85,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 6,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-03",
+      "recur_days": 1,
+      "tags": [
+        "資料中心",
+        "跨國投資"
+      ],
+      "reason": "巨頭重資投入確立區域地位",
+      "coherent": true,
+      "size": 8,
+      "max_crawled_at": "2026-12-03 16:30:42",
+      "titles": [
+        "AWS sees Malaysia as emerging AI data centre hub - The Star",
+        "AWS’ US$6b investment commitment underpins Malaysia’s AI hub ambitions",
+        "Amazon Web sees Malaysia as emerging AI data centre hub - Free Malaysia Today",
+        "AI boom opens new opportunities for Malaysia-Taiwan semiconductor partnership - The Edge Malaysia",
+        "AI demand likely to sustain export growth this year - The Star",
+        "Infrastructure, data centre projects to boost construction outlook in 2027 — RHB IB",
+        "Malaysia at the Trough of the Smile Curve - by cs loh",
+        "AI Surge Drives Semiconductor Pivot Between Malaysia and Taiwan — TechNewsReel"
+      ],
+      "urls": [
+        "https://www.thestar.com.my/business/business-news/2026/12/01/aws-sees-malaysia-as-emerging-ai-data-centre-hub",
+        "https://www.malaymail.com/news/money/2026/12/01/aws-us6b-investment-commitment-underpins-malaysias-ai-hub-ambitions/245437",
+        "https://www.freemalaysiatoday.com/category/business/2026/12/01/amazon-web-sees-malaysia-as-emerging-ai-data-centre-hub",
+        "https://theedgemalaysia.com/node/827059",
+        "https://www.thestar.com.my/business/business-news/2026/12/01/ai-demand-likely-to-sustain-export-growth-this-year",
+        "https://theedgemalaysia.com/node/828369",
+        "https://csloh.substack.com/p/malaysia-at-the-trough-of-the-smile",
+        "https://technewsreel.com/semiconductors-and-chips/ai-surge-drives-semiconductor-pivot-between-malaysia-and-taiwan"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "edge_markets",
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "日本NGK投資6.2億令吉在馬建廠",
       "country": "MY",
       "score": 76,
       "score_model": 75,
@@ -340,96 +259,136 @@
       "independent_outlets": 2,
       "mirror_urls": 0,
       "recur_flag": "",
-      "recur_first_seen": "2026-11-24",
+      "recur_first_seen": "2026-12-02",
       "recur_days": 2,
       "tags": [
-        "政策獎勵"
+        "跨國投資",
+        "擴產"
       ],
-      "reason": "明確政策立場穩定外商對半導體投資信心",
-      "coherent": false,
-      "size": 4,
-      "max_crawled_at": "2026-12-01 22:30:42",
+      "reason": "明確的跨國實體投資，金額達數千萬美元級別。",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-02 22:30:42",
       "titles": [
-        "Malaysia rejects conditions restricting foreign chip investments | New Straits Times",
-        "Investment, Ordinary Wages | New Straits Times",
-        "Malaysia risks being stuck in EV assembly lane - NST Online"
+        "NGK Corporation Dari Jepun Labur RM620.96 Juta Bina Kilang Di Malaysia | CariGold Forum",
+        "NGK Corporation dari Jepun labur RM620.96 juta bina kilang di Malaysia | Berita Harian"
       ],
       "urls": [
-        "https://www.nst.com.my/news/nation/2026/12/1589830/malaysia-rejects-conditions-restricting-foreign-chip-investments",
-        "https://kiosknews.app/article/cf43c6f5c8f304c3",
-        "https://www.nst.com.my/business/insight/2026/11/1588783/investment-ordinary-wages",
-        "https://www.nst.com.my/news-cars-bikes-trucks/2026/12/1590027/malaysia-risks-being-stuck-ev-assembly-lane"
+        "https://carigold.com/forum/threads/ngk-corporation-dari-jepun-labur-rm620-96-juta-bina-kilang-di-malaysia.922396/",
+        "https://www.bharian.com.my/bisnes/lain-lain/2026/12/1740161/ngk-corporation-dari-jepun-labur-rm62096-juta-bina-kilang-di"
       ],
       "sources": [
-        "sea_electronics",
-        "sea_electronics",
         "sea_electronics",
         "sea_electronics"
       ]
     },
     {
-      "event": "美國支援新加坡制定可信賴AI資料中心標準",
-      "country": "SG",
+      "event": "馬來西亞拒美晶片出口限制",
+      "country": "MY",
       "score": 75,
       "score_model": 65,
       "breadth_bonus": 10,
       "recur_penalty": 0,
       "official_sources": [],
-      "independent_outlets": 16,
-      "mirror_urls": 2,
+      "independent_outlets": 28,
+      "mirror_urls": 4,
       "recur_flag": "new",
       "recur_first_seen": "2026-11-18",
-      "recur_days": 15,
+      "recur_days": 16,
       "tags": [
         "政策獎勵"
       ],
-      "reason": "國際標準制定影響全球AI基礎設施規範",
+      "reason": "政策幹預影響供應鏈佈局",
       "coherent": true,
-      "size": 19,
-      "max_crawled_at": "2026-12-03 10:31:42",
+      "size": 37,
+      "max_crawled_at": "2026-12-03 22:30:42",
       "titles": [
-        "US says Singapore can shape standard for 'trusted AI data centres' - France 24",
-        "Singapore can shape standard for trusted AI data centres, says US economic affairs official - AsiaOne",
-        "US sees Singapore as setting the standard for AI data centres, says top US official Jacob Helberg - The Straits Times",
-        "US wants Singapore to help shape standards for trusted AI data centers - Superpower Daily",
-        "US Backs Singapore Trusted AI Data Center Model — CASRAI",
-        "US Urges Singapore to Set Standards for Trusted AI Data Centres - bsinews.id",
-        "US seeks Singapore’s help in setting trusted AI data centre standards - Singapore Business Review",
-        "US ‘impressed’ with Singapore’s export control cooperation",
-        "Singapore Praised for Backing US Chip Export Controls | Wisevoter",
-        "US says Singapore can shape standard for 'trusted AI data centres'",
-        "US seeks Singapore's help in setting trusted AI data centre standards",
-        "US says Singapore can shape standard for 'trusted AI data centers' - Tech Xplore",
-        "US sees Singapore as setting the standard for AI data centres, says top US official - The Business Times",
-        "Regulations on Remote AI Chip Access Are Reshaping Southeast Asian Investment Landscapes - 재경일보",
+        "Malaysia says it won’t limit foreign chip sales, respects US export rules — Briev",
+        "Malaysia agrees to US chip export rule for American firms, draws line on non-US investors: PM Anwar - The Straits Times",
+        "Malaysia Says It Will Enforce U.S. Chip Rules but Won’t Accept Investment Bans on China | Finexus",
+        "Malaysia rejects blanket US chip export restrictions on foreign investors - The Vibes",
+        "Malaysia asks US for list of Nvidia chip importers",
+        "Nvidia Faces Fresh Export Scrutiny as Malaysia Seeks Chip Buyer List",
+        "Anwar: Malaysia Won’t Accept US Chip Curbs On Non-American Investments",
+        "Malaysia Aligns with US Chip Export Rules While Protecting Non-US Investors | Perspecta News",
+        "Malaysia Seeks US Help to Identify Nvidia AI Chip Importers",
+        "Malaysia asks US for Nvidia chip buyer list to enforce curbs - The Business Times",
+        "Malaysia rejects conditions restricting foreign chip investments - NST Online",
+        "Malaysia rejects any conditions restricting chip investments from other countries",
+        "Malaysia US Chip Export Rules & Investor Stance - CASRAI",
+        "Malaysia seeks importer list from US to enforce Nvidia chip curbs - ET CIO SEA",
+        "Anwar: Malaysia will not restrict chip sales to China by non-US investors - NST Online",
+        "Malaysia Won't Agree to Curbs on Non-U.S. Companies' Chip Investments, Prime...",
+        "Govt won't accept conditions restricting Chinese, other foreign firms from investing in Malaysia and manufacturing chips for their home markets — Anwar",
+        "Malaysia rejects any conditions restricting chip investments from other countries | The Star",
+        "Malaysia Walks a Fine Line as US-China Chip Rivalry Reaches Its Shores - ExpatGo",
+        "Trump's AI Chip Controls and Malaysia's Data Centre Dilemma",
+        "US Export Controls Pressure Malaysia Data Centre Sector; RM123.5b Approved Investments - World Today Journal",
+        "‘Malaysia to comply with US rules on data centres’",
+        "Nvidia Reportedly Halts AI Server Shipments to Singapore, Malaysia, Thailand and Indonesia",
+        "Malaysia To Support, Comply With US Rules On Data Centres - BernamaBiz",
+        "‘Malaysia must stay neutral on chips issue’ - The Star",
+        "Malaysia remains realistic when evaluating investments - PM Anwar — urgent.news",
         "Nvidia's AI chip shipments paused in Southeast Asia - Bit2Me News",
+        "Regulations on Remote AI Chip Access Are Reshaping Southeast Asian Investment Landscapes - 재경일보",
+        "TDRI Warns US AI Chip Curbs Test Thailand Tech Strategy",
+        "Thailand Sees 0.7% Hit From US AI Chip Export Curbs",
         "US AI Chip Curbs Test Thailand’s Data Centre Pipeline and Regional Lenders - Thailand Business News",
-        "US State Department Praises Singapore as Model for Trusted AI Data Centers Under Chip Export Rules - CASRAI",
-        "ITW Asia 2026: Can Singapore’s infrastructure keep pace with AI demand? - Global Telecoms Business",
-        "Semiconductor supply chains facing new changes: Challenges for the region and Vietnam. - Vietnam.vn"
+        "Nvidia Faces Fresh China Chip Scrutiny as Gigabyte Traces Servers to Malaysia - TradingView",
+        "Thailand’s Data Center Fallout - by Ken Lohatepanont",
+        "A Chinese reseller is pitching Nvidia B300 servers stored in Malaysia to Russian...",
+        "NVIDIA สะเทือนฮับ Data Center ไทย       สหรัฐฯ เบรกส่งชิป AI สกัดจีน ลงทุน ไทย1.7 ล.ล.บาทเสี่ยงสะดุด"
       ],
       "urls": [
-        "https://www.france24.com/en/live-news/20261201-us-says-singapore-can-shape-standard-for-trusted-ai-data-centres",
-        "https://www.asiaone.com/singapore/singapore-ai-data-centre-standard-usa-jacob-helberg",
-        "https://www.straitstimes.com/world/united-states/us-sees-singapore-as-setting-the-standard-for-ai-data-centres-says-top-us-official-jacob-helberg",
-        "https://superpowerdaily.com/posts/us-wants-singapore-to-help-shape-standards-for-trusted-ai-data-centers",
-        "https://casrai.org/news/us-state-department-helberg-singapore-trusted-ai-data-centers-2026",
-        "https://bsinews.id/en/singapore-trusted-ai-data-centres",
-        "https://sbr.com.sg/information-technology/news/us-seeks-singapores-help-in-setting-trusted-ai-data-centre-standards",
-        "https://theedgemalaysia.com/node/828005",
-        "https://wisevoter.com/world/2026/12/01/singapore-backs-us-chip-export-controls",
-        "https://www.msn.com/en-us/technology/tech-companies/us-says-singapore-can-shape-standard-for-trusted-ai-data-centres/ar-AA2iBaAy",
-        "https://www.msn.com/en-sg/news/other/us-seeks-singapore-s-help-in-setting-trusted-ai-data-centre-standards/ar-AA2iIDLu",
-        "https://techxplore.com/news/2026-12-singapore-standard-ai-centers.html",
-        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTlvUVhsYWtGekRZdmpNZHpxYkswanJhR2J6NS1wWUhXejFtUWt1d2NkWndzd25BWXRoSW1pTExpMVhyWFkxVUV6YnR2eUFqWDcyRzRiTTVleXJnaEVnOFdHWm54S0JtOXk1ZWRNWW5sRzFjVEZUdVhsNHJweUs3ZnVYa1FiNUk1TlBFR2NET0Q0Y3BUUzh1SUFFeElNeW5oQUN6VTV0SDNPNURHZ1BfSzRqa1g?oc=5",
-        "https://news.jkn.co.kr/editions/english/post/1137536",
+        "https://briev.ai/story/malaysia-says-it-wont-limit-foreign-chip-sales-respects-d98b8196",
+        "https://www.straitstimes.com/asia/se-asia/malaysia-agrees-to-us-chip-export-rule-for-american-firms-draws-line-on-non-us-investors-pm-anwar",
+        "https://api.finexus.net/api/news/events/0f30b067-3a6a-42da-99ee-5daedde3c1e5/html",
+        "https://www.thevibes.com/articles/news/130207/malaysia-rejects-blanket-us-chip-export-restrictions-on-foreign-investors",
+        "https://www.yahoo.com/news/world/articles/malaysia-asks-us-list-nvidia-053621625.html",
+        "https://www.gurufocus.com/news/9232146/nvidia-faces-fresh-export-scrutiny-as-malaysia-seeks-chip-buyer-list",
+        "https://www.lowyat.net/2026/410672/malaysia-chip-curbs-non-us-investments/",
+        "https://perspecta.news/story/malaysia-aligns-with-us-chip-export-rules-while-protecting-1c129dd6-2f67-4c4f-81f0-803170dff7ff",
+        "https://www.unite.ai/malaysia-seeks-us-help-to-identify-nvidia-ai-chip-importers/",
+        "https://www.businesstimes.com.sg/international/asean/malaysia-asks-us-nvidia-chip-buyer-list-enforce-curbs",
+        "https://www.nst.com.my/amp/news/nation/2026/12/1589830/malaysia-rejects-conditions-restricting-foreign-chip-investments",
+        "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUHk2ZTcwbUJwc1EyNzEwYlR3b1Fpd1I1a1FBR2dZSkZXUmdtRHpZOFJiaGJBRjhBenhWNGdsdnJESDJOYU1fcURfbWlQVGJMRlNNNkRlSEFrenhwbVhXMVNBYTUySkh5N1dlS2ItVFpnTU4zYlpVYUpVckhKeWs3R0F0OE90cnRaX2tCM2dKRkF6d2dCbl9nUDNBZWl2Rk5RNHNubHJBMFRCTGtBbGlBTWtPT0dGbDB5TFdZ0gG7AUFVX3lxTE9QeTZlNzBtQnBzUTI3MTBiVHdvUWl3UjVrUUFHZ1lKRldSZ21Eelk4UmJoYkFGOEF6eFY0Z2x2ckRIMk5hTV9xRF9taVBUYkxGU002RGVIQWt6eHBtWFcxU0FhNTJKSHk3V2VLYi1UWmdNTjNiWlVhSlVySEp5azdHQXQ4T3RydFpfa0IzZ0pGQXp3Z0JuX2dQM0FlaXZGTlE0c25sckEwVEJMa0FsaUFNa09PR0ZsMHlMV1k?oc=5",
+        "https://mediaselangor.com/en/2026/12/410204",
+        "https://casrai.org/news/malaysia-anwar-us-chip-export-rules-non-us-investors-2026",
+        "https://ciosea.economictimes.indiatimes.com/news/policy/malaysia-seeks-importer-list-from-us-to-enforce-nvidia-chip-curbs/136322570",
+        "https://www.nst.com.my/amp/news/nation/2026/11/1589505/anwar-malaysia-will-not-restrict-chip-sales-china-non-us-investors",
+        "https://www.morningstar.com/news/dow-jones/20261201319/malaysia-wont-agree-to-curbs-on-non-us-companies-chip-investments-prime-minister-says",
+        "https://theedgemalaysia.com/node/828007",
+        "https://www.thestar.com.my/business/business-news/2026/12/01/malaysia-rejects-any-conditions-restricting-chip-investments-from-other-countries",
+        "https://www.expatgo.com/2026/12/02/malaysia-walks-a-fine-line-as-us-china-chip-rivalry-reaches-its-shores/",
+        "https://fulcrum.sg/article/commentaries/trumps-ai-chip-controls-and-malaysias-data-centre-dilemma/",
+        "https://world-today-journal.com/us-export-controls-pressure-malaysia-data-centre-sector-rm123-5b-approved-investments/",
+        "https://mediaselangor.com/en/2026/11/410067",
+        "https://apac.entrepreneur.com/business-news/nvidia-reportedly-halts-ai-server-shipments-to-singapore-malaysia-thailand-and-indonesia",
+        "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0V0FUdm93Z245eE5SMXV5NFhpaG1rNVRIenNIQWJqTmNTTEptQWgzRWZJZTM0SHFzMjdzSmhjT3ZMMU5hUDhoeGMtY3F0WXFHN1VBcw?oc=5",
+        "https://bernamabiz.com/news.php?id=2641488",
+        "https://www.thestar.com.my/news/nation/2026/12/02/malaysia-must-stay-neutral-on-chips-issue",
+        "https://urgent.news/2026/12/03/malaysia-remains-realistic-when-evaluating-investments-pm-anwar",
         "https://news.bit2me.com/en/nvidia-chips-ia-sudeste-asiatico/",
+        "https://news.jkn.co.kr/editions/english/post/1137536",
+        "https://thai.news/news/economy/tdri-us-ai-chip-export-controls-thailand-strategy-2026",
+        "https://thai.news/news/economy/thailand-commerce-ministry-us-ai-chip-curbs-0-7-percent",
         "https://www.thailand-business-news.com/asean/342207-us-ai-chip-curbs-test-thailands-data-centre-pipeline-and-regional-lenders",
-        "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDdfUVRKUmtUMllzNmU5c2JWZXJWcldQa0tmczN0TVBSYmt3TGZBaTFxUWowWm9GZWNBQTdqRnlxNTd6S21TUFZsWGxtcG5Md2pNSkRabUtmUjNMc1FJR3NGX01ud1Rpd2pVUmp2Z2ZndXJIRnpQdXlqbEl4dzVuZXpmTVFQTWs4ZkpsTlpLQ0pQUS1C?oc=5",
-        "https://capacityglobal.com/news/itw-asia-2026-can-singapores-infrastructure-keep-pace-with-ai-demand/",
-        "https://www.vietnam.vn/en/chuoi-cung-ung-ban-dan-truoc-bien-dong-moi-thach-thuc-cho-khu-vuc-va-viet-nam"
+        "https://www.tradingview.com/news/gurufocus:c46af725f094b:0-nvidia-faces-fresh-china-chip-scrutiny-as-gigabyte-traces-servers-to-malaysia/",
+        "https://www.coffeeparliament.com/p/thailands-data-center-fallout",
+        "https://www.yahoo.com/news/us/articles/chinese-reseller-pitching-nvidia-b300-010500087.html",
+        "https://mgronline.com/business/detail/9690000114028"
       ],
       "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics",
         "sea_electronics",
         "sea_electronics",
@@ -448,149 +407,102 @@
         "sea_electronics",
         "sea_electronics",
         "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics"
       ]
     },
     {
-      "event": "越南中國合資建廠擴產汽車與半導體",
-      "country": "VN",
-      "score": 75,
-      "score_model": 65,
-      "breadth_bonus": 10,
+      "event": "林德投資1.2億令吉擴產檳城氮氣",
+      "country": "MY",
+      "score": 73,
+      "score_model": 70,
+      "breadth_bonus": 3,
       "recur_penalty": 0,
       "official_sources": [],
-      "independent_outlets": 13,
-      "mirror_urls": 1,
+      "independent_outlets": 5,
+      "mirror_urls": 0,
       "recur_flag": "",
-      "recur_first_seen": "2026-12-01",
+      "recur_first_seen": "2026-12-02",
       "recur_days": 2,
       "tags": [
         "跨國投資",
         "擴產"
       ],
-      "reason": "越南擴大半導體製造基礎設施",
-      "coherent": false,
-      "size": 16,
-      "max_crawled_at": "2026-12-03 09:30:42",
-      "titles": [
-        "Vietnam-China JV launches autos factory, starts building chip, robotics plants - ET CIO",
-        "Vietnam and China Expand Technology Partnership with New Semiconductor and Robotics Manufacturing Projects - Bold News",
-        "China’s Chery Opens $319 Million Vietnam Car Project as Partnership Expands Into Chips and Robotics",
-        "Vietnam-China joint venture: Why are the two countries joining hands to build car, semiconductor and robotics plants?",
-        "Vietnam and China’s Chery Launch $319m Auto Plant, Expand Into Semiconductors and Robotics - Tekedia",
-        "Vietnam Launches $875M Automotive and Tech Plant Project – ICO Optics",
-        "Geleximco and Chery Launch Integrated Auto, Chip and Robot Production Hub in Vietnam | Finexus",
-        "Chery-Geleximco JV opens 120,000-unit car plant in Hung Yen, Vietnam",
-        "New $105M Vietnam Plant Boosts Tech Manufacturing Growth – ICO Optics",
-        "Vietnam advances $75m semiconductor packaging facility | IN Electronics & Design",
-        "Geleximco and Chery break ground on $75 million semiconductor plant in Vietnam - Vietnam Economic Times",
-        "Vietnam-China joint venture to build car, chip and robotics factories - IDNFinancials",
-        "Vietnam-China joint venture: Why are the two countries joining hands to build car, semiconductor and robotics plants? - Livemint",
-        "Vietnam’s $480 Million AI Data Center Is About to Break Ground - TechRepublic",
-        "TechNode Global on Facebook: \"Vietnam HCMC to begin building $480M data center on December 3 Starmason, a joint venture of Singapo…\"",
-        "Vietnam HCMC to begin building $480M data center on December 3 - TNGlobal"
-      ],
-      "urls": [
-        "https://cio.economictimes.indiatimes.com/news/corporate-news/vietnam-china-jv-launches-autos-factory-starts-building-chip-robotics-plants/136284367",
-        "https://boldnewsonline.com/vietnam-and-china-expand-technology-partnership-with-new-semiconductor-and-robotics-manufacturing-projects/",
-        "https://cn.ibtimes.com/chery-geleximco-open-vietnam-automotive-plant-1812876",
-        "https://www.livemint.com/news/world/vietnamchina-joint-venture-why-are-the-two-countries-joining-hands-to-build-car-semiconductor-and-robotics-plants-11796062104515.html",
-        "https://www.tekedia.com/vietnam-and-chinas-chery-launch-319m-auto-plant-expand-into-semiconductors-and-robotics/",
-        "https://www.ico-optics.org/vietnam-launches-875m-automotive-and-tech-plant-project/",
-        "https://api.finexus.net/api/news/events/ed5a5e9d-d812-46c0-abb9-de87286b8555/html",
-        "https://finance.yahoo.com/technology/articles/chery-geleximco-jv-opens-120-175535994.html",
-        "https://www.ico-optics.org/new-105m-vietnam-plant-boosts-tech-manufacturing-growth/",
-        "https://www.inelectronics.co.uk/vietnam-advances-75m-semiconductor-packaging-facility/",
-        "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQc0hWa0h0eW5zQ3Nid3g5bWRhM3NVMFo2dUo5UHVCRUtRanJqMmpvMmVFSWlXdFBDTU5nRHo5SG9FWjkzY1FwYmhneGRMbXZRa2JraUttbk9weGNDRzktNGd2RHN5WVk2UThuUWpzSkNhY0d4b1Y5bG9lcHc0UFFvSC1fc29kNDRiLU9CWDFHa3J6WlFDaWxHdG5ubWFSMmZKd1c4cHczTnE?oc=5",
-        "https://www.idnfinancials.com/news/72468/vietnam-china-joint-venture-to-build-car-chip-and-robotics-factories",
-        "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaldEZ0YwZDhBQzMxMVN6Nl9zTzREWFROakNQa2xqT19DZXA1LUpoazJBclZ6WHY5M0s3ZE9HT1VjNUlSUC1EdXljUnQ2UnVrODBRX2tDcmM1SC1KSUpHdEVKMkpxQmJEdnJIbjFCN25vaXVGTVhab2hMd01JUUI0b2lrd0l6SEJYbEVZRTdMRWc4cEhEdFJLcjVuR3NBY1U3eXkyNGtVbXlWMzU2aDJPTkR5ZUFjYXp2dkNlOHNFU1JfX2pXWlZuTjBkZVhkeXUtckh3SEZoeVRMckdVYjAtUUYxMUtPaGttcWQwczZOTFRuaXVNNzJzSnFCZC04QdIBgwJBVV95cUxQVlpVRDlNYkVjM0d1cGxjMDlkSm9GT3lDVWZGalRWdXpfLW10XzFPOTJydXpRNkdVVmdzeTRtcWZ5OWJyZ3dLNXJSRjFQdG5GYlJoZWJwT1gwM05TcU50c2tkeE5RdkoyWkRWNTI5Smt0NkY0R2tkT1llMWZzbTRzUkdNRV9Vczdfbmo3dGtkYlQ0cXd5dWNvSENHeUgwMjl2RXhfOXhNY1RQdTM4bHB5b2xNLVM1aFNKbS0yWG9WWWFaRy1VNTQ0WmlfM1I4Qk9fU2kyRC0xSlBlNFAxaXpPM25TejR0cWZSNmRtZWtnRjhISkxYYUhhMV9MVFREclVCN2dr?oc=5",
-        "https://www.techrepublic.com/article/news-vietnam-ai-data-center-groundbreaking-apac",
-        "https://www.facebook.com/TechNodeGlobal/posts/vietnam-hcmc-to-begin-building-480m-data-center-on-december-3starmason-a-joint-v/1614176380738244",
-        "https://technode.global/2026/11/30/vietnam-hcmc-to-begin-building-480m-data-center-on-december-3/"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "美國讚賞新加坡出口管制合作成效",
-      "country": "SG",
-      "score": 70,
-      "score_model": 70,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "2026-12-01",
-      "recur_days": 1,
-      "tags": [
-        "政策獎勵"
-      ],
-      "reason": "新加坡在半導體出口管制上的關鍵角色，影響區域供應鏈合規。",
+      "reason": "關鍵半導體製造氣體供應擴產，具供應鏈重要性。",
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-01 16:30:11",
+      "size": 5,
+      "max_crawled_at": "2026-12-03 21:30:42",
       "titles": [
-        "US ‘Impressed’ With Singapore’s Export Control Cooperation - Bloomberg.com"
+        "Linde Malaysia Invests Over RM120 Million In Batu Kawan Nitrogen Plant - PenangToday",
+        "Linde Malaysia to invest over RM120m in new Batu Kawan nitrogen plant - The Malaysian Reserve",
+        "Linde invests over RM120mil to expand nitrogen production in Penang - The Star",
+        "Linde Malaysia pumps RM120mil into Penang nitrogen expansion - NST Online",
+        "Linde invests over RM120mil to expand nitrogen production in Penang - KLSE Screener"
       ],
       "urls": [
-        "https://www.bloomberg.com/news/articles/2026-12-01/us-impressed-with-singapore-s-export-control-cooperation"
+        "https://penangtoday.my/business/10790/linde-malaysia-invests-over-rm120-million-in-batu-kawan-nitrogen-plant/",
+        "https://themalaysianreserve.com/2026/12/02/linde-malaysia-to-invest-over-rm120m-in-new-batu-kawan-nitrogen-plant/",
+        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdUpWeWtWRXV4Q0Fja0IzdjRISmJYZTlYekNBWGtPRzdKejRSNHh4M19LYTFEVjFtOGFwZDU2TUd5dENZbVplYS0xT180M3RJVjk1dUVIWTVMSFFRUlVieWdObjhyZDVaTGtvNVhlNFYtOHhFNTkwSGtRMWVodjI1ZUxlbGp3TlVnUTlRcmxWSkV3LTZIb2VlS0hvWEdzdkZYdWw4NWEwRUJRS3owQ042ZnNhOXhtb1VmZ1dKZXNObldTalc2SVg0?oc=5",
+        "https://www.nst.com.my/amp/business/corporate/2026/12/1590852/linde-malaysia-pumps-rm120mil-penang-nitrogen-expansion",
+        "https://www.klsescreener.com/v2/news/view/1838635/Linde_invests_over_RM120mil_to_expand_nitrogen_production_in_Penang"
       ],
       "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics"
       ]
     },
     {
-      "event": "泰國因資料中心進口激增創下貿易赤字紀錄",
+      "event": "泰國BOI新投資規則影響申報定價",
       "country": "TH",
       "score": 68,
       "score_model": 65,
       "breadth_bonus": 3,
       "recur_penalty": 0,
       "official_sources": [],
-      "independent_outlets": 4,
+      "independent_outlets": 6,
       "mirror_urls": 0,
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
       "tags": [
-        "資料中心",
-        "出口貿易"
+        "政策獎勵"
       ],
-      "reason": "反映泰國資料中心快速擴張對進出口與經濟結構的實質衝擊。",
-      "coherent": true,
-      "size": 4,
-      "max_crawled_at": "2026-12-03 02:00:49",
+      "reason": "BOI稅務規則調整，直接影響所有外商投資成本。",
+      "coherent": false,
+      "size": 7,
+      "max_crawled_at": "2026-12-03 14:31:42",
       "titles": [
-        "Thailand’s October current account deficit hits record US$7.2bn as data centre imports surge",
-        "Thailand’s Data Center Fallout - by Ken Lohatepanont",
+        "File in December or wait for January? Thailand's new BOI rules turn the filing month into a pricing decision – Spot News – SPOT NEWS",
+        "File in December or wait for January? Thailand's new BOI rules turn the filing month into a pricing decision",
+        "File in December or wait for January? Thailand's new BOI rules turn the filing month into a pricing decision - Voice of ASIA",
+        "Thailand BOI Sets Three-Pillar 2027 Investment Shift",
+        "KKPS Predicts FDI Normalization for Thai Industrial Estates in 2027, Favors WHA With THB5.5 Target",
         "Thailand Overhauls Its Data Center Regulatory Framework - Mayer Brown",
-        "Thailand’s October current account deficit hits record US$7.2bn as data centre imports surge - Nation Thailand"
+        "CGSI Remains ‘OW’ on Thai Industrial Estates Amid Regional Growth Opportunity and Short-Term Impact From US Tariffs - kaohoon international"
       ],
       "urls": [
-        "https://www.nationthailand.com/business/economy/40074125",
-        "https://www.coffeeparliament.com/p/thailands-data-center-fallout",
+        "https://getspotnews.com/biz/231761",
+        "https://www.net24.news/life/202615623",
+        "https://voiceofasean.com/newsroom/file-in-december-or-wait-for-january-thailands-new-boi-rules-turn-the-filing-month-into-a-pricing-decision/",
+        "https://thai.news/news/economy/boi-unveils-three-pillar-2027-thailand-investment-strategy",
+        "https://www.kaohooninternational.com/markets/595988",
         "https://www.mayerbrown.com/en/insights/publications/2026/11/thailand-overhauls-its-data-center-regulatory-framework",
-        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0MDhxWm90S2R1TFJaWmcxNEdwTUxYVm12UUFxRVJMZ0VuZExXRGkxQWF0dWtWckhRbUF1b3kyUmhPVzU5MW1LREtwbGJnT3oyemJTMG82WGw2b1RBeTdsc1pfLW8wU2s?oc=5"
+        "https://www.kaohooninternational.com/markets/595855"
       ],
       "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics",
         "sea_electronics",
         "sea_electronics",
@@ -598,39 +510,97 @@
       ]
     },
     {
-      "event": "林德氣體投資1.2億令吉擴充檳城氮氣產能",
-      "country": "MY",
-      "score": 68,
-      "score_model": 65,
-      "breadth_bonus": 3,
+      "event": "美支援新加坡制定可信AI資料中心標準",
+      "country": "SG",
+      "score": 65,
+      "score_model": 55,
+      "breadth_bonus": 10,
       "recur_penalty": 0,
       "official_sources": [],
-      "independent_outlets": 4,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "2026-12-02",
-      "recur_days": 1,
+      "independent_outlets": 17,
+      "mirror_urls": 3,
+      "recur_flag": "new",
+      "recur_first_seen": "2026-11-18",
+      "recur_days": 16,
       "tags": [
-        "設備材料",
-        "跨國投資"
+        "政策獎勵"
       ],
-      "reason": "關鍵電子特氣供應商擴產，直接支援馬來西亞半導體製造。",
+      "reason": "標準制定影響產業規範方向",
       "coherent": true,
-      "size": 4,
-      "max_crawled_at": "2026-12-02 21:30:42",
+      "size": 24,
+      "max_crawled_at": "2026-12-03 21:01:42",
       "titles": [
-        "Linde Malaysia pumps RM120mil into Penang nitrogen expansion - NST Online",
-        "Linde invests over RM120mil to expand nitrogen production in Penang - KLSE Screener",
-        "Linde invests over RM120mil to expand nitrogen production in Penang - The Star",
-        "Linde Malaysia to invest over RM120m in new Batu Kawan nitrogen plant - The Malaysian Reserve"
+        "US says Singapore can shape standard for 'trusted AI data centres' - France 24",
+        "Singapore can shape standard for trusted AI data centres, says US economic affairs official - AsiaOne",
+        "US seeks Singapore’s help in setting trusted AI data centre standards - Singapore Business Review",
+        "US Backs Singapore Trusted AI Data Center Model — CASRAI",
+        "US wants Singapore to help shape standards for trusted AI data centers - Superpower Daily",
+        "US sees Singapore as setting the standard for AI data centres, says top US official Jacob Helberg - The Straits Times",
+        "US Urges Singapore to Set Standards for Trusted AI Data Centres - bsinews.id",
+        "US ‘impressed’ with Singapore’s export control cooperation",
+        "Singapore Praised for Backing US Chip Export Controls | Wisevoter",
+        "US says Singapore can shape standard for 'trusted AI data centres'",
+        "Singapore Strengthens Semiconductor Research Th - Business News This Week",
+        "US seeks Singapore's help in setting trusted AI data centre standards",
+        "US says Singapore can shape standard for 'trusted AI data centers' - Tech Xplore",
+        "A*STAR-Lam Research tie-up to advance silicon photonics R&D in Singapore | Singapore Business Review",
+        "US sees Singapore as setting the standard for AI data centres, says top US official - The Business Times",
+        "Singapore courts AI firms in edge over rival Hong Kong",
+        "Singapore Emerges As Asia’s AI Hub As Anthropic And Mistral Expand Operations - Crowdfund Insider",
+        "A*STAR inks R&D pact with US semiconductor equipment maker Lam Research",
+        "Lam Research, A*STAR team up to advance silicon photonics in Singapore - Frontier Enterprise",
+        "Dozens of AI Companies Open or Expand Singapore Offices in 2026",
+        "Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore",
+        "US State Department Praises Singapore as Model for Trusted AI Data Centers Under Chip Export Rules - CASRAI",
+        "Lam Research partners Singapore’s A*STAR to accelerate R&D on silicon photonics - CRN Asia"
       ],
       "urls": [
-        "https://www.nst.com.my/amp/business/corporate/2026/12/1590852/linde-malaysia-pumps-rm120mil-penang-nitrogen-expansion",
-        "https://www.klsescreener.com/v2/news/view/1838635/Linde_invests_over_RM120mil_to_expand_nitrogen_production_in_Penang",
-        "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdUpWeWtWRXV4Q0Fja0IzdjRISmJYZTlYekNBWGtPRzdKejRSNHh4M19LYTFEVjFtOGFwZDU2TUd5dENZbVplYS0xT180M3RJVjk1dUVIWTVMSFFRUlVieWdObjhyZDVaTGtvNVhlNFYtOHhFNTkwSGtRMWVodjI1ZUxlbGp3TlVnUTlRcmxWSkV3LTZIb2VlS0hvWEdzdkZYdWw4NWEwRUJRS3owQ042ZnNhOXhtb1VmZ1dKZXNObldTalc2SVg0?oc=5",
-        "https://themalaysianreserve.com/2026/12/02/linde-malaysia-to-invest-over-rm120m-in-new-batu-kawan-nitrogen-plant/"
+        "https://www.france24.com/en/live-news/20261201-us-says-singapore-can-shape-standard-for-trusted-ai-data-centres",
+        "https://www.asiaone.com/singapore/singapore-ai-data-centre-standard-usa-jacob-helberg",
+        "https://sbr.com.sg/information-technology/news/us-seeks-singapores-help-in-setting-trusted-ai-data-centre-standards",
+        "https://casrai.org/news/us-state-department-helberg-singapore-trusted-ai-data-centers-2026",
+        "https://superpowerdaily.com/posts/us-wants-singapore-to-help-shape-standards-for-trusted-ai-data-centers",
+        "https://www.straitstimes.com/world/united-states/us-sees-singapore-as-setting-the-standard-for-ai-data-centres-says-top-us-official-jacob-helberg",
+        "https://bsinews.id/en/singapore-trusted-ai-data-centres",
+        "https://theedgemalaysia.com/node/828005",
+        "https://wisevoter.com/world/2026/12/01/singapore-backs-us-chip-export-controls",
+        "https://www.msn.com/en-us/technology/tech-companies/us-says-singapore-can-shape-standard-for-trusted-ai-data-centres/ar-AA2iBaAy",
+        "https://businessnewsthisweek.com/business/singapore-strengthens-semiconductor-research-through-silicon-photonics-collaboration/",
+        "https://www.msn.com/en-sg/news/other/us-seeks-singapore-s-help-in-setting-trusted-ai-data-centre-standards/ar-AA2iIDLu",
+        "https://techxplore.com/news/2026-12-singapore-standard-ai-centers.html",
+        "https://sbr.com.sg/information-technology/news/astar-lam-research-tie-advance-silicon-photonics-rd-in-singapore",
+        "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVTlvUVhsYWtGekRZdmpNZHpxYkswanJhR2J6NS1wWUhXejFtUWt1d2NkWndzd25BWXRoSW1pTExpMVhyWFkxVUV6YnR2eUFqWDcyRzRiTTVleXJnaEVnOFdHWm54S0JtOXk1ZWRNWW5sRzFjVEZUdVhsNHJweUs3ZnVYa1FiNUk1TlBFR2NET0Q0Y3BUUzh1SUFFeElNeW5oQUN6VTV0SDNPNURHZ1BfSzRqa1g?oc=5",
+        "https://theedgemalaysia.com/node/828072",
+        "https://sg.news.yahoo.com/singapore-courts-ai-firms-in-edge-over-rival-hong-kong-041127071.html",
+        "https://www.crowdfundinsider.com/2026/12/326355-singapore-emerges-as-asias-ai-hub-as-anthropic-and-mistral-expand-operations/",
+        "https://www.straitstimes.com/business/astar-inks-rd-pact-with-us-semiconductor-equipment-maker-lam-research",
+        "https://www.frontier-enterprise.com/lam-research-astar-team-up-to-advance-silicon-photonics-in-singapore/",
+        "https://www.gate.com/en-us/news/detail/dozens-of-ai-companies-open-or-expand-singapore-offices-in-2026-17945305",
+        "https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/",
+        "https://news.google.com/rss/articles/CBMilAFBVV95cUxORDdfUVRKUmtUMllzNmU5c2JWZXJWcldQa0tmczN0TVBSYmt3TGZBaTFxUWowWm9GZWNBQTdqRnlxNTd6S21TUFZsWGxtcG5Md2pNSkRabUtmUjNMc1FJR3NGX01ud1Rpd2pVUmp2Z2ZndXJIRnpQdXlqbEl4dzVuZXpmTVFQTWs4ZkpsTlpLQ0pQUS1C?oc=5",
+        "https://www.crnasia.com/news/2026/components-and-peripherals/lam-research-aims-to-advance-capabilities-in-next-generation"
       ],
       "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "edge_markets",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "edge_markets",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics",
         "sea_electronics",
         "sea_electronics",
@@ -638,7 +608,7 @@
       ]
     },
     {
-      "event": "KLA於新加坡擴建半導體裝置製造廠",
+      "event": "KLA擴建新加坡半導體裝置廠",
       "country": "SG",
       "score": 63,
       "score_model": 75,
@@ -649,12 +619,12 @@
       "mirror_urls": 0,
       "recur_flag": "followup",
       "recur_first_seen": "2026-11-20",
-      "recur_days": 10,
+      "recur_days": 11,
       "tags": [
         "設備材料",
         "擴產"
       ],
-      "reason": "國際大廠在新加坡實體擴產具指標性",
+      "reason": "裝置龍頭實體擴產具指標意義",
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-01 20:30:42",
@@ -669,50 +639,8 @@
       ]
     },
     {
-      "event": "Lam Research與A*STAR合作研發矽光子",
-      "country": "SG",
-      "score": 63,
-      "score_model": 60,
-      "breadth_bonus": 3,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 5,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "2026-12-01",
-      "recur_days": 2,
-      "tags": [
-        "設備材料"
-      ],
-      "reason": "國際大廠與當地機構技術合作具前瞻性",
-      "coherent": true,
-      "size": 5,
-      "max_crawled_at": "2026-12-02 10:30:42",
-      "titles": [
-        "A*STAR-Lam Research tie-up to advance silicon photonics R&D in Singapore | Singapore Business Review",
-        "Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore",
-        "Lam Research, A*STAR team up to advance silicon photonics in Singapore - Frontier Enterprise",
-        "Lam Research partners Singapore’s A*STAR to accelerate R&D on silicon photonics - CRN Asia",
-        "A*STAR inks R&D pact with US semiconductor equipment maker Lam Research"
-      ],
-      "urls": [
-        "https://sbr.com.sg/information-technology/news/astar-lam-research-tie-advance-silicon-photonics-rd-in-singapore",
-        "https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/",
-        "https://www.frontier-enterprise.com/lam-research-astar-team-up-to-advance-silicon-photonics-in-singapore/",
-        "https://www.crnasia.com/news/2026/components-and-peripherals/lam-research-aims-to-advance-capabilities-in-next-generation",
-        "https://www.straitstimes.com/business/astar-inks-rd-pact-with-us-semiconductor-equipment-maker-lam-research"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "新加坡老舊資料中心面臨能效法規挑戰",
-      "country": "SG",
+      "event": "Kinergy獲Gamuda額外8550萬令吉資料中心標案",
+      "country": "MY",
       "score": 60,
       "score_model": 60,
       "breadth_bonus": 0,
@@ -721,145 +649,12 @@
       "independent_outlets": 1,
       "mirror_urls": 0,
       "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
+      "recur_first_seen": "2026-12-02",
+      "recur_days": 2,
       "tags": [
         "資料中心"
       ],
-      "reason": "新加坡資料中心能效規範影響營運成本與擴產進度。",
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-03 03:30:42",
-      "titles": [
-        "Upgrade or retire? Singapore’s ageing data centres face reckoning under new efficiency rules"
-      ],
-      "urls": [
-        "https://www.businesstimes.com.sg/companies-markets/upgrade-or-retire-singapores-ageing-data-centres-face-reckoning-under-new-efficiency-rules"
-      ],
-      "sources": [
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "馬來西亞擬對資料中心實施多級電價並審視用水",
-      "country": "MY",
-      "score": 58,
-      "score_model": 75,
-      "breadth_bonus": 1,
-      "recur_penalty": 18,
-      "official_sources": [],
-      "independent_outlets": 3,
-      "mirror_urls": 0,
-      "recur_flag": "followup",
-      "recur_first_seen": "2026-10-16",
-      "recur_days": 13,
-      "tags": [
-        "資料中心",
-        "政策獎勵"
-      ],
-      "reason": "馬來西亞針對資料中心能源與用水監管，影響產業基礎設施成本。",
-      "coherent": true,
-      "size": 5,
-      "max_crawled_at": "2026-12-02 10:30:42",
-      "titles": [
-        "Govt scrutinising data centre entry to ensure balance in energy supply — Akmal Nasrullah",
-        "Malaysia's electricity demand set to surge by 2050 as data centres multiply - ET CIO SEA",
-        "Anwar says govt mulling multi-tier electricity rates for data centres, no hike for domestic users",
-        "Commentary: Maintaining existing power plants is critical to Malaysia’s digital future",
-        "Johor approves 21 MLD of treated water for 19 data centres"
-      ],
-      "urls": [
-        "https://theedgemalaysia.com/node/828036",
-        "https://ciosea.economictimes.indiatimes.com/news/data-center/malaysias-electricity-demand-set-to-surge-by-2050-as-data-centres-multiply/136287295",
-        "https://theedgemalaysia.com/node/828174",
-        "https://theedgemalaysia.com/node/828010",
-        "https://www.construction-intelligence.asia/malaysias-johor-gives-data-centres-under-a-third-of-the-treated-water-they/"
-      ],
-      "sources": [
-        "edge_markets",
-        "sea_electronics",
-        "edge_markets",
-        "edge_markets",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "臺灣Hiwin擴大馬來西亞半導體業務佈局",
-      "country": "MY",
-      "score": 55,
-      "score_model": 55,
-      "breadth_bonus": 6,
-      "recur_penalty": 6,
-      "official_sources": [],
-      "independent_outlets": 7,
-      "mirror_urls": 1,
-      "recur_flag": "followup",
-      "recur_first_seen": "2026-10-09",
-      "recur_days": 5,
-      "tags": [
-        "擴產",
-        "跨國投資"
-      ],
-      "reason": "關鍵零元件供應商擴張具供應鏈意義",
-      "coherent": false,
-      "size": 11,
-      "max_crawled_at": "2026-12-02 20:31:42",
-      "titles": [
-        "AWS sees Malaysia as emerging AI data centre hub - The Malaysian Reserve",
-        "AI boom opens new opportunities for Malaysia-Taiwan semiconductor partnership - KLSE Screener",
-        "Taiwan's Hiwin expands into Malaysia's semiconductor hub - Taiwan News",
-        "AI demand, tech exemptions to cushion Malaysia from US tariffs - RHB",
-        "Malaysia-Taiwan semiconductor ties benefit from AI-driven supply chain shift - Traders Union",
-        "Malaysia To Tighten Data Centre Investment Approvals To Safeguard Energy Supply - BusinessToday Malaysia",
-        "Malaysia's tech sector faces US tariff headwinds, but long-term semiconductor outlook intact - Apex - TNGlobal",
-        "Industrial Parks, Data Centre Seen As Growth Areas For Mah Sing - BusinessToday Malaysia",
-        "Hiwin establishes Malaysia subsidiary amid SEA semiconductor growth - digitimes",
-        "Fitch Revises Malaysia's Outlook to Positive on Semiconductor Strength - marketscreener.com"
-      ],
-      "urls": [
-        "https://themalaysianreserve.com/2026/12/01/aws-sees-malaysia-as-emerging-ai-data-centre-hub/",
-        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUtPZHY3ZlVpN0lSQWNFV2VaNE4xVXRpM083WlJsbUQ3T1djRmgyV1RJX0ZWeHdQLUpPV2JPRm9rUlZHb0JYVTYyc19SRVhsMkZiZ0VJcnlDSzhtWG5tV2tuTGFIWnNvZGlna2JTUHdoWTlNUGdpMWYxYUdXbzlGNG5MNTR3VHRkWkZ4WF91ZnBWcWdjS2p3?oc=5",
-        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUk91WUhsVGV5dGJRaF9OTjdRLVhSSUtIbXZ0eFdXTEZkQjBlR3MycnV4czV5TDBleENkbVhsR25YNFhZTkFVVkdkS0NQVTlsZDRkdGd2Q0FBWnFxMWZqQ1RxdGNBZ1RfWmFZWmpWbnpzNHdrRnNua09Mb2N0U0RnbFN0RWpBVnF2c1lRLWhzRHRfZlA5eWpKR2I2elBwYTU3cFNac3A0MzlyYktPWFQ3cktTa0k3TTF2TUhWZGVLOGJKempWeVE?oc=5",
-        "https://www.taiwannews.com.tw/en/news/6483180",
-        "https://technode.global/2026/12/01/ai-demand-tech-exemptions-to-cushion-malaysia-from-us-tariffs-rhb/",
-        "https://tradersunion.com/news/companies/show/4482634-malaysia-taiwan-semiconductor-ai-supply-chain/",
-        "https://www.businesstoday.com.my/2026/12/01/malaysia-to-tighten-data-centre-investment-approvals-to-safeguard-energy-supply/",
-        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWRMcHdtcUUzNk9YRTVmeTJSdE90SGJDdGEwenF5ZFFxenJlQzVZb25HU1Z1bTBIUm1QejVYSEpDaWtFajZkZU5NdHRIZlh6Yi14bFh4Qm1KM2p1TFRRdnRybkRDYjN2TURKRWdlMUVaNjdaY2kxQVJSREJBWFA2QzBPVFlvSFpJd0hNWXY5ZGtqeURsMVg3ZWtZNFpGblBHNFY4QUFzNWQ2NTJLaE40dUhoRU9wdU96WUFha2JOTVU1c2FkMFM2SWRrVQ?oc=5",
-        "https://www.businesstoday.com.my/2026/12/01/industrial-parks-data-centre-seen-as-growth-areas-for-mah-sing/",
-        "https://www.digitimes.com/news/a20261201PD223/subsidiary-hiwin-technologies-equipment-asia-testing.html",
-        "https://www.marketscreener.com/news/fitch-revises-malaysia-s-outlook-to-positive-on-semiconductor-strength-ce7851dcd981f021"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "Kinergy獲Gamuda額外8550萬令吉資料中心工程",
-      "country": "MY",
-      "score": 55,
-      "score_model": 55,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "2026-12-02",
-      "recur_days": 1,
-      "tags": [
-        "EMS代工"
-      ],
-      "reason": "具體合約金額，反映馬來西亞資料中心建設活動。",
+      "reason": "大型基礎建設合約，帶動當地EMS與工程需求。",
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-01 14:30:11",
@@ -874,41 +669,91 @@
       ]
     },
     {
-      "event": "日本NGK投資6.2億令吉於馬來西亞設廠",
-      "country": "MY",
-      "score": 53,
+      "event": "越南推動半導體產業生態系發展",
+      "country": "VN",
+      "score": 56,
       "score_model": 50,
-      "breadth_bonus": 3,
+      "breadth_bonus": 6,
       "recur_penalty": 0,
       "official_sources": [],
-      "independent_outlets": 5,
+      "independent_outlets": 11,
       "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "2026-12-01",
-      "recur_days": 2,
+      "recur_flag": "new",
+      "recur_first_seen": "2026-10-09",
+      "recur_days": 23,
       "tags": [
-        "擴產",
-        "跨國投資"
+        "政策獎勵"
       ],
-      "reason": "半導體零元件製造商實體投資擴充產能",
+      "reason": "國家戰略定位影響長期投資流向",
       "coherent": true,
-      "size": 5,
-      "max_crawled_at": "2026-12-02 11:30:42",
+      "size": 22,
+      "max_crawled_at": "2026-12-03 20:30:42",
       "titles": [
-        "Japan’s NGK Corporation To Invest RM620.96 Mln In Malaysia Plant - BernamaBiz",
-        "Japan's NGK Corporation To Invest RM620.96 Mln In Malaysia Plant",
-        "Japan’s NGK to invest RM620 mil for new manufacturing site in Malaysia - The Edge Malaysia",
-        "NGK Corporation labur RM620 juta buka kilang komponen semikonduktor di Malaysia | DagangNews - Berita Bisnes Anda",
-        "NGK invests ¥206.5B to boost semiconductor parts capacity in Japan, US, Malaysia | News Minimalist"
+        "Vietnam seeks opportunities to break through in the semiconductor value chain. - Vietnam.vn",
+        "Developing the semiconductor ecosystem and enhancing Vietnam's position in the global value chain. - Vietnam.vn",
+        "Vietnam Semiconductors to Reach $23 Billion in Revenue | One Step Closer to National Goal",
+        "Deputy Prime Minister Ho Quoc Dung: Vietnam has many advantages to become a leading semiconductor destination in the region - Vietnam Economic Times",
+        "Vietnam cannot rely solely on chip assembly: Southeast Asian semiconductor industry leader - VnExpress International",
+        "The government is ready to support investors in the semiconductor industry. - Vietnam.vn",
+        "Ahead of SEMIEXPO Vietnam 2026: What opportunities will Long Thanh Airport open up for Vietnam's semiconductor supply chain? - Vietnam.vn",
+        "Developing the semiconductor industry from the capabilities of domestic enterprises. - Vietnam.vn",
+        "Long Thanh Airport opens up new opportunities for Vietnam's semiconductor supply chain. - Vietnam.vn",
+        "Viet Nam emerges as world’s eighth largest chip exporter - en.baochinhphu.vn",
+        "Ho Chi Minh City: Strengthening connections within the global semiconductor industry value chain. - Vietnam.vn",
+        "Vietnam transforms aspirations into tangible capabilities in the global semiconductor value chain. - Vietnam.vn",
+        "Vietnam Must Pivot to High-Value Chip Design to Sustain Semiconductor Growth — TechNewsReel",
+        "Long Thanh Airport opens opportunities for Vietnam’s chip industry - Vietnam Economic Times",
+        "Decision 2320/QD-TTg: Vietnam prioritizes foreign investment in 5 areas of the semiconductor and electronics industries - LuatVietnam",
+        "What Does America’s Chip Industry See in Vietnam?",
+        "Vietnam ranks among world's leading chip exporters - VnExpress International",
+        "Vietnam Boosts Semiconductor Growth Through Strategic Global Partnerships – ICO Optics",
+        "Semiconductor supply chains facing new changes: Challenges for the region and Vietnam. - Vietnam.vn",
+        "Vietnam steers foreign chip investment toward design, packaging, data centers",
+        "Vietnam steers foreign chip investment toward design, packaging, data centers - digitimes",
+        "Huy động nguồn lực quốc tế phát triển công nghiệp bán dẫn, điện tử Việt Nam"
       ],
       "urls": [
-        "https://www.bernamabiz.com/news.php?id=2642327",
-        "https://www.bernama.com/en/region/news.php?id=2642327",
-        "https://theedgemalaysia.com/node/828067",
-        "https://www.dagangnews.com/article/terkini/ngk-corporation-labur-rm620-juta-buka-kilang-komponen-semikonduktor-di-malaysia-78598",
-        "https://www.newsminimalist.com/articles/ngk-invests-yen2065b-to-boost-semiconductor-parts-capacity-in-japan-us-malaysia-a5f9a3a3"
+        "https://www.vietnam.vn/en/viet-nam-tim-co-hoi-but-pha-trong-chuoi-gia-tri-ban-dan",
+        "https://www.vietnam.vn/en/phat-trien-he-sinh-thai-ban-dan-nang-cao-vi-the-viet-nam-trong-chuoi-gia-tri-toan-cau",
+        "https://note.com/gonviet/n/n804fef6f4b3f?hl=en",
+        "https://en.vneconomy.vn/deputy-prime-minister-ho-quoc-dung-vietnam-has-many-advantages-to-become-a-leading-semiconductor-destination-in-the-region.htm",
+        "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-cannot-rely-solely-on-chip-assembly-southeast-asian-semiconductor-industry-leader-5149256.html",
+        "https://www.vietnam.vn/en/chinh-phu-san-sang-dong-hanh-cung-cac-nha-dau-tu-vao-nganh-cong-nghiep-ban-dan",
+        "https://www.vietnam.vn/en/truoc-them-semiexpo-viet-nam-2026-san-bay-long-thanh-mo-ra-co-hoi-gi-cho-chuoi-cung-ung-ban-dan-viet-nam",
+        "https://www.vietnam.vn/en/phat-trien-cong-nghiep-ban-dan-tu-nang-luc-doanh-nghiep-noi",
+        "https://www.vietnam.vn/en/san-bay-long-thanh-mo-ra-co-hoi-moi-cho-chuoi-cung-ung-ban-dan-viet-nam",
+        "https://en.baochinhphu.vn/viet-nam-emerges-as-worlds-eighth-largest-chip-exporter-111261201154411955.htm",
+        "https://www.vietnam.vn/en/tp-ho-chi-minh-tang-cuong-ket-noi-chuoi-gia-tri-cong-nghiep-ban-dan-toan-cau",
+        "https://www.vietnam.vn/en/viet-nam-chuyen-khat-vong-thanh-nang-luc-thuc-chat-trong-chuoi-gia-tri-ban-dan-toan-cau",
+        "https://technewsreel.com/semiconductors-and-chips/vietnam-must-pivot-to-high-value-chip-design-to-sustain-semiconductor-growth",
+        "https://en.vneconomy.vn/long-thanh-airport-opens-opportunities-for-vietnams-chip-industry.htm",
+        "https://english.luatvietnam.vn/legal-updates/decision-2320-qd-ttg-vietnam-prioritizes-foreign-investment-in-5-areas-of-the-semiconductor-and-electronics-industries-892-116435-article.html",
+        "https://vietnamsignals.substack.com/p/what-does-americas-chip-industry",
+        "https://e.vnexpress.net/news/tech/vietnam-innovation/vietnam-ranks-among-world-s-leading-chip-exporters-5150616.html",
+        "https://www.ico-optics.org/vietnam-boosts-semiconductor-growth-through-strategic-global-partnerships/",
+        "https://www.vietnam.vn/en/chuoi-cung-ung-ban-dan-truoc-bien-dong-moi-thach-thuc-cho-khu-vuc-va-viet-nam",
+        "https://www.digitimes.com/news/a20261202VL209/design-packaging-data-investment-testing.html?chid=10",
+        "https://www.digitimes.com/news/a20261202VL209/design-packaging-data-investment-testing.html",
+        "https://via.gov.vn/tin-tuc/t25392/huy-dong-nguon-luc-quoc-te-phat-trien-cong-nghiep-ban-dan-dien-tu-viet-nam"
       ],
       "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
         "sea_electronics",
         "sea_electronics",
         "sea_electronics",
@@ -917,159 +762,10 @@
       ]
     },
     {
-      "event": "Bitdeer在柔佛租賃65MW資料中心",
+      "event": "TM與依斯干達科技園簽建資料中心合約",
       "country": "MY",
-      "score": 46,
-      "score_model": 45,
-      "breadth_bonus": 1,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 3,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "tags": [
-        "資料中心"
-      ],
-      "reason": "大型AI資料中心進駐反映當地需求增長",
-      "coherent": false,
-      "size": 3,
-      "max_crawled_at": "2026-12-02 18:00:57",
-      "titles": [
-        "Crescendo extends deadline for RM346m Johor data centre land sale amid pending power, regulatory approvals - The Malaysian Reserve",
-        "Crescendo delays Johor land sale to Digital Edge over power supply, task force approvals",
-        "Bitdeer AI to lease 65MW data center in Johor, Malaysia - DCD"
-      ],
-      "urls": [
-        "https://themalaysianreserve.com/2026/12/02/crescendo-extends-deadline-for-rm346m-johor-data-centre-land-sale-amid-pending-power-regulatory-approvals/",
-        "https://theedgemalaysia.com/node/828218",
-        "https://www.datacenterdynamics.com/en/news/bitdeer-ai-to-lease-65mw-data-center-in-johor-malaysia/"
-      ],
-      "sources": [
-        "sea_electronics",
-        "edge_markets",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "泰國分析師看好AI與半導體投資契機",
-      "country": "TH",
-      "score": 46,
-      "score_model": 45,
-      "breadth_bonus": 1,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 3,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "tags": [
-        "AI算力"
-      ],
-      "reason": "屬市場觀點與預測，非具體產業事件或政策落地。",
-      "coherent": true,
-      "size": 3,
-      "max_crawled_at": "2026-12-03 04:30:42",
-      "titles": [
-        "กรุงศรี ชี้ ไทยจังหวะดี รับลงทุน AI-เซมิคอนดักเตอร์ ต่อยอดเศรษฐกิจ",
-        "กรุงศรี ชี้ ไทยจังหวะดี รับลงทุน AI-เซมิคอนดักเตอร์ ต่อยอดเศรษฐกิจ - ลงทุนไทย | เศรษฐกิจไทย ข่าว",
-        "ปฐม อินทโรดม ชวนมองให้ลึก ปม วราวุธ ดันไทยลุยอุตสาหกรรมชิป แนะพลิกวิกฤต NVIDIA คุมเข้ม เป็นโอกาสเร่งปั้นระบบ AI - แนวหน้า"
-      ],
-      "urls": [
-        "https://www.thansettakij.com/finance/675049",
-        "https://th.headtopics.com/news/358536193640359159565-90346705",
-        "https://www.naewna.com/n/top-stories/206838/"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "新加坡晶片初創公司Acrab量產邊緣AI晶片",
-      "country": "SG",
-      "score": 43,
-      "score_model": 40,
-      "breadth_bonus": 3,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 5,
-      "mirror_urls": 1,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "tags": [
-        "AI算力"
-      ],
-      "reason": "新產品量產具技術突破但規模尚小",
-      "coherent": false,
-      "size": 6,
-      "max_crawled_at": "2026-12-03 10:31:42",
-      "titles": [
-        "Singapore Emerges As Asia’s AI Hub As Anthropic And Mistral Expand Operations - Crowdfund Insider",
-        "Singapore courts AI firms in edge over rival Hong Kong",
-        "Singapore chip startup enters edge computing race · Matrix News",
-        "A Singapore Startup Self-Funded an AI Chip and Is Now Raising $29M: the 5 Hiring Signals for Semiconductor and ML Infrastructure Employers",
-        "Singapore Chip Startup Acrab's Edge AI Chip Enters Mass Production, Claims 7.5x Apple M4 Pro Prefill Speed｜N環球"
-      ],
-      "urls": [
-        "https://www.crowdfundinsider.com/2026/12/326355-singapore-emerges-as-asias-ai-hub-as-anthropic-and-mistral-expand-operations/",
-        "https://theedgemalaysia.com/node/828072",
-        "https://sg.news.yahoo.com/singapore-courts-ai-firms-in-edge-over-rival-hong-kong-041127071.html",
-        "https://web.matrixnews.in/news/kjp7tb27nei6w/singapore-chip-startup-enters-edge-computing-race",
-        "https://hiredeveloper.sg/employer-blog/symatics-29-million-singapore-ai-inference-chip-november-2026-semiconductor-engineer-hiring",
-        "https://nglobenews.com/en/article/singapore-acrab-gelix1-edge-ai-chip-2026-12-02"
-      ],
-      "sources": [
-        "sea_electronics",
-        "edge_markets",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "新加坡強化東協日本供應鏈合作",
-      "country": "SG",
-      "score": 41,
-      "score_model": 40,
-      "breadth_bonus": 1,
-      "recur_penalty": 0,
-      "official_sources": [],
-      "independent_outlets": 2,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "tags": [
-        "跨國投資"
-      ],
-      "reason": "屬外交與政策意向，無具體產業投資承諾。",
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-12-02 20:31:42",
-      "titles": [
-        "Singapore targets stronger ASEAN-Japan supply chains in 2027 - Singapore Business Review",
-        "Semiconductors, Energy, Maritime Security Could Shape Next Phase Of Malaysia-Japan Ties - Bernama"
-      ],
-      "urls": [
-        "https://sbr.com.sg/economy/news/singapore-targets-stronger-asean-japan-supply-chains-in-2027",
-        "https://www.bernama.com/en/world/news.php?id=2642641"
-      ],
-      "sources": [
-        "sea_electronics",
-        "sea_electronics"
-      ]
-    },
-    {
-      "event": "TM與依斯干達科技園簽約建資料中心",
-      "country": "MY",
-      "score": 40,
-      "score_model": 40,
+      "score": 55,
+      "score_model": 55,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "official_sources": [],
@@ -1079,9 +775,10 @@
       "recur_first_seen": "2026-12-02",
       "recur_days": 1,
       "tags": [
-        "資料中心"
+        "資料中心",
+        "跨國投資"
       ],
-      "reason": "本地電信商投資反映基礎設施建設需求",
+      "reason": "本地龍頭參與基建具示範效應",
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-01 12:31:11",
@@ -1096,10 +793,97 @@
       ]
     },
     {
-      "event": "新加坡晶片初創公司Featherless開發邊緣運算",
+      "event": "馬來西亞重申晶片投資開放立場",
+      "country": "MY",
+      "score": 54,
+      "score_model": 60,
+      "breadth_bonus": 6,
+      "recur_penalty": 12,
+      "official_sources": [],
+      "independent_outlets": 9,
+      "mirror_urls": 4,
+      "recur_flag": "followup",
+      "recur_first_seen": "2026-11-20",
+      "recur_days": 10,
+      "tags": [
+        "政策獎勵"
+      ],
+      "reason": "政策明確性影響外商決策信心",
+      "coherent": true,
+      "size": 20,
+      "max_crawled_at": "2026-12-03 22:00:42",
+      "titles": [
+        "Malaysia wants global chipmakers to do their part as US curbs export of advanced semiconductors - The Sun Malaysia",
+        "Malaysia open to US chip investments but rejects restrictions on other countries - The Sun Malaysia",
+        "Malaysia rejects US restrictions on other countries’ chip investments, says Anwar - The Malaysian Reserve",
+        "Malaysian Semiconductor Industry Seeks Clarity on US Chip Export Rules | Technology And Trade",
+        "U.S. AI chip policy casts a shadow over Malaysia’s semiconductor ambitions - Traders Union",
+        "Malaysia asks US for list of Nvidia chip importers to enforce export controls - South China Morning Post",
+        "Malaysia Accepts US Chip Restrictions for American Firms but Rejects Limits on Other Investors | Business",
+        "Malaysia wants global chipmakers to do their part as US curbs export of advanced semiconductors",
+        "Malaysia's tech sector faces US tariff headwinds, but long-term semiconductor outlook intact - Apex - TNGlobal",
+        "AI demand, tech exemptions to cushion Malaysia from US tariffs - RHB",
+        "AI boom opens new opportunities for Malaysia-Taiwan semiconductor partnership - KLSE Screener",
+        "Malaysia's AI investment boom to support growth, but chip curbs pose risks - TNGlobal",
+        "Malaysia rejects conditions barring China firms from chip investments",
+        "Taiwan's Hiwin expands into Malaysia's semiconductor hub - Taiwan News",
+        "Malaysia-Taiwan semiconductor ties benefit from AI-driven supply chain shift - Traders Union",
+        "AI investments no silver bullet for Malaysia's growth challenges - KLSE Screener",
+        "Malaysia asks US for list of Nvidia chip importers to enforce export controls",
+        "Malaysia Won't Agree to Curbs on Non-U.S. Companies' Chip Investments, Prime Minister Says",
+        "Fitch Revises Malaysia's Outlook to Positive on Semiconductor Strength - marketscreener.com",
+        "Hiwin establishes Malaysia subsidiary amid SEA semiconductor growth - digitimes"
+      ],
+      "urls": [
+        "https://thesun.my/business/malaysia-wants-global-chipmakers-to-do-their-part-as-us-curbs-export-of-advanced-semiconductors/",
+        "https://thesun.my/news/malaysia-open-to-us-chip-investments-but-rejects-restrictions-on-other-countries/",
+        "https://themalaysianreserve.com/2026/12/01/malaysia-rejects-us-restrictions-on-other-countries-chip-investments-says-anwar/",
+        "https://my.headtopics.com/news/malaysian-semiconductor-industry-seeks-clarity-on-us-chip-90363880",
+        "https://tradersunion.com/news/geopolitics-trade/show/4517591-us-ai-chip-controls-impact-malaysia/",
+        "https://amp.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls",
+        "https://my.headtopics.com/news/malaysia-accepts-us-chip-restrictions-for-american-firms-90332411",
+        "https://thesun.my/news/malaysia-wants-global-chipmakers-to-do-their-part-as-us-curbs-export-of-advanced-semiconductors/",
+        "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSWRMcHdtcUUzNk9YRTVmeTJSdE90SGJDdGEwenF5ZFFxenJlQzVZb25HU1Z1bTBIUm1QejVYSEpDaWtFajZkZU5NdHRIZlh6Yi14bFh4Qm1KM2p1TFRRdnRybkRDYjN2TURKRWdlMUVaNjdaY2kxQVJSREJBWFA2QzBPVFlvSFpJd0hNWXY5ZGtqeURsMVg3ZWtZNFpGblBHNFY4QUFzNWQ2NTJLaE40dUhoRU9wdU96WUFha2JOTVU1c2FkMFM2SWRrVQ?oc=5",
+        "https://technode.global/2026/12/01/ai-demand-tech-exemptions-to-cushion-malaysia-from-us-tariffs-rhb/",
+        "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUk91WUhsVGV5dGJRaF9OTjdRLVhSSUtIbXZ0eFdXTEZkQjBlR3MycnV4czV5TDBleENkbVhsR25YNFhZTkFVVkdkS0NQVTlsZDRkdGd2Q0FBWnFxMWZqQ1RxdGNBZ1RfWmFZWmpWbnpzNHdrRnNua09Mb2N0U0RnbFN0RWpBVnF2c1lRLWhzRHRfZlA5eWpKR2I2elBwYTU3cFNac3A0MzlyYktPWFQ3cktTa0k3TTF2TUhWZGVLOGJKempWeVE?oc=5",
+        "https://technode.global/2026/12/03/malaysias-ai-investment-boom-to-support-growth-but-chip-curbs-pose-risks/",
+        "https://www.msn.com/en-my/money/economy/malaysia-rejects-conditions-barring-china-firms-from-chip-investments/ar-AA2iAscy?ocid=BingNewsVerp",
+        "https://www.taiwannews.com.tw/en/news/6483180",
+        "https://tradersunion.com/news/companies/show/4482634-malaysia-taiwan-semiconductor-ai-supply-chain/",
+        "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObG1FbWF1aWt4ZmRuUkFPR3l2cy1BT0RkX2o0UHhJalQxSEh3dVZoWTlPdzk4LUVKZUNybXBQcWtCZ09lbjdwa0JDWWoyYzZZUWVpSjlvODgwY21wZldKZWl2TnBlOTMtVW9tc1AtTEs3Y0xveGFWR3dndUt0dnNNMkJqUGtNMTRVU28tZl9PNUZvaUFHUU5zVjBLX1V3dFFodUxiRzNwZ1RpTm9BYUxpWElRMTl6bmhy?oc=5",
+        "https://www.msn.com/en-xl/news/other/malaysia-asks-us-for-list-of-nvidia-chip-importers-to-enforce-export-controls/ar-AA2iBMID?ocid=BingNewsVerp",
+        "https://www.marketscreener.com/news/malaysia-won-t-agree-to-curbs-on-non-u-s-companies-chip-investments-prime-minister-says-ce7851dfd880f122",
+        "https://www.marketscreener.com/news/fitch-revises-malaysia-s-outlook-to-positive-on-semiconductor-strength-ce7851dcd981f021",
+        "https://www.digitimes.com/news/a20261201PD223/subsidiary-hiwin-technologies-equipment-asia-testing.html"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "新加坡吸引AI企業與晶片新創發展",
       "country": "SG",
-      "score": 38,
-      "score_model": 35,
+      "score": 53,
+      "score_model": 50,
       "breadth_bonus": 3,
       "recur_penalty": 0,
       "official_sources": [],
@@ -1111,7 +895,7 @@
       "tags": [
         "AI算力"
       ],
-      "reason": "新創技術發展對整體供應鏈影響有限",
+      "reason": "新加坡AI軟體與硬體並重具優勢",
       "coherent": false,
       "size": 7,
       "max_crawled_at": "2026-12-03 05:31:42",
@@ -1144,10 +928,509 @@
       ]
     },
     {
-      "event": "Emits 5G天線業務有望貢獻2400萬令吉營收",
+      "event": "日本NGK投資6.2億令吉設廠",
       "country": "MY",
+      "score": 53,
+      "score_model": 50,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 5,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-01",
+      "recur_days": 2,
+      "tags": [
+        "電子零組件",
+        "跨國投資"
+      ],
+      "reason": "關鍵零元件供應商實體擴產",
+      "coherent": true,
+      "size": 5,
+      "max_crawled_at": "2026-12-02 11:30:42",
+      "titles": [
+        "Japan’s NGK Corporation To Invest RM620.96 Mln In Malaysia Plant - BernamaBiz",
+        "Japan's NGK Corporation To Invest RM620.96 Mln In Malaysia Plant",
+        "Japan’s NGK to invest RM620 mil for new manufacturing site in Malaysia - The Edge Malaysia",
+        "NGK Corporation labur RM620 juta buka kilang komponen semikonduktor di Malaysia | DagangNews - Berita Bisnes Anda",
+        "NGK invests ¥206.5B to boost semiconductor parts capacity in Japan, US, Malaysia | News Minimalist"
+      ],
+      "urls": [
+        "https://www.bernamabiz.com/news.php?id=2642327",
+        "https://www.bernama.com/en/region/news.php?id=2642327",
+        "https://theedgemalaysia.com/node/828067",
+        "https://www.dagangnews.com/article/terkini/ngk-corporation-labur-rm620-juta-buka-kilang-komponen-semikonduktor-di-malaysia-78598",
+        "https://www.newsminimalist.com/articles/ngk-invests-yen2065b-to-boost-semiconductor-parts-capacity-in-japan-us-malaysia-a5f9a3a3"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "馬來西亞擬嚴格審查資料中心投資",
+      "country": "MY",
+      "score": 51,
+      "score_model": 60,
+      "breadth_bonus": 3,
+      "recur_penalty": 12,
+      "official_sources": [],
+      "independent_outlets": 4,
+      "mirror_urls": 1,
+      "recur_flag": "followup",
+      "recur_first_seen": "2026-11-20",
+      "recur_days": 10,
+      "tags": [
+        "政策獎勵"
+      ],
+      "reason": "能源與土地限制影響擴產速度",
+      "coherent": true,
+      "size": 8,
+      "max_crawled_at": "2026-12-02 11:30:42",
+      "titles": [
+        "Malaysia to support, comply with US rules on data centres — deputy minister - The Edge Malaysia",
+        "Malaysia To Tighten Data Centre Investment Approvals To Safeguard Energy Supply - BusinessToday Malaysia",
+        "AWS sees Malaysia as emerging AI data centre hub - The Malaysian Reserve",
+        "Malaysia to support, comply with US rules on data centres",
+        "Industrial Parks, Data Centre Seen As Growth Areas For Mah Sing - BusinessToday Malaysia",
+        "Malaysia won’t get involved in US-China chips war, says Anwar - Free Malaysia Today",
+        "'Malaysia must stay neutral on chips issue'"
+      ],
+      "urls": [
+        "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93RWduenZ5SjVyQTRvaVB3eTVaYkF4SFRTX25FdUJROUVCa3ZJLU9pbDBsdndYdS1JZVVVTER5N2VFaXpUX2dYZUhYSTd1ekl5?oc=5",
+        "https://www.businesstoday.com.my/2026/12/01/malaysia-to-tighten-data-centre-investment-approvals-to-safeguard-energy-supply/",
+        "https://themalaysianreserve.com/2026/12/01/aws-sees-malaysia-as-emerging-ai-data-centre-hub/",
+        "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcUtPZHY3ZlVpN0lSQWNFV2VaNE4xVXRpM083WlJsbUQ3T1djRmgyV1RJX0ZWeHdQLUpPV2JPRm9rUlZHb0JYVTYyc19SRVhsMkZiZ0VJcnlDSzhtWG5tV2tuTGFIWnNvZGlna2JTUHdoWTlNUGdpMWYxYUdXbzlGNG5MNTR3VHRkWkZ4WF91ZnBWcWdjS2p3?oc=5",
+        "https://thesun.my/news/malaysia-news/people-issues/malaysia-to-support-comply-with-us-rules-on-data-centres/",
+        "https://www.businesstoday.com.my/2026/12/01/industrial-parks-data-centre-seen-as-growth-areas-for-mah-sing/",
+        "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY1lqNHdBai02N3pTT252Z2FlamhJRjlFSV9jemh3TDJsZ0pycGNTc2dObnhXOFhnd0hDWFF1SkFjbWgtWlo5RGtvcmI0dURHWmVLa2RUV01FRjBINVh4M3Q3M1dlSVRsX1dDdk5uWUJPc190amJQNTFIb2g5RkFmTWZMSTA1elA5cGlzejdRNkR3cDBZUXlLNGw0SFh0OGNVWklzQTN3VUo1bElTWFptQURSQWpCc1BxSmVsbA?oc=5",
+        "https://www.msn.com/en-my/news/national/malaysia-must-stay-neutral-on-chips-issue/ar-AA2iEtU5"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "新加坡老舊資料中心面臨能效法規挑戰",
+      "country": "SG",
+      "score": 50,
+      "score_model": 50,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-03",
+      "recur_days": 1,
+      "tags": [
+        "資料中心"
+      ],
+      "reason": "監管變化影響現有設施營運與升級成本。",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-03 03:30:42",
+      "titles": [
+        "Upgrade or retire? Singapore’s ageing data centres face reckoning under new efficiency rules"
+      ],
+      "urls": [
+        "https://www.businesstimes.com.sg/companies-markets/upgrade-or-retire-singapores-ageing-data-centres-face-reckoning-under-new-efficiency-rules"
+      ],
+      "sources": [
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "Crescendo延後柔佛資料中心土地出售",
+      "country": "MY",
+      "score": 46,
+      "score_model": 45,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 3,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "資料中心"
+      ],
+      "reason": "延後出售屬行政程式，非實質擴產投資。",
+      "coherent": false,
+      "size": 4,
+      "max_crawled_at": "2026-12-03 12:31:42",
+      "titles": [
+        "Crescendo extends deadline for RM346m Johor data centre land sale amid pending power, regulatory approvals - The Malaysian Reserve",
+        "Crescendo extends deadline for RM346m Johor data centre land sale amid pending power, regulatory approvals",
+        "Crescendo delays Johor land sale to Digital Edge over power supply, task force approvals",
+        "Bitdeer AI to lease 65MW data center in Johor, Malaysia - DCD"
+      ],
+      "urls": [
+        "https://themalaysianreserve.com/2026/12/02/crescendo-extends-deadline-for-rm346m-johor-data-centre-land-sale-amid-pending-power-regulatory-approvals/",
+        "https://themalaysianreserve.com/2026/12/02/crescendo-extends-deadline-for-rm346m-johor-data-centre-land-sale-amid-pending-power-regulatory-approvals/amp/",
+        "https://theedgemalaysia.com/node/828218",
+        "https://www.datacenterdynamics.com/en/news/bitdeer-ai-to-lease-65mw-data-center-in-johor-malaysia/"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "edge_markets",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "新加坡Acrab晶片量產並募資",
+      "country": "SG",
+      "score": 46,
+      "score_model": 45,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 3,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "AI算力"
+      ],
+      "reason": "新創產品落地具技術突破意義",
+      "coherent": true,
+      "size": 3,
+      "max_crawled_at": "2026-12-03 10:31:42",
+      "titles": [
+        "Singapore chip startup enters edge computing race · Matrix News",
+        "Singapore Chip Startup Acrab's Edge AI Chip Enters Mass Production, Claims 7.5x Apple M4 Pro Prefill Speed｜N環球",
+        "A Singapore Startup Self-Funded an AI Chip and Is Now Raising $29M: the 5 Hiring Signals for Semiconductor and ML Infrastructure Employers"
+      ],
+      "urls": [
+        "https://web.matrixnews.in/news/kjp7tb27nei6w/singapore-chip-startup-enters-edge-computing-race",
+        "https://nglobenews.com/en/article/singapore-acrab-gelix1-edge-ai-chip-2026-12-02",
+        "https://hiredeveloper.sg/employer-blog/symatics-29-million-singapore-ai-inference-chip-november-2026-semiconductor-engineer-hiring"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "蘋果iPhone Duo螢幕出現裂痕短缺",
+      "country": "MY",
+      "score": 45,
+      "score_model": 45,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "面板"
+      ],
+      "reason": "顯示器供應鏈品質問題，影響組裝產能",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-03 11:00:42",
+      "titles": [
+        "Apple faces shortage of iPhone Duo screens as displays crack"
+      ],
+      "urls": [
+        "https://theedgemalaysia.com/node/828323"
+      ],
+      "sources": [
+        "edge_markets"
+      ]
+    },
+    {
+      "event": "DayOne因美禁令切斷馬國子公司聯絡",
+      "country": "MY",
+      "score": 41,
+      "score_model": 40,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 1,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "出口貿易"
+      ],
+      "reason": "地緣政治直接衝擊企業營運鏈結",
+      "coherent": true,
+      "size": 3,
+      "max_crawled_at": "2026-12-03 22:00:42",
+      "titles": [
+        "DayOne Said to Cut Ties With Megaspeed’s Malaysian Unit After US Chip Curbs - Mingtiandi",
+        "DayOne said to cut ties with Megaspeed's Malaysian unit following US chip curbs",
+        "DayOne cuts ties with Malaysian Megaspeed unit following US chip curbs"
+      ],
+      "urls": [
+        "https://www.mingtiandi.com/real-estate/data-centres/dayone-said-to-cut-ties-with-megaspeeds-malaysian-unit-after-us-chip-curbs/",
+        "https://theedgemalaysia.com/node/828324",
+        "https://www.msn.com/en-my/news/other/dayone-cuts-ties-with-malaysian-megaspeed-unit-following-us-chip-curbs/ar-AA2iKtax?ocid=BingNewsVerp"
+      ],
+      "sources": [
+        "sea_electronics",
+        "edge_markets",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "越南韓國深化半導體與核能合作",
+      "country": "VN",
+      "score": 41,
+      "score_model": 40,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "政策獎勵"
+      ],
+      "reason": "國家級戰略合作意向，具長期產業影響。",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-03 19:30:42",
+      "titles": [
+        "From chips to nuclear power: New frontiers in Vietnam-South Korea ties - Báo VietNamNet",
+        "From semiconductors to nuclear power: A new space for cooperation between Vietnam and South Korea. - Vietnam.vn"
+      ],
+      "urls": [
+        "https://vietnamnet.vn/en/from-chips-to-nuclear-power-new-frontiers-in-vietnam-south-korea-ties-2581344.html",
+        "https://www.vietnam.vn/en/tu-ban-dan-den-dien-hat-nhan-khong-gian-hop-tac-moi-viet-nam-han-quoc"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "馬來西亞審視資料中心能源供應平衡",
+      "country": "MY",
+      "score": 38,
+      "score_model": 55,
+      "breadth_bonus": 1,
+      "recur_penalty": 18,
+      "official_sources": [],
+      "independent_outlets": 3,
+      "mirror_urls": 0,
+      "recur_flag": "followup",
+      "recur_first_seen": "2026-10-16",
+      "recur_days": 14,
+      "tags": [
+        "政策獎勵"
+      ],
+      "reason": "基礎設施瓶頸影響產業擴張規模",
+      "coherent": true,
+      "size": 5,
+      "max_crawled_at": "2026-12-02 10:30:42",
+      "titles": [
+        "Govt scrutinising data centre entry to ensure balance in energy supply — Akmal Nasrullah",
+        "Malaysia's electricity demand set to surge by 2050 as data centres multiply - ET CIO SEA",
+        "Anwar says govt mulling multi-tier electricity rates for data centres, no hike for domestic users",
+        "Commentary: Maintaining existing power plants is critical to Malaysia’s digital future",
+        "Johor approves 21 MLD of treated water for 19 data centres"
+      ],
+      "urls": [
+        "https://theedgemalaysia.com/node/828036",
+        "https://ciosea.economictimes.indiatimes.com/news/data-center/malaysias-electricity-demand-set-to-surge-by-2050-as-data-centres-multiply/136287295",
+        "https://theedgemalaysia.com/node/828174",
+        "https://theedgemalaysia.com/node/828010",
+        "https://www.construction-intelligence.asia/malaysias-johor-gives-data-centres-under-a-third-of-the-treated-water-they/"
+      ],
+      "sources": [
+        "edge_markets",
+        "sea_electronics",
+        "edge_markets",
+        "edge_markets",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "泰國10月經常帳赤字創紀錄",
+      "country": "TH",
+      "score": 36,
+      "score_model": 35,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-03",
+      "recur_days": 1,
+      "tags": [
+        "資料中心"
+      ],
+      "reason": "反映資料中心擴張對貿易平衡之影響",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-01 18:01:11",
+      "titles": [
+        "Thailand’s October current account deficit hits record US$7.2bn as data centre imports surge",
+        "Thailand’s October current account deficit hits record US$7.2bn as data centre imports surge - Nation Thailand"
+      ],
+      "urls": [
+        "https://www.nationthailand.com/business/economy/40074125",
+        "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0MDhxWm90S2R1TFJaWmcxNEdwTUxYVm12UUFxRVJMZ0VuZExXRGkxQWF0dWtWckhRbUF1b3kyUmhPVzU5MW1LREtwbGJnT3oyemJTMG82WGw2b1RBeTdsc1pfLW8wU2s?oc=5"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "美國讚賞新加坡出口管制合作",
+      "country": "SG",
       "score": 35,
       "score_model": 35,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-01",
+      "recur_days": 2,
+      "tags": [
+        "政策獎勵"
+      ],
+      "reason": "出口管制屬關鍵政策，影響供應鏈合規。",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-01 16:30:11",
+      "titles": [
+        "US ‘Impressed’ With Singapore’s Export Control Cooperation - Bloomberg.com"
+      ],
+      "urls": [
+        "https://www.bloomberg.com/news/articles/2026-12-01/us-impressed-with-singapore-s-export-control-cooperation"
+      ],
+      "sources": [
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "新加坡基礎設施能否滿足AI需求",
+      "country": "SG",
+      "score": 31,
+      "score_model": 30,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "資料中心"
+      ],
+      "reason": "議題探討缺乏具體投資承諾",
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-02 22:00:42",
+      "titles": [
+        "ITW Asia 2026: Can Singapore’s infrastructure keep pace with AI demand? - Global Telecoms Business",
+        "Beyond AI: The ASEAN Companies Building the Region’s Data Centre Backbone – ASEAN EXCHANGES"
+      ],
+      "urls": [
+        "https://capacityglobal.com/news/itw-asia-2026-can-singapores-infrastructure-keep-pace-with-ai-demand/",
+        "https://www.aseanexchanges.org/content/beyond-ai-the-asean-companies-building-the-regions-data-centre-backbone"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "新加坡強化東協日本供應鏈合作",
+      "country": "SG",
+      "score": 31,
+      "score_model": 30,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "出口貿易"
+      ],
+      "reason": "政策與戰略方向，無具體實體投資承諾。",
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-02 20:31:42",
+      "titles": [
+        "Singapore targets stronger ASEAN-Japan supply chains in 2027 - Singapore Business Review",
+        "Semiconductors, Energy, Maritime Security Could Shape Next Phase Of Malaysia-Japan Ties - Bernama"
+      ],
+      "urls": [
+        "https://sbr.com.sg/economy/news/singapore-targets-stronger-asean-japan-supply-chains-in-2027",
+        "https://www.bernama.com/en/world/news.php?id=2642641"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "泰國電子股漲幅逾400%",
+      "country": "TH",
+      "score": 16,
+      "score_model": 15,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [],
+      "reason": "股市波動，非實體製造或供應鏈事件",
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-03 04:30:42",
+      "titles": [
+        "Thai Electronics Stocks Climb Past 400% as Short Sellers Back Off",
+        "Thai Electronics Stocks Reap Gains as Robust S.Korean Semiconductor Exports Bolster Optimism"
+      ],
+      "urls": [
+        "https://asiadaily.org/news/22025/",
+        "https://www.kaohooninternational.com/markets/595843"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "Emits 5G天線業務有望增收2400萬令吉",
+      "country": "MY",
+      "score": 15,
+      "score_model": 15,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "official_sources": [],
@@ -1159,7 +1442,7 @@
       "tags": [
         "電子零組件"
       ],
-      "reason": "單一公司財務預測，產業影響力有限。",
+      "reason": "單一公司營收預測，產業影響力有限。",
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-01 12:31:11",
@@ -1174,10 +1457,46 @@
       ]
     },
     {
-      "event": "砂拉越憑藉AI投資躍升科技地圖",
+      "event": "泰國央行指AI與半導體投資為經濟契機",
+      "country": "TH",
+      "score": 11,
+      "score_model": 10,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 3,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "政策獎勵"
+      ],
+      "reason": "僅為銀行觀點分析，無具體產業行動或政策。",
+      "coherent": true,
+      "size": 3,
+      "max_crawled_at": "2026-12-03 04:30:42",
+      "titles": [
+        "กรุงศรี ชี้ ไทยจังหวะดี รับลงทุน AI-เซมิคอนดักเตอร์ ต่อยอดเศรษฐกิจ",
+        "กรุงศรี ชี้ ไทยจังหวะดี รับลงทุน AI-เซมิคอนดักเตอร์ ต่อยอดเศรษฐกิจ - ลงทุนไทย | เศรษฐกิจไทย ข่าว",
+        "ปฐม อินทโรดม ชวนมองให้ลึก ปม วราวุธ ดันไทยลุยอุตสาหกรรมชิป แนะพลิกวิกฤต NVIDIA คุมเข้ม เป็นโอกาสเร่งปั้นระบบ AI - แนวหน้า"
+      ],
+      "urls": [
+        "https://www.thansettakij.com/finance/675049",
+        "https://th.headtopics.com/news/358536193640359159565-90346705",
+        "https://www.naewna.com/n/top-stories/206838/"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "Eastspring看好馬來西亞基礎設施投資機會",
       "country": "MY",
-      "score": 31,
-      "score_model": 30,
+      "score": 6,
+      "score_model": 5,
       "breadth_bonus": 1,
       "recur_penalty": 0,
       "official_sources": [],
@@ -1187,10 +1506,10 @@
       "recur_first_seen": "",
       "recur_days": 0,
       "tags": [
-        "政策獎勵"
+        "跨國投資"
       ],
-      "reason": "區域發展潛力但缺乏具體實體建設細節",
-      "coherent": false,
+      "reason": "金融機構觀點，非實體產業投資事件。",
+      "coherent": true,
       "size": 2,
       "max_crawled_at": "2026-12-02 16:31:42",
       "titles": [
@@ -1207,10 +1526,74 @@
       ]
     },
     {
-      "event": "評論：稀土與馬來西亞談判籌碼",
-      "country": "MY",
-      "score": 30,
-      "score_model": 30,
+      "event": "發布東協半導體製造指南與馬來西亞分析",
+      "country": "REGION",
+      "score": 6,
+      "score_model": 5,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [
+        "半導體"
+      ],
+      "reason": "行業報告與指南，非具體產業投資事件。",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-03 09:30:42",
+      "titles": [
+        "ASEAN Semiconductor Manufacturing Guide: How to Find the Right Manufacturing Partners",
+        "A flick through: Malaysia's push to become a semiconductor hub | Intralink"
+      ],
+      "urls": [
+        "https://jtmasia.com/en/news/asean-semiconductor-manufacturing-guide.html",
+        "https://www.intralinkgroup.com/latest/intralink-insights/a-flick-through-malaysias-push-to-become-a-semiconductor-hub"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "Krungsri與MUFG合作推動泰國低碳經濟",
+      "country": "TH",
+      "score": 1,
+      "score_model": 0,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [],
+      "reason": "金融業合作，無半導體產業關聯",
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-03 14:31:42",
+      "titles": [
+        "กรุงศรี-MUFG มองอนาคตเศรษฐกิจไทย เมื่อความยั่งยืนและอุตสาหกรรมชิปคือโจทย์ใหม่ของภาคการเงิน - BT beartai",
+        "Krungsri Turns Commitment into Action, Leveraging MUFG’s Strengths to Advance Thailand’s Transition to a Low-Carbon Economy | ThaiPR.NET"
+      ],
+      "urls": [
+        "https://www.beartai.com/biz/executive/1513537/",
+        "https://www.thaipr.net/en/finance_en/3785140"
+      ],
+      "sources": [
+        "sea_electronics",
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "宏碁醫療合作新加坡機構評估AI骨鬆篩檢",
+      "country": "SG",
+      "score": 0,
+      "score_model": 0,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "official_sources": [],
@@ -1220,20 +1603,48 @@
       "recur_first_seen": "",
       "recur_days": 0,
       "tags": [
-        "政策獎勵"
+        "AI軟體"
       ],
-      "reason": "屬評論性質，未涉及具體產業行動或政策變動。",
+      "reason": "醫療應用軟體，非半導體或電子製造核心。",
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-01 12:00:11",
+      "max_crawled_at": "2026-12-01 20:00:42",
       "titles": [
-        "My Say: Rare earths and Malaysia’s bargaining power"
+        "Acer Medical partners with Singapore institutions to assess AI osteoporosis screening - digitimes"
       ],
       "urls": [
-        "https://theedgemalaysia.com/node/827840"
+        "https://www.digitimes.com/news/a20261130PD235/acer-medical-medical-healthcare-performance-data.html"
       ],
       "sources": [
-        "edge_markets"
+        "sea_electronics"
+      ]
+    },
+    {
+      "event": "EVIPA促進越南與歐盟投資關係",
+      "country": "VN",
+      "score": 0,
+      "score_model": 0,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "official_sources": [],
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "tags": [],
+      "reason": "一般貿易協定，無特定半導體產業連結",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-03 14:31:42",
+      "titles": [
+        "EVIPA - A boost for Vietnam-EU investment ties"
+      ],
+      "urls": [
+        "https://en.vietnamplus.vn/evipa-a-boost-for-vietnam-eu-investment-ties-post356465.vnp"
+      ],
+      "sources": [
+        "sea_electronics"
       ]
     }
   ]
