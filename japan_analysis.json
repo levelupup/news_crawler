@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06 07:15:01",
+  "generated": "2026-12-06 11:15:01",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 52,
-  "events": 22,
+  "input_titles": 55,
+  "events": 21,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 7.3,
-    "stage2_name_score": 25.5,
-    "total": 32.8
+    "stage1_cluster": 7.6,
+    "stage2_name_score": 27.2,
+    "total": 34.8
   },
   "stories": [
     {
-      "event": "TSMC表明將美國半導體投資額提高至16兆日圓",
+      "event": "台積電表明增額對美半導體投資至16兆日圓",
       "score": 55,
-      "reason": "台積電擴大對美投資，影響日本半導體供應鏈",
+      "reason": "台積電對美投資規模影響日本供應鏈佈局",
       "tags": [
         "半導體",
         "擴產投資"
@@ -41,12 +41,13 @@
       ]
     },
     {
-      "event": "SK海力士計畫在日本美臺設半導體研究據點",
+      "event": "SK海力士計畫在日本設半導體研究據點",
       "score": 48,
-      "reason": "SK在日設研究據點，強化在地人才",
+      "reason": "SK在日設研究據點，強化記憶體研發生態",
       "tags": [
         "半導體",
-        "供應鏈"
+        "記憶體",
+        "擴產投資"
       ],
       "coherent": true,
       "size": 1,
@@ -62,9 +63,9 @@
       ]
     },
     {
-      "event": "ADEKA在國內生產3D半導體材料",
+      "event": "ADEKA在國產化3D半導體材料",
       "score": 42,
-      "reason": "國產化3D半導體材料，強化供應鏈",
+      "reason": "3D封裝材料國產化，強化供應鏈韌性",
       "tags": [
         "半導體材料",
         "供應鏈"
@@ -83,12 +84,13 @@
       ]
     },
     {
-      "event": "巖手奧州新工業區2030年分讓，聚集半導體與車產業",
-      "score": 40,
-      "reason": "新工業區將聚集半導體與車用產業",
+      "event": "巖手奧州新工業區2030年分讓",
+      "score": 38,
+      "reason": "半導體與汽車產業聚落工業區開發",
       "tags": [
         "半導體",
-        "擴產投資"
+        "擴產投資",
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
@@ -104,9 +106,9 @@
       ]
     },
     {
-      "event": "名大以垂直式GaN逆變器實現EV行駛",
+      "event": "名古屋大學以垂直GaN驅動EV逆變器",
       "score": 38,
-      "reason": "垂直GaN逆變器用於EV，功率半導體突破",
+      "reason": "垂直GaN逆變器實車驗證，功率半導體突破",
       "tags": [
         "車用電子"
       ],
@@ -124,51 +126,9 @@
       ]
     },
     {
-      "event": "高通在日本設立機器人據點",
+      "event": "NVIDIA尾崎計畫挑戰摩爾定律極限",
       "score": 35,
-      "reason": "高通設機器人據點，跨入機器人領域",
-      "tags": [
-        "機器人",
-        "車用電子"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-05 10:00:42",
-      "titles": [
-        "半導体市場は27年に2.6兆ドルへ　Qualcommは日本にロボット拠点"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/05/news005.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "EU EV優遇法案擬排除日本製車輛",
-      "score": 30,
-      "reason": "EU排除日本車，影響車用電子出口",
-      "tags": [
-        "電子政策",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-06 01:31:01",
-      "titles": [
-        "EV優遇法案、EU加盟国が日本製除外でとりまとめへ フランス強硬姿勢 2:11"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGR0534Z0V01C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "NVIDIA採用尾崎方案挑戰摩爾定律極限",
-      "score": 30,
-      "reason": "NVIDIA新計算架構挑戰摩爾定律",
+      "reason": "NVIDIA先進計算技術，挑戰摩爾定律極限",
       "tags": [
         "AI算力",
         "半導體"
@@ -187,9 +147,9 @@
       ]
     },
     {
-      "event": "安中製作所推出半導體用立式加工中心",
-      "score": 30,
-      "reason": "半導體用立式加工中心上市",
+      "event": "安川發那科推出半導體用立式加工機",
+      "score": 32,
+      "reason": "半導體精密加工裝置，支援微細加工需求",
       "tags": [
         "半導體設備"
       ],
@@ -207,12 +167,34 @@
       ]
     },
     {
-      "event": "東南亞在半導體出口管制下面臨資料中心挑戰",
-      "score": 25,
-      "reason": "東南亞受半導體管制衝擊，佈局受阻",
+      "event": "Qualcomm在日本設立機器人據點",
+      "score": 30,
+      "reason": "Qualcomm設機器人據點，跨入機器人領域",
+      "tags": [
+        "機器人",
+        "車用電子"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-05 10:00:42",
+      "titles": [
+        "半導体市場は27年に2.6兆ドルへ　Qualcommは日本にロボット拠点"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/05/news005.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "東南亞在半導體出口管制下面臨挑戰",
+      "score": 28,
+      "reason": "東盟半導體政策困境，影響區域供應鏈",
       "tags": [
         "半導體",
-        "供應鏈"
+        "供應鏈",
+        "電子政策"
       ],
       "coherent": true,
       "size": 1,
@@ -228,50 +210,30 @@
       ]
     },
     {
-      "event": "鈴木將多功能電動拖車商業化，定位機器人足部",
-      "score": 25,
-      "reason": "鈴木電動拖車商業化，跨入機器人",
+      "event": "日本政府加速AI匯入關鍵基礎服務",
+      "score": 28,
+      "reason": "政府政策推動AI匯入，影響整體產業方向",
       "tags": [
-        "機器人"
+        "電子政策",
+        "AI算力"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-05 21:31:01",
+      "max_crawled_at": "2026-12-05 11:00:42",
       "titles": [
-        "スズキ、多目的電動台車を事業化へ　「ロボットの足」で物流・農業などの課題解決後押し"
+        "政府 社会支える「エッセンシャルサービス」にAI導入加速へ"
       ],
       "urls": [
-        "https://dempa-digital.com/article/732851"
+        "https://news.web.nhk/newsweb/na/nd-20261205de86700"
       ],
       "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "越南EV車廠收購日產與賓士越南工廠",
-      "score": 22,
-      "reason": "越南EV產能併購，具體金額但非日本廠商",
-      "tags": [
-        "擴產投資",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-06 05:31:01",
-      "titles": [
-        "日産・ベンツの工場、ベトナムEVメーカーが590億円で買収"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51006"
-      ],
-      "sources": [
-        "newswitch"
+        "nhk_jp"
       ]
     },
     {
       "event": "LG轉向實體AI擺脫家電依賴",
-      "score": 20,
-      "reason": "LG策略轉型，實體AI方向",
+      "score": 25,
+      "reason": "多則不同事件，LG實體AI轉型最具指標性",
       "tags": [
         "機器人"
       ],
@@ -295,9 +257,29 @@
       ]
     },
     {
-      "event": "NVIDIA內部控制重大缺失，無法提交季報",
-      "score": 20,
-      "reason": "NVIDIA內部控制缺失，非產業結構性事件",
+      "event": "本田任命四灶為社長押注SDV轉型",
+      "score": 25,
+      "reason": "本田社長更迭押注SDV，屬人事佈局",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-05 10:00:42",
+      "titles": [
+        "ホンダ、社長にミスターSDV四竈氏 40代に革新託す宗一郎流の相似形 11:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC04CL80U6A201C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "NVIDIA內部控制重大缺失未提財報",
+      "score": 22,
+      "reason": "NVIDIA內部控制問題，非日本產業直接衝擊",
       "tags": [
         "AI算力"
       ],
@@ -321,69 +303,29 @@
       ]
     },
     {
-      "event": "鈴木推出機器人足部產品進入市場",
-      "score": 20,
-      "reason": "鈴木機器人足部商品化，具體產品上市",
+      "event": "EU EV優遇法案擬排除日本製車款",
+      "score": 22,
+      "reason": "EU排除日本車，純車市場准入非電子層面",
       "tags": [
-        "機器人"
+        "車用電子"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-05 07:00:42",
+      "max_crawled_at": "2026-12-06 01:31:01",
       "titles": [
-        "参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入"
+        "EV優遇法案、EU加盟国が日本製除外でとりまとめへ フランス強硬姿勢 2:11"
       ],
       "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/05/news008.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "NTT IOWN技術延伸至月球通訊",
-      "score": 18,
-      "reason": "技術前瞻專題，非單一具體事件",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-05 08:01:10",
-      "titles": [
-        "NIKKEI Tech Foresight 「電磁砲で10連射」「NTT、IOWNを月まで延長」 注目5本"
-      ],
-      "urls": [
-        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC0403E0U6A201C2000000"
+        "https://www.nikkei.com/article/DGXZQOGR0534Z0V01C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "日本政府加速將AI匯入關鍵社會服務",
-      "score": 15,
-      "reason": "政府推動AI匯入社會基礎服務",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-05 11:00:42",
-      "titles": [
-        "政府 社会支える「エッセンシャルサービス」にAI導入加速へ"
-      ],
-      "urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261205de86700"
-      ],
-      "sources": [
-        "nhk_jp"
-      ]
-    },
-    {
-      "event": "大成建設擴大工地機器人應用並自動生成專用地圖",
-      "score": 15,
-      "reason": "建築機器人應用，非電子核心領域",
+      "event": "大成建設自動生成地圖，擴大工地機器人應用",
+      "score": 22,
+      "reason": "建築機器人應用，屬機器人領域具體進展",
       "tags": [
         "機器人"
       ],
@@ -401,9 +343,69 @@
       ]
     },
     {
-      "event": "產總研開發輻射供電新電池用於除役現場",
-      "score": 15,
-      "reason": "產總研輻射電池研究，屬研發階段",
+      "event": "鈴木將多功能電動拖車商業化",
+      "score": 20,
+      "reason": "電動拖車應用機器人足，跨界物流農業",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-05 21:31:01",
+      "titles": [
+        "スズキ、多目的電動台車を事業化へ　「ロボットの足」で物流・農業などの課題解決後押し"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/732851"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "NTT將IOWN技術延伸至月球通訊",
+      "score": 18,
+      "reason": "技術展望型報導，無具體投資或量產承諾",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-05 08:01:10",
+      "titles": [
+        "NIKKEI Tech Foresight 「電磁砲で10連射」「NTT、IOWNを月まで延長」 注目5本"
+      ],
+      "urls": [
+        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC0403E0U6A201C2000000"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "鈴木投入機器人足部產品上市",
+      "score": 18,
+      "reason": "複合新聞，取機器人市場化子事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-05 07:00:42",
+      "titles": [
+        "参天製薬がAIエージェント4000個創出、スズキは「ロボットの足」を市場投入"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/05/news008.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "產總研開發輻射供電新電池，擬用於除役現場",
+      "score": 14,
+      "reason": "產總研基礎研究，尚無量產或商業化規模",
       "tags": [
         "電池"
       ],
@@ -421,29 +423,9 @@
       ]
     },
     {
-      "event": "本田任命SDV負責人四灶為新社長",
+      "event": "OpenAI營收成長放緩，未達內部目標",
       "score": 12,
-      "reason": "人事任命，SDV策略方向但無具體硬體投資",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-05 10:00:42",
-      "titles": [
-        "ホンダ、社長にミスターSDV四竈氏 40代に革新託す宗一郎流の相似形 11:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC04CL80U6A201C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "OpenAI營收成長趨緩未達內部目標",
-      "score": 10,
-      "reason": "AI軟體公司營收表現，非硬體事件",
+      "reason": "AI軟體公司財務表現，非硬體製造",
       "tags": [
         "AI算力"
       ],
@@ -461,9 +443,9 @@
       ]
     },
     {
-      "event": "美眾院公開黃仁勳122次未答覆議事錄",
+      "event": "美眾院公開NVIDIA黃仁勳122次「不知道」議事錄",
       "score": 5,
-      "reason": "政治花絮，無具體產業決策或投資",
+      "reason": "政治人物質詢紀錄，無產業實質影響",
       "tags": [],
       "coherent": true,
       "size": 1,
