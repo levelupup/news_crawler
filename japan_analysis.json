@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13 19:15:00",
+  "generated": "2026-12-13 23:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 47,
-  "events": 23,
+  "input_titles": 48,
+  "events": 19,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 8.0,
-    "stage2_name_score": 26.9,
-    "total": 34.8
+    "stage1_cluster": 8.1,
+    "stage2_name_score": 28.9,
+    "total": 37.1
   },
   "stories": [
     {
-      "event": "羅姆量產AI伺服器用電容阻抗降至競品九分之一",
+      "event": "羅姆量產AI伺服器用電容元件",
       "score": 58,
-      "reason": "羅姆量產低阻抗電容供AI伺服器應用",
+      "reason": "功率與被動元件量產",
       "tags": [
         "電子零組件",
         "AI算力"
@@ -41,12 +41,12 @@
       ]
     },
     {
-      "event": "Rapidus運用NVIDIA軟體加速半導體整合基礎開發",
-      "score": 50,
-      "reason": "Rapidus運用NVIDIA軟體縮短開發製造時程",
+      "event": "Rapidus整合NVIDIA軟體打造半導體平臺",
+      "score": 52,
+      "reason": "晶圓代工與AI軟體整合",
       "tags": [
         "半導體",
-        "供應鏈"
+        "AI算力"
       ],
       "coherent": true,
       "size": 1,
@@ -62,11 +62,34 @@
       ]
     },
     {
-      "event": "尼康發表高解析度高產能數位曝光裝置",
-      "score": 48,
-      "reason": "尼康新曝光裝置屬半導體裝置領域",
+      "event": "ASML裝置出口管制恐促使中國自主，荷蘭向美提請",
+      "score": 50,
+      "reason": "出口管制衝擊裝置供應鏈",
       "tags": [
-        "半導體設備"
+        "半導體設備",
+        "電子政策",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 04:00:12",
+      "titles": [
+        "ASML半導体装置「輸出規制なら中国自立」 オランダ、G20で米に要請 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGR089J10Y6A201C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "尼康發表高解析度高產能數位微影裝置",
+      "score": 48,
+      "reason": "微影裝置與產業規模預測",
+      "tags": [
+        "半導體設備",
+        "半導體"
       ],
       "coherent": false,
       "size": 2,
@@ -85,33 +108,12 @@
       ]
     },
     {
-      "event": "ASML警告出口管制將促使中國自主自立",
-      "score": 42,
-      "reason": "出口管制衝擊中國半導體裝置自主程序",
+      "event": "東芝攻勢模組型DC供雲端資料中心",
+      "score": 48,
+      "reason": "資料中心電源需求",
       "tags": [
-        "半導體設備",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 04:00:12",
-      "titles": [
-        "ASML半導体装置「輸出規制なら中国自立」 オランダ、G20で米に要請 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGR089J10Y6A201C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "東芝推出模組化DC供超高階資料中心",
-      "score": 42,
-      "reason": "東芝模組化DC鎖定資料中心供電需求",
-      "tags": [
-        "AI算力",
-        "電子零組件"
+        "電子零組件",
+        "AI算力"
       ],
       "coherent": true,
       "size": 1,
@@ -127,9 +129,30 @@
       ]
     },
     {
-      "event": "美國AI晶片出口管制加速中國自給自足",
-      "score": 38,
-      "reason": "出口管制政策對中國自給影響分析",
+      "event": "松下加速實體AI研發強化製造",
+      "score": 45,
+      "reason": "實體AI用於製造現場",
+      "tags": [
+        "機器人",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 21:30:45",
+      "titles": [
+        "パナソニックHD、現場起点でフィジカルAIの研究開発加速　ものづくりの進化を後押し"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/733685"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "美出口管制加速中國AI晶片自主",
+      "score": 42,
+      "reason": "管制政策影響中國自主",
       "tags": [
         "半導體",
         "電子政策"
@@ -148,49 +171,9 @@
       ]
     },
     {
-      "event": "美國AI資料中心七成顧客未定面臨選別",
-      "score": 38,
-      "reason": "美國AI資料中心過度高築致產業選別",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-12 05:00:00",
-      "titles": [
-        "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 6:00 更新"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "日semiconductor設備商訴求價值主張應對裝置進化",
-      "score": 35,
-      "reason": "愛德萬測試尼康日立高新裝置價值訴求",
-      "tags": [
-        "半導體設備"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-12 13:30:01",
-      "titles": [
-        "アドバンテスト・ニコン・日立ハイテク…半導体製造装置、デバイス進化に応える価値訴求"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51062"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "IBM擴充量子處理器目標1040量子位元",
-      "score": 32,
-      "reason": "IBM量子運算處理器規格持續推進",
+      "event": "IBM擴充量子處理器朝1040量子位元",
+      "score": 42,
+      "reason": "量子運算程序推進",
       "tags": [
         "AI算力"
       ],
@@ -208,9 +191,70 @@
       ]
     },
     {
-      "event": "LogisNext投入雷射導引無人堆高機供工廠倉庫",
-      "score": 28,
-      "reason": "雷射導引無人堆高機屬工廠自動化領域",
+      "event": "東芝模組型DC受雲端業者關注",
+      "score": 40,
+      "reason": "資料中心電源話題",
+      "tags": [
+        "電子零組件",
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-12 08:00:39",
+      "titles": [
+        "NIKKEI Tech Foresight 「特集・謎多き浜ホト」「データセンター800V」 注目5本"
+      ],
+      "urls": [
+        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC1106B0R11C26A2000000"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "日商半導體裝置強調元件進化價值",
+      "score": 38,
+      "reason": "裝置價值訴求較偏行銷",
+      "tags": [
+        "半導體設備"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-12 13:30:01",
+      "titles": [
+        "アドバンテスト・ニコン・日立ハイテク…半導体製造装置、デバイス進化に応える価値訴求"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51062"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "美國AI資料中心選別潮浮現",
+      "score": 38,
+      "reason": "資料中心需求分化",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-12 05:00:00",
+      "titles": [
+        "米AIデータセンターに選別の波 巨大集積地、7割が「顧客決まらず」 6:00 更新"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGN11CO80R11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "LogisNext投入雷射無人堆高機",
+      "score": 32,
+      "reason": "倉儲自動化裝置",
       "tags": [
         "機器人"
       ],
@@ -228,29 +272,29 @@
       ]
     },
     {
-      "event": "豐田警告若遭排除歐洲EV優待HV恐受制裁",
+      "event": "中國系駭客利用AI攻擊日本企業",
       "score": 22,
-      "reason": "豐田對歐洲EV政策之HV風險警告",
+      "reason": "資安風險非硬體事件",
       "tags": [
-        "車用電子"
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-12 04:00:10",
+      "max_crawled_at": "2026-12-12 05:30:20",
       "titles": [
-        "トヨタ、「欧州EV優遇」除外ならHVにも逆風 30年に制裁受ける恐れ 5:00"
+        "中国系ハッカー、日本の資源会社も標的 AI使い世界同時サイバー攻撃"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOFD0763S0X01C26A2000000/"
+        "https://www.nikkei.com/article/DGXZQOGN11CYM0R11C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "半導體設計體驗活動展示奈米級電路繪製",
-      "score": 18,
-      "reason": "半導體設計體驗屬教育推廣活動",
+      "event": "半導體設計體驗聚焦奈米級電路",
+      "score": 20,
+      "reason": "設計體驗活動影響有限",
       "tags": [
         "半導體"
       ],
@@ -268,9 +312,9 @@
       ]
     },
     {
-      "event": "日本政府防衛費五年期規畫66.3兆日圓",
-      "score": 15,
-      "reason": "防衛預算規模大但無明確電子內容",
+      "event": "日本防衛費5年66.3兆圓將改定",
+      "score": 18,
+      "reason": "防衛預算無電子細節",
       "tags": [
         "防衛宇宙"
       ],
@@ -288,45 +332,29 @@
       ]
     },
     {
-      "event": "日經Tech Foresight聚焦濱Hot與資料中心800V",
-      "score": 12,
-      "reason": "日經特輯屬媒體企劃非具體產業事件",
-      "tags": [],
+      "event": "豐田與愛知縣空中載具產業聚落成形",
+      "score": 5,
+      "reason": "愛知空中載具聚落，含防衛無人機面向",
+      "tags": [
+        "防衛宇宙"
+      ],
       "coherent": false,
       "size": 1,
-      "max_crawled_at": "2026-12-12 08:00:39",
+      "max_crawled_at": "2026-12-13 10:30:47",
       "titles": [
-        "NIKKEI Tech Foresight 「特集・謎多き浜ホト」「データセンター800V」 注目5本"
+        "レクサスもドローンも飛び立つ 「製造王国」愛知、空にかける 11:00"
       ],
       "urls": [
-        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC1106B0R11C26A2000000"
+        "https://www.nikkei.com/article/DGXZQOFD1149W0R11C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "Anthropic調高AI研究自動化風險評估",
-      "score": 10,
-      "reason": "AI公司風險評估屬軟體治理範疇",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 07:30:34",
-      "titles": [
-        "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/13/2000003981/"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
       "event": "橫濱開發可重複使用火箭",
       "score": 5,
-      "reason": "太空硬體開發，具電子系統應用",
+      "reason": "可重複使用火箭開發，屬太空硬體",
       "tags": [
         "防衛宇宙"
       ],
@@ -344,101 +372,9 @@
       ]
     },
     {
-      "event": "愛知縣製造王國跨入無人機與飛行載具",
+      "event": "NGK電力技術研究所匯入200人",
       "score": 3,
-      "reason": "產業應用延伸，非電子核心事件",
-      "tags": [],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 10:30:47",
-      "titles": [
-        "レクサスもドローンも飛び立つ 「製造王国」愛知、空にかける 11:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOFD1149W0R11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "OpenAI發布GPT-6.3 Astra模型",
-      "score": 1,
-      "reason": "AI模型發布，對日本電子產業影響有限",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-12 09:00:49",
-      "titles": [
-        "OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "日立與Sakana AI策略合作發展網路防禦",
-      "score": 1,
-      "reason": "AI軟體合作，非硬體製造事件",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-12 04:30:47",
-      "titles": [
-        "日立、サカナAIとサイバー防衛などで戦略提携"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/799568"
-      ],
-      "sources": [
-        "nikkan"
-      ]
-    },
-    {
-      "event": "AI判斷模型Clef 2採用Qwen4精度大幅提升",
-      "score": 1,
-      "reason": "AI軟體模型更新，非硬體事件",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-12 11:30:05",
-      "titles": [
-        "Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸"
-      ],
-      "urls": [
-        "https://pc.watch.impress.co.jp/docs/news/2164299.html"
-      ],
-      "sources": [
-        "impress"
-      ]
-    },
-    {
-      "event": "中國駭客利用AI對日本發動全球同步網路攻擊",
-      "score": 0,
-      "reason": "網路安全事件，非電子產業結構性新聞",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-12 05:30:20",
-      "titles": [
-        "中国系ハッカー、日本の資源会社も標的 AI使い世界同時サイバー攻撃"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGN11CYM0R11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "NGK電力技術研究所遷址橫濱後業績看好",
-      "score": 0,
-      "reason": "影視效應與人事遷移，非產業結構事件",
+      "reason": "陶瓷材料大廠人力擴充，關聯度低",
       "tags": [],
       "coherent": false,
       "size": 1,
@@ -454,18 +390,18 @@
       ]
     },
     {
-      "event": "東大超算重現銀河系恆星運動",
+      "event": "豐田示警：若遭排除於歐洲EV優遇之外，HV恐受制裁",
       "score": 0,
-      "reason": "純學術研究，無產業供應鏈影響",
+      "reason": "純車種與關稅政策風險，無電子內容",
       "tags": [],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-12 04:00:10",
       "titles": [
-        "天の川銀河、星1つの動きまで再現 東大が高性能スパコンで 5:00"
+        "トヨタ、「欧州EV優遇」除外ならHVにも逆風 30年に制裁受ける恐れ 5:00"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOSG023AZ0S6A201C2000000/"
+        "https://www.nikkei.com/article/DGXZQOFD0763S0X01C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
