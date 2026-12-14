@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14 09:15:00",
+  "generated": "2026-12-14 21:15:00",
   "window_days": 2,
   "sources": [
     "businesskorea",
@@ -9,21 +9,93 @@
     "yonhap",
     "zdkorea"
   ],
-  "input_titles": 131,
-  "events": 38,
+  "input_titles": 355,
+  "events": 80,
   "timings_seconds": {
-    "stage1_cluster": 10.2,
-    "stage2_name_score": 40.8,
-    "total": 51.0
+    "stage1_cluster": 16.4,
+    "stage2_name_score": 75.6,
+    "total": 92.0
   },
   "stories": [
     {
-      "event": "產業部啟動國家半導體叢集指定程式",
-      "score": 55,
-      "reason": "政府正式啟動叢集指定，影響國家半導體佈局",
+      "event": "韓國半導體月出口首破600億美元，佔出口總額半數",
+      "score": 62,
+      "reason": "半導體出口創歷史新高，凸顯產業支柱地位",
+      "tags": [
+        "記憶體",
+        "半導體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 4,
+      "max_crawled_at": "2026-12-14 13:30:50",
+      "titles": [
+        "韓 수출 절반이 반도체…월간 수출 사상 첫 600억弗 돌파",
+        "반도체 630억 달러 수출...한국 수출액 절반 첫 돌파",
+        "ICT exports log record-high growth in Nov. on chip demand",
+        "\"겉으론 고성장, 피부 경기는 최악\"…반도체 착시가 가린 한국 경제의 민낯"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003907209",
+        "https://zdnet.co.kr/view/?no=20261214110130",
+        "https://en.yna.co.kr/view/AEN20261214003600320",
+        "https://www.newsis.com/view/NISX20261208_0003900229"
+      ],
+      "sources": [
+        "newsis",
+        "zdkorea",
+        "yonhap",
+        "newsis"
+      ]
+    },
+    {
+      "event": "三星HBM市佔升至35%，與SK海力士差距縮至9個百分點",
+      "score": 58,
+      "reason": "HBM市佔變化反映記憶體競爭格局",
+      "tags": [
+        "記憶體",
+        "AI算力",
+        "半導體"
+      ],
+      "coherent": false,
+      "size": 7,
+      "max_crawled_at": "2026-12-14 13:30:50",
+      "titles": [
+        "Samsung Raises HBM Market Share To 35%, Closing Gap With SK hynix To 9 Percentage Points",
+        "Samsung narrows gap with SK hynix in HBM market in Q3: data",
+        "Samsung narrows HBM market share gap with SK hynix to 9 points",
+        "SK hynix wins GSA semiconductor award for 2nd straight year",
+        "삼성전자, 3분기 글로벌 HBM 점유율 35% 기록…SK하이닉스와 격차 '9%p'로 축소",
+        "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
+        "China's HBM production claims face scrutiny over unverified performance"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283610",
+        "https://en.yna.co.kr/view/AEN20261213001500320",
+        "https://biz.chosun.com/en/en-it/2026/12/13/EPCFXNT5JFGB5DGHEB2UUBGEHE/",
+        "https://biz.chosun.com/en/en-it/2026/12/13/LUY4O2Z6NZCINH3PR7TGE5TWWI/",
+        "https://www.newsis.com/view/NISX20261214_0003907588",
+        "https://zdnet.co.kr/view/?no=20261213090019",
+        "https://biz.chosun.com/en/en-it/2026/12/14/F4HNVEXPZBBCZGFZCCMHXSU33U/"
+      ],
+      "sources": [
+        "businesskorea",
+        "yonhap",
+        "chosunbiz",
+        "chosunbiz",
+        "newsis",
+        "zdkorea",
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "產業通商資源部啟動國家半導體叢集指定計畫",
+      "score": 58,
+      "reason": "政府正式啟動叢集指定，影響廠區佈局",
       "tags": [
         "電子政策",
-        "擴產投資"
+        "擴產投資",
+        "半導體"
       ],
       "coherent": true,
       "size": 2,
@@ -42,135 +114,178 @@
       ]
     },
     {
-      "event": "三星電子擬投資Rebellions 3000億韓元",
-      "score": 48,
-      "reason": "三星評估投資本土AI晶片設計公司",
+      "event": "三星電子考慮投資3000億韓元入股AI新創Rebellions",
+      "score": 52,
+      "reason": "具體金額投資案，強化AI晶片生態系",
       "tags": [
         "AI算力",
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 4,
-      "max_crawled_at": "2026-12-13 21:00:46",
-      "titles": [
-        "Samsung Electronics considers 300 billion won investment in Rebellions",
-        "Samsung Electronics weighs investment in fabless firm Rebellions: sources",
-        "삼성전자, '국내 AI 팹리스' 리벨리온에 3000억 규모 지분 투자 검토",
-        "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토"
-      ],
-      "urls": [
-        "https://biz.chosun.com/en/en-it/2026/12/13/2BBMAZ55OVHNRLRSQD4DIH2QDE/",
-        "https://en.yna.co.kr/view/AEN20261213001800320",
-        "https://www.newsis.com/view/NISX20261213_0003906907",
-        "https://zdnet.co.kr/view/?no=20261213201725"
-      ],
-      "sources": [
-        "chosunbiz",
-        "yonhap",
-        "newsis",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "三星縮小與SK海力士的HBM市佔差距",
-      "score": 42,
-      "reason": "HBM市場競爭格局變化，涉及記憶體與AI需求",
-      "tags": [
-        "記憶體",
-        "AI算力"
-      ],
-      "coherent": false,
-      "size": 6,
-      "max_crawled_at": "2026-12-14 08:30:26",
-      "titles": [
-        "SK hynix wins GSA semiconductor award for 2nd straight year",
-        "Samsung narrows HBM market share gap with SK hynix to 9 points",
-        "Samsung narrows gap with SK hynix in HBM market in Q3: data",
-        "China's HBM production claims face scrutiny over unverified performance",
-        "Samsung Earnings Forecast Cut as Commodity Memory Prices Set to Decline Earlier",
-        "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상"
-      ],
-      "urls": [
-        "https://biz.chosun.com/en/en-it/2026/12/13/LUY4O2Z6NZCINH3PR7TGE5TWWI/",
-        "https://biz.chosun.com/en/en-it/2026/12/13/EPCFXNT5JFGB5DGHEB2UUBGEHE/",
-        "https://en.yna.co.kr/view/AEN20261213001500320",
-        "https://biz.chosun.com/en/en-it/2026/12/14/F4HNVEXPZBBCZGFZCCMHXSU33U/",
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283603",
-        "https://zdnet.co.kr/view/?no=20261213090019"
-      ],
-      "sources": [
-        "chosunbiz",
-        "chosunbiz",
-        "yonhap",
-        "chosunbiz",
-        "businesskorea",
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "三星電子啟動全球策略會議擬定AI時代方針",
-      "score": 42,
-      "reason": "三星年度策略會議，定調AI與半導體方向",
-      "tags": [
-        "記憶體",
-        "AI算力",
+        "半導體",
         "擴產投資"
       ],
       "coherent": true,
-      "size": 6,
-      "max_crawled_at": "2026-12-13 22:30:13",
+      "size": 7,
+      "max_crawled_at": "2026-12-14 17:30:33",
       "titles": [
+        "Samsung Electronics considers 300 billion won investment in Rebellions",
+        "[Focus] Beyond Memory: Samsung Eyes a Broader AI Semiconductor Ecosystem",
+        "삼성전자, '국내 AI 팹리스' 리벨리온에 3000억 규모 지분 투자 검토",
+        "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+        "Samsung Electronics weighs investment in fabless firm Rebellions: sources",
+        "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
+        "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/13/2BBMAZ55OVHNRLRSQD4DIH2QDE/",
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283662",
+        "https://www.newsis.com/view/NISX20261213_0003906907",
+        "https://zdnet.co.kr/view/?no=20261213201725",
+        "https://en.yna.co.kr/view/AEN20261213001800320",
+        "https://zdnet.co.kr/view/?no=20261214162400",
+        "https://zdnet.co.kr/view/?no=20261214174542"
+      ],
+      "sources": [
+        "chosunbiz",
+        "businesskorea",
+        "newsis",
+        "zdkorea",
+        "yonhap",
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星電子推出V8、V9 NAND高效能產品線",
+      "score": 48,
+      "reason": "NAND新產品具體量產，屬技術里程碑",
+      "tags": [
+        "記憶體",
+        "半導體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 16:00:28",
+      "titles": [
+        "삼성전자, V8·V9 낸드 성능 강화…'고속' 제품 만든다"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214135631"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星電子啟動全球策略會議，擬以AI新產品加速成長",
+      "score": 42,
+      "reason": "年度策略會議，AI與家電方向但無具體投資",
+      "tags": [
+        "AI算力",
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 7,
+      "max_crawled_at": "2026-12-14 13:30:50",
+      "titles": [
+        "Samsung Plans AI Push To Lift Profitability",
         "Samsung to discuss AI-led profit strategy at global meetings",
         "삼성전자, 16일부터 글로벌 전략회의",
-        "삼성전자, 16일 글로벌 전략협의회 돌입…\"AI 신제품·공조 신사업으로 성장 가속\"",
         "Samsung Electronics to map out 2027 business strategy at global meetings",
+        "삼성전자, 16일 글로벌 전략협의회 돌입…\"AI 신제품·공조 신사업으로 성장 가속\"",
         "Samsung to unveil larger-capacity Kitchen Fit refrigerator at CES 2027",
         "삼성전자, 국내 최대용량 키친핏 냉장고 CES서 공개"
       ],
       "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283657",
         "https://biz.chosun.com/en/en-it/2026/12/13/IF3NPVYMZVBQBJNWJ56ZC4AFZY/",
         "https://zdnet.co.kr/view/?no=20261213223059",
-        "https://www.newsis.com/view/NISX20261213_0003906619",
         "https://en.yna.co.kr/view/AEN20261213000400320",
+        "https://www.newsis.com/view/NISX20261213_0003906619",
         "https://biz.chosun.com/en/en-it/2026/12/13/J53N6C3VUFCPJJUT7Q4YFNAI24/",
         "https://zdnet.co.kr/view/?no=20261213082911"
       ],
       "sources": [
+        "businesskorea",
         "chosunbiz",
         "zdkorea",
-        "newsis",
         "yonhap",
+        "newsis",
         "chosunbiz",
         "zdkorea"
       ]
     },
     {
-      "event": "美國貿易代表署關注韓車用與晶片供應鏈",
-      "score": 38,
-      "reason": "美方關切韓國供應鏈，涉及貿易政策風險",
+      "event": "美國貿易代表關切韓國車用與晶片供應鏈風險",
+      "score": 42,
+      "reason": "美方關切屬政策訊號，尚未形成拘束性措施",
       "tags": [
+        "電子政策",
         "供應鏈",
-        "電子政策"
+        "半導體"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-14 15:30:23",
+      "titles": [
+        "USTR Raises Concerns Over Korean Auto and Chip Supply Chains",
+        "U.S. Trade Chief Criticizes Korean Chip Expansion in China, Stoking Supply Risks"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283606",
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283673"
+      ],
+      "sources": [
+        "businesskorea",
+        "businesskorea"
+      ]
+    },
+    {
+      "event": "三星獲利預測下修：記憶體報價提前回落",
+      "score": 42,
+      "reason": "分析師下修獲利屬預測性質，非具體事件",
+      "tags": [
+        "記憶體"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-14 09:00:58",
+      "max_crawled_at": "2026-12-14 08:30:26",
       "titles": [
-        "USTR Raises Concerns Over Korean Auto and Chip Supply Chains"
+        "Samsung Earnings Forecast Cut as Commodity Memory Prices Set to Decline Earlier"
       ],
       "urls": [
-        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283606"
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283603"
       ],
       "sources": [
         "businesskorea"
       ]
     },
     {
-      "event": "美國啟動進口電池國家安全調查",
-      "score": 30,
-      "reason": "美方調查進口電池，影響韓電池廠對美出口",
+      "event": "PGT擴充鋰鹽產能兩倍供SK On電池",
+      "score": 42,
+      "reason": "電池材料產能具體擴張，供SK On",
+      "tags": [
+        "電池材料",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 20:30:30",
+      "titles": [
+        "PGT to Double Lithium Salt Capacity for SK On Batteries"
+      ],
+      "urls": [
+        "https://www.thelec.net/news/articleView.html?idxno=16426"
+      ],
+      "sources": [
+        "thelec"
+      ]
+    },
+    {
+      "event": "美國啟動進口電池國家安全調查，或強化對中圍堵",
+      "score": 38,
+      "reason": "安全調查可能影響韓國電池出口格局",
       "tags": [
         "電池",
+        "電子政策",
         "供應鏈"
       ],
       "coherent": true,
@@ -187,35 +302,12 @@
       ]
     },
     {
-      "event": "華為AI晶片出貨破百萬，年營收上看兆元",
-      "score": 28,
-      "reason": "華為AI晶片規模擴張，對韓商構成競爭壓力",
+      "event": "大法院判科庫賽專利無效定讞， 유진테크勝訴",
+      "score": 35,
+      "reason": "裝置專利訴訟結果影響國產裝置廠",
       "tags": [
-        "AI算力",
+        "半導體設備",
         "供應鏈"
-      ],
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-13 16:30:32",
-      "titles": [
-        "화웨이, 올해 AI칩 '어센드' 출하량 100만개 돌파…연매출 첫 1조 위안 달성 전망",
-        "[올댓차이나] 화웨이, 2026년 매출액 1조위안 돌파 전망"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261212224222",
-        "https://www.newsis.com/view/NISX20261213_0003906930"
-      ],
-      "sources": [
-        "zdkorea",
-        "newsis"
-      ]
-    },
-    {
-      "event": "大法院判定Kokusai專利無效，遊進科技勝訴",
-      "score": 25,
-      "reason": "裝置商專利訴訟勝訴，影響智慧財產權格局",
-      "tags": [
-        "半導體設備"
       ],
       "coherent": true,
       "size": 1,
@@ -231,37 +323,129 @@
       ]
     },
     {
-      "event": "樂金顯示於CES展出機器人臉部顯示器",
-      "score": 22,
-      "reason": "CES展示活動，對產業方向影響有限",
+      "event": "中國鈉電池率先量產，韓系電池以AI與ESS技術反擊",
+      "score": 32,
+      "reason": "電池技術路線競爭，屬產業長期趨勢",
       "tags": [
-        "顯示面板"
+        "電池",
+        "電池材料",
+        "供應鏈"
       ],
-      "coherent": false,
-      "size": 3,
-      "max_crawled_at": "2026-12-14 09:00:58",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 15:30:23",
       "titles": [
-        "LG디스플레이, CES서 로봇 얼굴 디스플레이 전시...\"표정 변화 섬세\"",
-        "LG Display to unveil expressive robot face display at CES 2027",
-        "LG전자, 피지컬 AI 글로벌 안전 인증 획득…안전 신뢰성 높인다"
+        "'소금 배터리' 양산도 앞서가는 中…K배터리, 'AI·ESS 특화 기술'로 맞불"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261213110630",
-        "https://biz.chosun.com/en/en-it/2026/12/13/T6EFM4NEPZFDPIO5WM4UQ7XFSM/",
-        "https://www.newsis.com/view/NISX20261214_0003907222"
+        "https://www.newsis.com/view/NISX20261214_0003907685"
       ],
       "sources": [
-        "zdkorea",
-        "chosunbiz",
         "newsis"
       ]
     },
     {
-      "event": "伽藍晶片參與FuriosaAI三代AI加速器開發",
-      "score": 22,
-      "reason": "本土AI加速器設計案，規模尚小",
+      "event": "政府確保3.5萬張GPU，次階段聚焦利用率",
+      "score": 30,
+      "reason": "GPU採購屬國家級AI基礎設施投資",
       "tags": [
         "AI算力"
+      ],
+      "coherent": false,
+      "size": 6,
+      "max_crawled_at": "2026-12-14 17:30:33",
+      "titles": [
+        "류제명 차관 \"데이터·클라우드 역량 결집해 AI 3대 강국 도약\"",
+        "AI 3대 강국 도약 뒷받침…'클라우드·데이터 진흥주간' 개막",
+        "원상호 NIPA 본부장 \"클라우드, AI 서비스 구현하는 핵심 플랫폼으로 진화\"",
+        "행안부, 공공데이터 품질인증 64개 기관 선정…AI 활용 기반 강화",
+        "GPU 3만 5000장 확보 나선 정부…다음 과제는 활용률",
+        "李대통령, 한준호 행안부 장관 임명 재가…내년 'AI 정부' 첫 시험대"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214170346",
+        "https://zdnet.co.kr/view/?no=20261214104057",
+        "https://zdnet.co.kr/view/?no=20261214133317",
+        "https://zdnet.co.kr/view/?no=20261214135908",
+        "https://zdnet.co.kr/view/?no=20261214145124",
+        "https://zdnet.co.kr/view/?no=20261214162911"
+      ],
+      "sources": [
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "AI晶片擔保貸款突破300兆韓元，業界示警風險",
+      "score": 28,
+      "reason": "混合華為營收與貸款資料，非單一事件",
+      "tags": [
+        "AI算力",
+        "半導體"
+      ],
+      "coherent": false,
+      "size": 4,
+      "max_crawled_at": "2026-12-14 15:30:23",
+      "titles": [
+        "AI 칩 담보 대출 300조원 돌파…\"수요 꺾이고 칩 폭락 땐 업계 위기\"",
+        "[올댓차이나] 화웨이, 2026년 매출액 1조위안 돌파 전망",
+        "빚으로 달리는 AI 열풍…반도체 담보 차입 308조원",
+        "화웨이, 올해 AI칩 '어센드' 출하량 100만개 돌파…연매출 첫 1조 위안 달성 전망"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003908112",
+        "https://www.newsis.com/view/NISX20261213_0003906930",
+        "https://www.newsis.com/view/NISX20261214_0003907076",
+        "https://zdnet.co.kr/view/?no=20261212224222"
+      ],
+      "sources": [
+        "newsis",
+        "newsis",
+        "newsis",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "產業部與現代車簽署MOU支援電動車產業",
+      "score": 28,
+      "reason": "政府MOU屬意向性質，無具體金額",
+      "tags": [
+        "電池",
+        "電子政策"
+      ],
+      "coherent": false,
+      "size": 4,
+      "max_crawled_at": "2026-12-14 17:30:33",
+      "titles": [
+        "산업부-현대차 \"전기차 산업 골든타임\"…공급망 강화 맞손",
+        "국가AI전략위, 울산서 피지컬 AI 실증 방안 모색",
+        "Gov't, Hyundai sign MOU to support EV industry with production tax credits",
+        "산업부, 판교서 제조·AI기업 연결…민간 투자유치 지원"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214100259",
+        "https://zdnet.co.kr/view/?no=20261214170723",
+        "https://en.yna.co.kr/view/AEN20261214003300320",
+        "https://www.newsis.com/view/NISX20261214_0003907161"
+      ],
+      "sources": [
+        "zdkorea",
+        "zdkorea",
+        "yonhap",
+        "newsis"
+      ]
+    },
+    {
+      "event": "가온칩斯參與FuriosaAI第三代AI加速器開發，金額296億",
+      "score": 28,
+      "reason": "小型設計案，規模有限",
+      "tags": [
+        "AI算力",
+        "半導體"
       ],
       "coherent": true,
       "size": 1,
@@ -277,12 +461,12 @@
       ]
     },
     {
-      "event": "美光以超平坦銅技術佈局AI晶片封裝",
-      "score": 20,
-      "reason": "記憶體大廠投入先進封裝技術",
+      "event": "CIT以超薄銅技術切入AI晶片封裝",
+      "score": 28,
+      "reason": "AI晶片先進封裝技術，具體技術路線",
       "tags": [
         "半導體",
-        "記憶體"
+        "半導體設備"
       ],
       "coherent": true,
       "size": 1,
@@ -298,52 +482,366 @@
       ]
     },
     {
-      "event": "ABB與STX Engine合作AI資料中心備援電源",
-      "score": 20,
-      "reason": "資料中心基礎建設，屬AI算力周邊",
+      "event": "Kim Il-dong出任國產半導體材料裝備振興院新院長",
+      "score": 25,
+      "reason": "機構人事任命，對 소부장影響間接",
       "tags": [
-        "AI算力"
+        "半導體設備",
+        "半導體材料",
+        "電子政策"
       ],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-13 10:00:37",
       "titles": [
-        "ABB, STX Engine Team Up on Backup Power for AI Data Centers"
+        "​Kim Il-dong Takes Office as New DAPA Chief"
       ],
       "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=16404"
+        "https://www.thelec.net/news/articleView.html?idxno=16402"
       ],
       "sources": [
         "thelec"
       ]
     },
     {
-      "event": "半導體產業以擔保借款達308兆韓元",
-      "score": 18,
-      "reason": "產業舉債規模資料，非具體產業事件",
+      "event": "LIG D&A取得2524億韓元軍用無線電量產訂單",
+      "score": 25,
+      "reason": "具體大額軍工電子量產訂單",
       "tags": [
-        "記憶體"
+        "供應鏈"
       ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-12-14 08:00:59",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 10:30:50",
       "titles": [
-        "빚으로 달리는 AI 열풍…반도체 담보 차입 308조원",
-        "\"AI 아직 거품 아냐…내년부터 SW·빅테크 주목하라\""
+        "軍 무전기 세대교체…LIG D&A, 2524억원 규모 양산"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261214_0003907076",
-        "https://www.newsis.com/view/NISX20261208_0003899957"
+        "https://zdnet.co.kr/view/?no=20261214100431"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "LG電子工業機器人AI獲全球首張安全認證",
+      "score": 22,
+      "reason": "機器人AI認證，具體但屬邊緣電子",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 6,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "LG전자, 피지컬 AI 글로벌 안전 인증 획득…안전 신뢰성 높인다",
+        "LG전자 산업용 로봇 AI, UL 솔루션즈 안전 인증...\"세계 최초\"",
+        "LG Electronics earns safety certification for industrial robot AI",
+        "LG Electronics Becomes First Robot Maker to Secure Global Physical AI Safety Certification",
+        "LG Display to unveil expressive robot face display at CES 2027",
+        "LG디스플레이, CES서 로봇 얼굴 디스플레이 전시...\"표정 변화 섬세\""
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003907222",
+        "https://zdnet.co.kr/view/?no=20261214084352",
+        "https://biz.chosun.com/en/en-it/2026/12/14/VN5GMFG2S5CIHAFYQEJQERV42Q/",
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283621",
+        "https://biz.chosun.com/en/en-it/2026/12/13/T6EFM4NEPZFDPIO5WM4UQ7XFSM/",
+        "https://zdnet.co.kr/view/?no=20261213110630"
       ],
       "sources": [
         "newsis",
+        "zdkorea",
+        "chosunbiz",
+        "businesskorea",
+        "chosunbiz",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "NVIDIA與三星、LG競逐實體AI領域領導地位",
+      "score": 22,
+      "reason": "實體AI競爭屬軟體與平臺層面",
+      "tags": [
+        "AI算力",
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 11:30:50",
+      "titles": [
+        "NVIDIA, Samsung and LG Vie for Leadership in Physical AI"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283638"
+      ],
+      "sources": [
+        "businesskorea"
+      ]
+    },
+    {
+      "event": "國防半導體法施行，推進K-防산AI生態系",
+      "score": 22,
+      "reason": "法律施行帶動防務半導體國產化",
+      "tags": [
+        "電子政策",
+        "半導體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 16:00:28",
+      "titles": [
+        "'방산의 두뇌' 국산화 날개…국방반도체법 시행에, K방산 AI 생태계 확장 추진"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003908248"
+      ],
+      "sources": [
         "newsis"
       ]
     },
     {
-      "event": "樂金化學舉辦電動車材料技術發表會",
+      "event": "愛立信宣稱免換裝置即可在全臺6萬處商用5G執行AI-RAN",
+      "score": 22,
+      "reason": "電信裝置軟體升級",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 12:30:41",
+      "titles": [
+        "장비 교체 없이 AI-RAN 쓴다…에릭슨, 상용 5G 6만곳서 가동"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214120905"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星電子DS部門限制智慧眼鏡入內防技術外洩",
+      "score": 20,
+      "reason": "半導體廠區安全新規，影響製程保密",
+      "tags": [
+        "半導體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 5,
+      "max_crawled_at": "2026-12-14 16:00:28",
+      "titles": [
+        "Samsung's chip division restricts smart glasses on premises",
+        "Samsung Bans AI Glasses at Semiconductor Sites to Prevent Technology Leaks",
+        "삼성전자 반도체 부문, 스마트글라스 조건부 반입 허용…기술 유출 막으려 보안 규정 손질",
+        "Samsung's chip division prepares security rules for AI smart glasses",
+        "삼성전자, 스마트글래스 사내 보안규정 마련…DS부문 반입 제한"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/14/5UHSA4NBHFFZXLRTHBM3LAIGTU/",
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283636",
+        "https://www.newsis.com/view/NISX20261214_0003907744",
+        "https://en.yna.co.kr/view/AEN20261214006800320",
+        "https://zdnet.co.kr/view/?no=20261214155508"
+      ],
+      "sources": [
+        "chosunbiz",
+        "businesskorea",
+        "newsis",
+        "yonhap",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Goertek發表次世代中功率數位音訊功率放大器",
+      "score": 20,
+      "reason": "消費性音訊晶片，關聯低",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 21:00:26",
+      "titles": [
+        "오디오 파워 앰프 아키텍처의 돌파구: 구딕스, 차세대 중전력 디지털 오디오 파워 앰프 공개"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214211002"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "AI資料中心出海，電力供應成造船廠新戰場",
       "score": 18,
-      "reason": "電池材料技術展示活動，非具體投資",
+      "reason": "AI資料中心電力需求，造船業跨入",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-14 19:30:44",
+      "titles": [
+        "AI Data Centers Head to Sea as Power Supply Becomes Key Battleground for Shipbuilders",
+        "ABB, STX Engine Team Up on Backup Power for AI Data Centers"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283703",
+        "https://www.thelec.net/news/articleView.html?idxno=16404"
+      ],
+      "sources": [
+        "businesskorea",
+        "thelec"
+      ]
+    },
+    {
+      "event": "ST推出可預警裝置故障的MEMS振動感測器",
+      "score": 18,
+      "reason": "感測器新品，與韓業關聯低",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "ST launches vibration sensor to detect early signs of machine failure",
+        "ST마이크로, '고장 일찍 감지' MEMS 진동센서 출시"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/14/H3WKWGMVUZALBOK5JAJE33ZFBY/",
+        "https://zdnet.co.kr/view/?no=20261214105821"
+      ],
+      "sources": [
+        "chosunbiz",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "UNIST啟動3個月地方自主R&D試行，投入131億韓元",
+      "score": 18,
+      "reason": "地方研發補助，規模小",
+      "tags": [],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-13 17:00:57",
+      "titles": [
+        "이병선 위원 \"지역 자율 R&D, 기업투자· 사업화 중심으로\"",
+        "UNIST \"3개월간 지역자율 R&D 시범사업…131억 투입\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261213154238",
+        "https://zdnet.co.kr/view/?no=20261213170637"
+      ],
+      "sources": [
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "G20川習會登場，輝達風波再燃美中晶片衝突疑慮",
+      "score": 18,
+      "reason": "地緣政治事件，對產業影響間接",
+      "tags": [
+        "電子政策",
+        "供應鏈"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 14:00:08",
+      "titles": [
+        "[마이애미 G20 D-1] 트럼프·시진핑 4번째 대면…엔비디아 파문에 미중 갈등 재점화 우려"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261213_0003906840"
+      ],
+      "sources": [
+        "newsis"
+      ]
+    },
+    {
+      "event": "樂金顯示推出50g以下雙眼全綵AI眼鏡光學模組",
+      "score": 18,
+      "reason": "光學模組產品發表，屬顯示元件延伸",
+      "tags": [
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "50g 이하 양안 풀컬러 AI 글래스 시대 연다…레티널, 광학 모듈 ‘레티너스’ 출시"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214095552"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "江原道投資1兆韓元建醫療實體AI中心",
+      "score": 15,
+      "reason": "1兆投資但屬醫療AI，非核心電子",
+      "tags": [
+        "AI算力",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 19:30:44",
+      "titles": [
+        "Gangwon Province to Invest 1 Trillion Won to Build Medical Physical AI Hub"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283697"
+      ],
+      "sources": [
+        "businesskorea"
+      ]
+    },
+    {
+      "event": "議員主張將製造Know-how AI資產化並派青年FDE",
+      "score": 15,
+      "reason": "政策意見，未具體",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 11:30:50",
+      "titles": [
+        "[인터뷰] 임문영 의원 \"제조 노하우 AI 자산화 골든타임…청년 FDE 현장 배치해야\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214111454"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "韓國對LG三家關係企業網路攻擊展開聯合調查",
+      "score": 15,
+      "reason": "大型集團資安事件，影響營運信心",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 09:30:32",
+      "titles": [
+        "South Korea Launches Joint Probe Into Linked Cyberattacks on Three LG Affiliates"
+      ],
+      "urls": [
+        "https://www.thelec.net/news/articleView.html?idxno=16369"
+      ],
+      "sources": [
+        "thelec"
+      ]
+    },
+    {
+      "event": "樂金化學舉辦電動車材料技術說明會",
+      "score": 12,
+      "reason": "客戶說明會，無具體投資或訂單",
       "tags": [
         "電池材料"
       ],
@@ -364,32 +862,68 @@
       ]
     },
     {
-      "event": "OpenAI據報擬於2027上半年IPO",
-      "score": 18,
-      "reason": "AI軟體公司上市，非硬體製造事件",
-      "tags": [
-        "AI軟體"
-      ],
+      "event": "特斯拉FSD在歐洲面臨安全測試爭議",
+      "score": 12,
+      "reason": "自駕軟體爭議，非硬體",
+      "tags": [],
       "coherent": false,
       "size": 2,
-      "max_crawled_at": "2026-12-13 17:00:57",
+      "max_crawled_at": "2026-12-14 16:00:28",
       "titles": [
-        "OpenAI targets IPO in first half of 2027, report says",
-        "조니 아이브와 만든 오픈AI 디바이스 공개 미뤄져"
+        "\"사람보다 3배 안전\"…테슬라, 유럽 FSD 승인 앞두고 승부수",
+        "\"이게 자율주행 테스트\"…테슬라, 허술한 사이버캡 테스트 논란"
       ],
       "urls": [
-        "https://biz.chosun.com/en/en-it/2026/12/13/DS4DWNUB4FDANPSDBKKMLGSYVI/",
-        "https://zdnet.co.kr/view/?no=20261213064011"
+        "https://zdnet.co.kr/view/?no=20261214130748",
+        "https://zdnet.co.kr/view/?no=20261214153841"
       ],
       "sources": [
-        "chosunbiz",
+        "zdkorea",
         "zdkorea"
       ]
     },
     {
-      "event": "Supermicro推AI基礎設施99.9%可用性服務",
-      "score": 18,
-      "reason": "GPU/AI基礎設施服務，屬算力層面",
+      "event": "위어로보틱스 CES 2027公開移動式人形機器人",
+      "score": 12,
+      "reason": "機器人產品發表，規模有限",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "위로보틱스, CES 2027서 이동형 휴머노이드 '알렉스-02' 최초 공개"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214101904"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "小米在韓推出4K QLED電視並提供3年保固",
+      "score": 12,
+      "reason": "中國品牌搶韓TV市場",
+      "tags": [
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 13:30:50",
+      "titles": [
+        "Xiaomi launches 4K QLED TVs in Korea with 3-year warranty"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/14/BEOCQ4UK2VBHHHWLNNFYKMPKMY/"
+      ],
+      "sources": [
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "Supermicro 推出 SuperCloud 軟體套裝保障 GPU AI 基礎設施運轉率",
+      "score": 12,
+      "reason": "AI基礎設施軟體服務，非硬體製造",
       "tags": [
         "AI算力"
       ],
@@ -407,93 +941,73 @@
       ]
     },
     {
-      "event": "G20川習會登場，英特爾醜聞再燃美中晶片紛爭",
-      "score": 15,
-      "reason": "地緣政治背景報導，無具體產業決策",
+      "event": "韓國政府推出全民AI服務「모두의 AI」",
+      "score": 10,
+      "reason": "國家級AI政策，偏軟體服務",
       "tags": [
+        "AI軟體",
         "電子政策"
       ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 14:00:08",
-      "titles": [
-        "[마이애미 G20 D-1] 트럼프·시진핑 4번째 대면…엔비디아 파문에 미중 갈등 재점화 우려"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261213_0003906840"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "Google停開發TensorFlow新功能、全面轉向PyTorch",
-      "score": 15,
-      "reason": "AI軟體生態變動，非硬體製造事件",
-      "tags": [
-        "AI軟體"
-      ],
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 07:30:34",
+      "size": 15,
+      "max_crawled_at": "2026-12-14 19:00:05",
       "titles": [
-        "파이토치로 기운 AI 개발 생태계…구글, 텐서플로 신기능 개발 중단"
+        "'모두의 AI' 15일 출시…전화·카톡·TV로 국산 AI 쓴다",
+        "정부 \"모두의 AI, 챗봇·공공서비스 유료화 없다\"",
+        "배경훈 부총리 \"모두의 AI 성장 혜택, 다시 국민에게\"",
+        "5000만 국민이 키운다…'모두의 AI' 성공 방정식",
+        "정재헌 SKT \"어르신도 평소처럼 전화로 AI 쓴다\"",
+        "페르소나AI, '모두의 AI' 에이전트 서비스 출시… 전 국민 AI시대 연다",
+        "세계 AI 석학도 지지한 '모두의 AI'…성공 열쇠는",
+        "이재명 대통령 \"‘모두의 AI’, 함께 키우고 또 성장시켜야\"",
+        "AI가 내 번호로 식당에 전화건다...SKT ‘에이닷올’ 15일 출시",
+        "AI agents developed under gov't-led project unveiled ahead of official release",
+        "Everyone's AI firms and minister differ on chatbot performance",
+        "Korea's Everyone's AI faces reliability and user retention challenges",
+        "실패 허락해야 혁신 온다…정부가 밀고 민간이 뛰는 AI 생태계",
+        "(LEAD) AI agents developed under gov't-led project unveiled ahead of official release",
+        "TV 보다가 말로 묻는다...KT ‘이음큐브’ 15일 출시"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261212204516"
+        "https://zdnet.co.kr/view/?no=20261214093006",
+        "https://zdnet.co.kr/view/?no=20261214172158",
+        "https://zdnet.co.kr/view/?no=20261214150323",
+        "https://zdnet.co.kr/view/?no=20261210115007",
+        "https://zdnet.co.kr/view/?no=20261214162352",
+        "https://zdnet.co.kr/view/?no=20261214192935",
+        "https://zdnet.co.kr/view/?no=20261210092031",
+        "https://zdnet.co.kr/view/?no=20261214160717",
+        "https://zdnet.co.kr/view/?no=20261214115024",
+        "https://en.yna.co.kr/view/AEN20261214006700320",
+        "https://biz.chosun.com/en/en-it/2026/12/14/RS34WM3KAVGDLFDSUBGRLBEIMU/",
+        "https://biz.chosun.com/en/en-it/2026/12/14/FIJ25EC7WFE7TN5KUEB2W5WVHU/",
+        "https://zdnet.co.kr/view/?no=20261210171307",
+        "https://en.yna.co.kr/view/AEN20261214006751320",
+        "https://zdnet.co.kr/view/?no=20261214115501"
       ],
       "sources": [
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "yonhap",
+        "chosunbiz",
+        "chosunbiz",
+        "zdkorea",
+        "yonhap",
         "zdkorea"
       ]
     },
     {
-      "event": "Kim Il-dong出任裝置材料推進院(DAPA)院長",
-      "score": 12,
-      "reason": "소부장機構人事任命，政策執行層面",
-      "tags": [
-        "半導體設備",
-        "半導體材料"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 10:00:37",
-      "titles": [
-        "​Kim Il-dong Takes Office as New DAPA Chief"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=16402"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "Galaxy S27 Ultra傳增亮度與隱私模式",
-      "score": 12,
-      "reason": "消費性產品傳聞，無具體規格或訂單",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-14 09:00:58",
-      "titles": [
-        "\"갤럭시S27 울트라, 프라이버시 모드 좋아진다…밝기 40% 향상\""
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261214084249"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Amazon傳明年進軍行動AI裝置市場",
-      "score": 12,
-      "reason": "平臺業者跨入AI裝置，屬軟體層面",
-      "tags": [
-        "AI算力"
-      ],
+      "event": "Amazon擬明年進軍行動AI裝置市場",
+      "score": 10,
+      "reason": "消費裝置傳聞，未具體",
+      "tags": [],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-13 04:30:44",
@@ -508,10 +1022,214 @@
       ]
     },
     {
-      "event": "三星Galaxy連續16年居韓國品牌力榜首",
-      "score": 10,
-      "reason": "品牌排名調查，無實質產業結構影響",
+      "event": "Tmap與KakaoTalk進軍AI智慧眼鏡導航",
+      "score": 8,
+      "reason": "軟體平臺進軍穿戴，無硬體製造",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 6,
+      "max_crawled_at": "2026-12-14 19:30:44",
+      "titles": [
+        "티맵, AI 안경으로도 길안내…\"웨어러블로 확대\"",
+        "Tmap brings walking voice navigation to smart glasses",
+        "TMAP to Provide Voice Navigation for Google-Samsung-Gentle Monster Eyewear",
+        "폰은 주머니에, 길안내는 안경으로…티맵, 도보 음성 안내",
+        "KakaoTalk brings voice messaging and calls to AI glasses",
+        "구글 'AI 글래스'서 음성으로 카카오톡 쓴다"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003907820",
+        "https://biz.chosun.com/en/en-it/2026/12/14/2QXQ5LUV6RE3JC2M54BPJP4XNI/",
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283699",
+        "https://zdnet.co.kr/view/?no=20261214085705",
+        "https://biz.chosun.com/en/en-it/2026/12/14/UT6BSDHB7ZCLLGV2MJVIUBPA7M/",
+        "https://zdnet.co.kr/view/?no=20261214083709"
+      ],
+      "sources": [
+        "newsis",
+        "chosunbiz",
+        "businesskorea",
+        "zdkorea",
+        "chosunbiz",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "韓國AI代理市場免費競爭白熱化，Naver、Kakao限制資料存取",
+      "score": 8,
+      "reason": "AI代理軟體市場競爭，非硬體製造",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 5,
+      "max_crawled_at": "2026-12-14 19:30:44",
+      "titles": [
+        "AI Agent Players Expand Free Usage and Hand Out Free Tokens to Dominate Korean AI Agent Market",
+        "AI agent providers expand free usage to attract users despite rising costs",
+        "Meta's Muse and Korea's Pickle gain users amid AI agent boom",
+        "Naver to Launch ‘Bird’ AI Agent, Restricting Access by Rivals",
+        "Naver, Kakao Tighten Data Access, Raising Hurdles for Smaller AI Developers"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283696",
+        "https://biz.chosun.com/en/en-it/2026/12/14/T3KMRFVE5BBWZHPY4CEORVZISQ/",
+        "https://biz.chosun.com/en/en-it/2026/12/14/FFZNSZBTN5HYLH7IBZMHIQA5GU/",
+        "https://www.thelec.net/news/articleView.html?idxno=16392",
+        "https://www.thelec.net/news/articleView.html?idxno=16389"
+      ],
+      "sources": [
+        "businesskorea",
+        "chosunbiz",
+        "chosunbiz",
+        "thelec",
+        "thelec"
+      ]
+    },
+    {
+      "event": "Kakao推出裝置端AI，聲稱效能勝過Naver",
+      "score": 8,
+      "reason": "軟體應用層，無硬體製造關聯",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 09:30:32",
+      "titles": [
+        "Kakao Unveils On-Device AI That Understands Images and Audio, Outperforming Naver and Krafton"
+      ],
+      "urls": [
+        "https://www.thelec.net/news/articleView.html?idxno=16374"
+      ],
+      "sources": [
+        "thelec"
+      ]
+    },
+    {
+      "event": "OpenAI與Jony Ive裝置發表延期",
+      "score": 8,
+      "reason": "消費裝置延期，關聯低",
       "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 07:30:34",
+      "titles": [
+        "조니 아이브와 만든 오픈AI 디바이스 공개 미뤄져"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261213064011"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Motorola傳將早於Apple推出帶相機耳機",
+      "score": 8,
+      "reason": "消費裝置傳聞",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 14:30:04",
+      "titles": [
+        "\"모토로라, 애플 보다 먼저 카메라 달린 이어폰 내놓는다\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214134113"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "유락推出裝置端AI資 Forensics方案Deface Edge",
+      "score": 8,
+      "reason": "資安軟體，關聯低",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 17:30:33",
+      "titles": [
+        "유락, 온디바이스 AI 포렌식 솔루션 '디파스 엣지' 출시"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214170928"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Google推出AI深偽偵測工具，可讀取影像編輯歷史",
+      "score": 8,
+      "reason": "AI軟體工具，與硬體製造無關",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 07:30:34",
+      "titles": [
+        "구글 AI 판별기, 사진·영상 편집 이력까지 읽는다"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261213064808"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "電池資訊共享被視為解決EV二手車跌價方案",
+      "score": 7,
+      "reason": "電池資訊與EV殘值，間接相關",
+      "tags": [
+        "電池"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 17:30:33",
+      "titles": [
+        "전기차 '중고 헐값' 딱지 떼려면…\"배터리 정보 공유가 해법\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214160108"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "韓進與GS建設合作匯入社群機器人配送",
+      "score": 5,
+      "reason": "機器人配送合作，規模小",
+      "tags": [],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "한진 조현민-GS건설 허윤홍 '현관 앞 배송 로봇' 맞손…휴머노이드 시연도 참관",
+        "GS건설, 아파트 로봇 배송 도입 위해 한진과 맞손"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003907259",
+        "https://www.newsis.com/view/NISX20261214_0003907271"
+      ],
+      "sources": [
+        "newsis",
+        "newsis"
+      ]
+    },
+    {
+      "event": "三星Galaxy連續16年蟬聯韓國品牌價值第一",
+      "score": 5,
+      "reason": "品牌價值排名，非具體產業事件",
+      "tags": [
+        "電子政策"
+      ],
       "coherent": false,
       "size": 2,
       "max_crawled_at": "2026-12-13 16:00:38",
@@ -529,40 +1247,20 @@
       ]
     },
     {
-      "event": "MS雲端儲存故障波及首爾、釜山資料中心",
-      "score": 10,
-      "reason": "海外雲端服務中斷，非韓國產業事件",
+      "event": "Galaxy S27 Ultra隱私模式與亮度大幅升級",
+      "score": 5,
+      "reason": "消費性手機功能預測，規模有限",
       "tags": [],
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-14 08:00:59",
-      "titles": [
-        "MS 클라우드 스토리지 장애…서울·부산 리전에도 경고"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261214082409"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "地方自主R&D試行事業啟動，投入131億圓",
-      "score": 8,
-      "reason": "政府R&D政策，規模尚小",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
       "size": 2,
-      "max_crawled_at": "2026-12-13 17:00:57",
+      "max_crawled_at": "2026-12-14 14:30:04",
       "titles": [
-        "이병선 위원 \"지역 자율 R&D, 기업투자· 사업화 중심으로\"",
-        "UNIST \"3개월간 지역자율 R&D 시범사업…131억 투입\""
+        "\"갤럭시S27 울트라, 프라이버시 모드 좋아진다…밝기 40% 향상\"",
+        "아이폰도 갤럭시폰처럼 프라이버시 디스플레이 탑재하나"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261213154238",
-        "https://zdnet.co.kr/view/?no=20261213170637"
+        "https://zdnet.co.kr/view/?no=20261214084249",
+        "https://zdnet.co.kr/view/?no=20261214124332"
       ],
       "sources": [
         "zdkorea",
@@ -570,100 +1268,43 @@
       ]
     },
     {
-      "event": "OpenAI發布GPT-6.3 Astra模型",
-      "score": 8,
-      "reason": "AI軟體模型更新，與硬體製造關聯低",
+      "event": "AI網路攻擊激增，微軟呼籲AI監管立法",
+      "score": 5,
+      "reason": "軟體監管呼籲，無硬體",
       "tags": [
         "AI軟體"
       ],
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 10:00:37",
+      "size": 2,
+      "max_crawled_at": "2026-12-14 10:30:50",
       "titles": [
-        "OpenAI unveils GPT-6.3 Astra with improved professional and video capabilities"
+        "[AI는 지금] 사이버 공격 급증에…MS, AI 규제 입법 촉구",
+        "G20, AI 안전 논의 시동…영국 \"中 참여 중요\""
       ],
       "urls": [
-        "https://biz.chosun.com/en/en-it/2026/12/13/FMZ43SKCTVAPZPRCSLBAWJACL4/"
+        "https://zdnet.co.kr/view/?no=20261214091623",
+        "https://zdnet.co.kr/view/?no=20261214091903"
       ],
       "sources": [
-        "chosunbiz"
+        "zdkorea",
+        "zdkorea"
       ]
     },
     {
-      "event": "Apple Watch Series 13等明年煥新設計",
-      "score": 8,
-      "reason": "消費性產品傳聞，與韓廠關聯薄弱",
+      "event": "韓國工業技術院與KAIST加速Physical AI人才培養",
+      "score": 5,
+      "reason": "AI人才教育，無硬體製造關聯",
       "tags": [],
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-14 09:00:58",
-      "titles": [
-        "\"애플워치13·울트라5·SE4, 내년에 확 바뀐다\""
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261214080719"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Google AI眼鏡支援語音KakaoTalk",
-      "score": 8,
-      "reason": "軟體應用整合，非硬體製造事件",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-14 09:00:58",
-      "titles": [
-        "구글 'AI 글래스'서 음성으로 카카오톡 쓴다"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261214083709"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Anthropic上市僅月餘即入納斯達克100",
-      "score": 8,
-      "reason": "AI公司股市事件，與硬體關聯低",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 07:30:34",
-      "titles": [
-        "앤트로픽, 상장 한 달 만에 나스닥100 편입...코어위브 제외"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261213075026"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "東京證所半導體類股領漲、日經重回58000",
-      "score": 5,
-      "reason": "股市指數波動，非產業結構性事件",
-      "tags": [
-        "記憶體"
-      ],
-      "coherent": false,
       "size": 2,
-      "max_crawled_at": "2026-12-14 08:30:26",
+      "max_crawled_at": "2026-12-14 13:00:49",
       "titles": [
-        "도쿄증시, 반도체주 강세에 상승 출발…닛케이 5만8000선 회복",
-        "[주간 뉴욕증시] 오라클·마이크론 실적 주목…러트닉 청문회 변수"
+        "폴리텍대·KAIST, 피지컬 AI 인재 양성 교육 속도낸다",
+        "학생이 로봇에 AI 가르친다…'기계 제자' 키우는 폴리텍대학"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261214_0003907241",
-        "https://www.newsis.com/view/NISX20261214_0003907198"
+        "https://www.newsis.com/view/NISX20261214_0003907755",
+        "https://www.newsis.com/view/NISX20261211_0003904777"
       ],
       "sources": [
         "newsis",
@@ -671,85 +1312,9 @@
       ]
     },
     {
-      "event": "評論：半導體榮景掩蓋韓國整體經濟困境",
+      "event": "LG電子TV Art服務新增印度傳統文化藏品",
       "score": 5,
-      "reason": "總體經濟評論，無具體產業事件",
-      "tags": [],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-14 05:00:26",
-      "titles": [
-        "\"겉으론 고성장, 피부 경기는 최악\"…반도체 착시가 가린 한국 경제의 민낯"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261208_0003900229"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "英國警告Big Tech AI獨大釀系統性風險",
-      "score": 5,
-      "reason": "政策警告言論，尚無具體規範",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 11:30:03",
-      "titles": [
-        "英 \"소수 빅테크 AI쏠림, 시스템 리스크 초래\" 경고"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261213101641"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "달파·KAIST共同研發「社會世界模型」",
-      "score": 5,
-      "reason": "AI模型研究，無硬體製造關聯",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-14 09:00:58",
-      "titles": [
-        "기업 전략 실행 전 소비자 반응 미리 본다…달파·KAIST, ‘소셜 월드모델’ 공동연구"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261214084219"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "EcoPro舉辦第四屆青年科學家頒獎典禮",
-      "score": 5,
-      "reason": "EcoPro為電池材料大廠，但僅頒獎",
-      "tags": [
-        "電池材料"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 10:00:37",
-      "titles": [
-        "EcoPro Names Winners of Fourth Young Scientist Award"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=16403"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "LG電子TV藝術服務新增印度傳統文化藏品",
-      "score": 3,
-      "reason": "消費性電子內容服務，非硬體事件",
+      "reason": "消費性電子內容服務，非面板技術",
       "tags": [
         "顯示面板"
       ],
@@ -770,83 +1335,523 @@
       ]
     },
     {
-      "event": "Adobe將編輯工具擴充套件至Meta Muse、Copilot與Claude",
-      "score": 3,
-      "reason": "軟體工具整合，非硬體產業事件",
+      "event": "安博士李明秀獲KISA院長表彰，肯定AI威脅分析貢獻",
+      "score": 5,
+      "reason": "個人資安獎項，產業影響有限",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-14 21:00:26",
+      "titles": [
+        "안랩 이명수 팀장, AI 위협 분석 공로 KISA 원장상 수상",
+        "AhnLab's Lee Myung-soo receives KISA commendation for cyber threat response"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214212739",
+        "https://biz.chosun.com/en/en-it/2026/12/14/MSUD33LP3BEDFFZYVHSVMULYNI/"
+      ],
+      "sources": [
+        "zdkorea",
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "韓國個資委員會與平臺執行長討論資料保護與AI法規",
+      "score": 5,
+      "reason": "政策討論尚無具體約束性決定",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-14 19:00:05",
+      "titles": [
+        "Korea's privacy watchdog and platform CEOs discuss data protection",
+        "최수연 \"세제 혜택\"·정신아 \"AI 규제 정비\"…개보위원장 만난 플랫폼 대표들"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/14/RR3A6Y7QSVEK3HE264X7BJZEOM/",
+        "https://zdnet.co.kr/view/?no=20261214184417"
+      ],
+      "sources": [
+        "chosunbiz",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "OpenAI發布GPT-6.3 Astra強化專業與影片能力",
+      "score": 5,
+      "reason": "海外AI模型發布，與韓產業鏈關聯低",
       "tags": [
         "AI軟體"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-14 09:00:58",
+      "max_crawled_at": "2026-12-13 10:00:37",
       "titles": [
-        "Adobe expands editing tools across Meta Muse, Copilot and Claude"
+        "OpenAI unveils GPT-6.3 Astra with improved professional and video capabilities"
       ],
       "urls": [
-        "https://biz.chosun.com/en/en-it/2026/12/14/RPYCZTH4MREGBHJGDUT5D5NWPY/"
+        "https://biz.chosun.com/en/en-it/2026/12/13/FMZ43SKCTVAPZPRCSLBAWJACL4/"
       ],
       "sources": [
         "chosunbiz"
       ]
     },
     {
-      "event": "클럼엘推出全棧AI安全平臺鎖定全球市場",
-      "score": 3,
-      "reason": "AI軟體平臺發表，無硬體製造關聯",
+      "event": "甲骨文、美光財報受關注，俄特尼克聽證成變數",
+      "score": 5,
+      "reason": "美股財報預測，非具體產業事件",
       "tags": [
-        "AI軟體"
+        "記憶體"
       ],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
-      "max_crawled_at": "2026-12-13 21:00:46",
+      "max_crawled_at": "2026-12-14 08:30:26",
       "titles": [
-        "클럼엘, 풀스택 AI 보안 '클럼잇 시큐리티 플랫폼' 출시...\"글로벌 시장 공략\""
+        "[주간 뉴욕증시] 오라클·마이크론 실적 주목…러트닉 청문회 변수"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261213212030"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "韓國推出全民共用「모두의 AI」服務",
-      "score": 2,
-      "reason": "AI平臺服務，無硬體製造關聯",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 15:30:27",
-      "titles": [
-        "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261213154751"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "調查：企業AI能力提升但實務與安全培訓不足",
-      "score": 1,
-      "reason": "問卷調查，無具體產業承諾",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-13 15:30:27",
-      "titles": [
-        "기업 AI 능력 높아졌지만…\"실무·보안 교육 부족\""
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261211_0003905293"
+        "https://www.newsis.com/view/NISX20261214_0003907198"
       ],
       "sources": [
         "newsis"
+      ]
+    },
+    {
+      "event": "機器人手部技術成產業競爭關鍵戰場",
+      "score": 5,
+      "reason": "機器人技術趨勢評論，無具體事件",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 19:00:05",
+      "titles": [
+        "Robot Hands Emerging as Key Battleground in the Robotics Industry"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283693"
+      ],
+      "sources": [
+        "businesskorea"
+      ]
+    },
+    {
+      "event": "Google停開發TensorFlow新功能，AI生態轉向PyTorch",
+      "score": 5,
+      "reason": "AI框架生態變化，非硬體",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 07:30:34",
+      "titles": [
+        "파이토치로 기운 AI 개발 생태계…구글, 텐서플로 신기능 개발 중단"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261212204516"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Anthropic上市一個月即納入那斯達克100",
+      "score": 5,
+      "reason": "股市指數事件",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 07:30:34",
+      "titles": [
+        "앤트로픽, 상장 한 달 만에 나스닥100 편입...코어위브 제외"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261213075026"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "EDB推出AI代理許可權與行為管控功能",
+      "score": 5,
+      "reason": "資料庫軟體功能",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "EDB, AI 에이전트 통제 기능 출시…데이터베이스서 권한·행동 관리"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214101432"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Anthropic全球AI認知調查：東亞加速、西方放緩",
+      "score": 5,
+      "reason": "調查報告，無實質",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "앤트로픽, 글로벌 AI 인식 조사…동아시아는 가속, 서구권은 감속"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214091819"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Kakao發表全民AI代理「톡톡박사」",
+      "score": 3,
+      "reason": "AI軟體平臺服務，非硬體製造",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 6,
+      "max_crawled_at": "2026-12-14 19:00:05",
+      "titles": [
+        "\"사장님 먼저 퇴근하세요\"…카카오, 소상공인 돕는 AI 에이전트 공개",
+        "카카오가 꼽은 AI 에이전트 차별점은…\"구매 완결성\"",
+        "정신아 \"말하면 끝까지 해낸다\"…카카오, 전 국민 AI '톡톡박사' 공개",
+        "카톡으로 KTX 예매부터 세금 환급 안내까지…카카오 '톡톡박사' 공개",
+        "\"AI 에이전트 먼저 활용하는 기업이 기회 잡는다\"",
+        "정신아 카카오 \"사업자 노력, 성과로 이어지도록 진정한 동반자 될 것\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214122824",
+        "https://zdnet.co.kr/view/?no=20261214132500",
+        "https://zdnet.co.kr/view/?no=20261214161503",
+        "https://zdnet.co.kr/view/?no=20261214150842",
+        "https://zdnet.co.kr/view/?no=20261214160140",
+        "https://zdnet.co.kr/view/?no=20261214182538"
+      ],
+      "sources": [
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Naver 8篇AI論文獲NeurIPS 2026錄取",
+      "score": 3,
+      "reason": "AI研究論文發表，非硬體事件",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 10:30:50",
+      "titles": [
+        "Naver has 8 AI research papers accepted at NeurIPS 2026"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/14/JRAQJOUOR5HJJBL23GLPOWTI2M/"
+      ],
+      "sources": [
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "솔트룩斯加入OpenAI等AI脈絡全球標準化",
+      "score": 3,
+      "reason": "AI軟體標準化，非硬體製造",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 16:00:28",
+      "titles": [
+        "솔트룩스, 오픈AI·MS·엔비디아와 AI 컨텍스트 글로벌 표준화 동참"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214155938"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Apple Watch 13等穿戴裝置明年煥新預測",
+      "score": 3,
+      "reason": "消費性產品預測，非韓國產業",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 09:00:58",
+      "titles": [
+        "\"애플워치13·울트라5·SE4, 내년에 확 바뀐다\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214080719"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Cmes Robotics明年推出揀貨物流黑燈工廠方案",
+      "score": 3,
+      "reason": "機器人物流自動化，小型新創",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 19:00:05",
+      "titles": [
+        "씨메스로보틱스, 내년 피킹 중심 물류 다크 팩토리 솔루션 출시"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214164320"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Hancom推出AI工作平臺Nomadian進軍美國市場",
+      "score": 1,
+      "reason": "AI軟體平臺海外拓展",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-14 19:30:44",
+      "titles": [
+        "Hancom Launches Free U.S. Beta for AI Workforce Platform 'Nomadian'",
+        "Hancom Takes AI Workforce Platform Nomadian To U.S. Market"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283700",
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=283615"
+      ],
+      "sources": [
+        "businesskorea",
+        "businesskorea"
+      ]
+    },
+    {
+      "event": "Zcripto獲科技部AI冠軍競賽第一名",
+      "score": 1,
+      "reason": "AI軟體競賽獲獎，產業影響有限",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 14:30:04",
+      "titles": [
+        "데이터 공개없이 안전하게 AI 학습…'지크립토' 과기정통부 AI 챔피언 1위"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214150913"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Estsoft以AI助理「Alboiseo」進軍AI代理市場",
+      "score": 1,
+      "reason": "小型軟體公司AI產品發表",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 14:30:04",
+      "titles": [
+        "이스트소프트, '알비서'로 AI 에이전트 시장 도전장"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214141144"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Yunara搭載Upstage AI模型推出編碼代理",
+      "score": 1,
+      "reason": "AI軟體應用，規模小",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 16:00:28",
+      "titles": [
+        "유라클, 업스테이지 AI 모델 탑재 코딩 에이전트로 금융·공공 공략"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214154708"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "崇實大學AI安全技術團隊完成6億韓元技術轉移",
+      "score": 1,
+      "reason": "學術技術轉移，規模極小",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 21:00:26",
+      "titles": [
+        "이정현 숭실대 교수 연구팀, AI 보안기술로 6억 기술이전"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214204022"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "預警AI泡沫破裂恐重創韓國經濟",
+      "score": 0,
+      "reason": "總體經濟風險預警，無產業實質內容",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 11:00:48",
+      "titles": [
+        "\"AI 거품 터지면 한국 직격탄\"…2027 세계경제 뒤흔들 8대 위험은?"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003907302"
+      ],
+      "sources": [
+        "newsis"
+      ]
+    },
+    {
+      "event": "HyperExcel獲2026韓國技術大獎部長表揚",
+      "score": 0,
+      "reason": "頒獎表揚，無實質產業影響",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 17:30:33",
+      "titles": [
+        "하이퍼엑셀, '2026 대한민국 기술대상' 장관상 수상"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214172409"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Sparrow參加GITEX GLOBAL 2026拓展中東市場",
+      "score": 0,
+      "reason": "小型公司參展，無實質影響",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 21:00:26",
+      "titles": [
+        "스패로우, 'GITEX GLOBAL 2026' 참가…중동·아프리카 사업 확대 박차"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214211858"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "大信資訊通訊公共IT訂單破千億韓元創歷史新高",
+      "score": 0,
+      "reason": "公共IT系統整合，非電子硬體",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 17:30:33",
+      "titles": [
+        "대신정보통신, 한 달 새 공공 IT 1028억원 수주…역대 최대 매출 전망"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214173218"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "EcoPro頒發第四屆青年科學家獎",
+      "score": 0,
+      "reason": "企業頒獎活動，無產業實質影響",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-13 10:00:37",
+      "titles": [
+        "EcoPro Names Winners of Fourth Young Scientist Award"
+      ],
+      "urls": [
+        "https://www.thelec.net/news/articleView.html?idxno=16403"
+      ],
+      "sources": [
+        "thelec"
+      ]
+    },
+    {
+      "event": "OpenNol與烏茲別克IT公園簽署MOU",
+      "score": 0,
+      "reason": "海外IT園區合作，無電子硬體關聯",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 21:00:26",
+      "titles": [
+        "오픈놀, 우즈베키스탄 IT파크와 MOU"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214204854"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Check Point連續三年獲Gartner郵件安全魔力象限領導者",
+      "score": 0,
+      "reason": "資安軟體評鑑，非電子硬體領域",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-14 19:00:05",
+      "titles": [
+        "체크포인트, 가트너 매직쿼드런트 이메일 보안 3년 연속 리더 선정"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261214183614"
+      ],
+      "sources": [
+        "zdkorea"
       ]
     }
   ]
