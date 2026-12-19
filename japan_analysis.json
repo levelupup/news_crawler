@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 03:15:00",
+  "generated": "2026-12-20 07:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 34,
+  "input_titles": 44,
   "events": 10,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 9.6,
-    "stage2_name_score": 15.3,
-    "total": 24.9
+    "stage1_cluster": 8.4,
+    "stage2_name_score": 17.5,
+    "total": 25.9
   },
   "stories": [
     {
-      "event": "美國商務部將3家日本企業納入出口管制",
+      "event": "美國商務部將3家日本企業納入出口管制黑名單",
       "score": 68,
-      "reason": "美出口管制衝擊日本半導體供應鏈",
+      "reason": "美方出口管制衝擊日本半導體供應鏈",
       "tags": [
         "半導體",
         "電子政策",
@@ -46,8 +46,8 @@
     },
     {
       "event": "瑞薩宣佈收購Aras，並買入龜山第二工廠",
-      "score": 58,
-      "reason": "瑞薩購廠擴產，屬具體投資事件",
+      "score": 55,
+      "reason": "瑞薩購廠擴充車用半導體產能",
       "tags": [
         "半導體",
         "擴產投資"
@@ -70,11 +70,10 @@
     },
     {
       "event": "羅姆量產音訊轉換IC，封裝面積縮小66%",
-      "score": 48,
-      "reason": "具體量產，封裝小型化技術突破",
+      "score": 42,
+      "reason": "羅姆新IC量產，封裝技術具體進展",
       "tags": [
-        "半導體",
-        "電子零組件"
+        "半導體"
       ],
       "coherent": true,
       "size": 1,
@@ -90,9 +89,33 @@
       ]
     },
     {
-      "event": "物材機構與IBM共建AI代理材料研究平臺",
+      "event": "NVIDIA鞏固實體AI領先地位",
       "score": 30,
-      "reason": "材料研究平臺，尚無具體產能",
+      "reason": "NVIDIA實體AI佈局屬評論分析",
+      "tags": [
+        "機器人",
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-20 04:00:22",
+      "titles": [
+        "フィジカルAIでもNVIDIA 独走状態を強化する新たな一手 5:00",
+        "AI投資で伸びる半導体、日本の勝ち筋は 第一人者に聞く 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQODB15A6L0V11C26A2000000/",
+        "https://www.nikkei.com/article/DGXZQODB147S90U6A211C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp",
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "物材機構與IBM建構AI材料研究平臺",
+      "score": 28,
+      "reason": "AI輔助材料研究，屬軟體應用層",
       "tags": [
         "半導體材料"
       ],
@@ -110,49 +133,29 @@
       ]
     },
     {
-      "event": "專家談AI投資帶動半導體下的日本勝出關鍵",
-      "score": 22,
-      "reason": "意見評論，無具體承諾事件",
+      "event": "澳洲要求AI資料中心業者承擔電力成本",
+      "score": 18,
+      "reason": "AI資料中心電力政策，間接影響產業",
       "tags": [
-        "半導體"
+        "AI算力"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-19 04:00:43",
+      "max_crawled_at": "2026-12-20 06:00:59",
       "titles": [
-        "AI投資で伸びる半導体、日本の勝ち筋は 第一人者に聞く 5:00"
+        "AI電力、事業者負担が世界に拡大 豪州は再エネ調達など義務付け 7:00"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQODB147S90U6A211C2000000/"
+        "https://www.nikkei.com/article/DGXZQOGM170AG0X11C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "愛電王難波本店進行人型機器人接客實證",
-      "score": 20,
-      "reason": "零售展示性質，非產線部署",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-19 13:00:27",
-      "titles": [
-        "エディオン、人型ロボットで接客　なんば本店で実証実験"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734487"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
       "event": "無色透明光電元件新創inQs清算",
-      "score": 18,
-      "reason": "新創清算，產業影響有限",
+      "score": 15,
+      "reason": "新創清算，對產業鏈影響輕微",
       "tags": [
         "太陽能"
       ],
@@ -170,13 +173,30 @@
       ]
     },
     {
-      "event": "日經Tech Foresight注目鎧俠與NVIDIA等五項",
-      "score": 15,
-      "reason": "媒體週刊精選，非單一事件",
+      "event": "Edion難波本店進行人形機器人接客實證",
+      "score": 12,
+      "reason": "零售場景機器人測試，規模有限",
       "tags": [
-        "記憶體",
-        "AI算力"
+        "機器人"
       ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 13:00:27",
+      "titles": [
+        "エディオン、人型ロボットで接客　なんば本店で実証実験"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734487"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "日經Tech Foresight本週注目five篇",
+      "score": 0,
+      "reason": "媒體專欄摘要，無具體產業事件",
+      "tags": [],
       "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-19 08:30:08",
@@ -192,11 +212,9 @@
     },
     {
       "event": "日本啟動「主動式網路防禦」修法專家會議",
-      "score": 12,
-      "reason": "政策討論階段，無具體承諾",
-      "tags": [
-        "電子政策"
-      ],
+      "score": 0,
+      "reason": "純資訊安全政策，非電子產業核心",
+      "tags": [],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-19 11:00:49",
@@ -208,24 +226,6 @@
       ],
       "sources": [
         "nhk_jp"
-      ]
-    },
-    {
-      "event": "IDEC前田育男獲經產大臣表揚標準化貢獻",
-      "score": 8,
-      "reason": "人事表揚，無產業結構影響",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-19 04:30:43",
-      "titles": [
-        "IDECの前田育男氏に経済産業大臣表彰　令和8年度産業標準化事業表彰で長年の国際標準化活動を評価"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734440"
-      ],
-      "sources": [
-        "dempa"
       ]
     }
   ]
