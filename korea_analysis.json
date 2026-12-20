@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 09:15:00",
+  "generated": "2026-12-20 21:15:00",
   "window_days": 2,
   "sources": [
     "businesskorea",
@@ -9,22 +9,21 @@
     "yonhap",
     "zdkorea"
   ],
-  "input_titles": 55,
-  "events": 16,
+  "input_titles": 114,
+  "events": 34,
   "timings_seconds": {
-    "stage1_cluster": 9.0,
-    "stage2_name_score": 28.2,
-    "total": 37.2
+    "stage1_cluster": 10.7,
+    "stage2_name_score": 41.5,
+    "total": 52.2
   },
   "stories": [
     {
       "event": "三星與台積電砸210兆韓元進軍美國德州設半導體廠",
-      "score": 62,
-      "reason": "三星、台積電德州鉅額投資，強化海外產能",
+      "score": 55,
+      "reason": "大型海外設廠投資，強化美國半導體聚落",
       "tags": [
-        "半導體",
         "擴產投資",
-        "供應鏈"
+        "半導體"
       ],
       "coherent": true,
       "size": 1,
@@ -40,12 +39,33 @@
       ]
     },
     {
-      "event": "圓益材料與SK海力士共同申請EUV錫薄膜專利",
+      "event": "美光美國HBM廠投產，韓裝置廠迎商機",
       "score": 52,
-      "reason": "EUV關鍵材料國產化技術合作",
+      "reason": "美光HBM新廠帶動韓裝置廠訂單機會",
       "tags": [
         "半導體設備",
-        "半導體材料"
+        "記憶體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 14:30:04",
+      "titles": [
+        "Micron's US HBM plant raises prospects for Korean equipment makers"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/20/UWCKMQMBWBGL5IVF5JREP2LZHM/"
+      ],
+      "sources": [
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "圓益材料與SK海力士共同申請EUV錫薄膜專利",
+      "score": 50,
+      "reason": "EUV材料技術合作，具體專利申請",
+      "tags": [
+        "半導體材料",
+        "記憶體"
       ],
       "coherent": true,
       "size": 1,
@@ -61,9 +81,30 @@
       ]
     },
     {
-      "event": "Omdia上調DRAM價格預測，明年市場規模破兆美元",
+      "event": "SK Nexilis歐洲銅箔專利訴訟勝訴，對手提上訴",
       "score": 48,
-      "reason": "DRAM市場規模兆美元，屬預測性資訊",
+      "reason": "銅箔專利訴訟勝訴，具體法律裁決",
+      "tags": [
+        "電池材料",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 14:30:04",
+      "titles": [
+        "SK넥실리스, 유럽서도 특허 소송 승소…솔루스첨단소재 \"즉각 항소\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220132222"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Omdia上調DRAM價格預測，明年市場規模上看兆美元",
+      "score": 42,
+      "reason": "DRAM市場規模預測，屬展望性分析",
       "tags": [
         "記憶體"
       ],
@@ -81,9 +122,9 @@
       ]
     },
     {
-      "event": "唐津 coal電廠轉型首座AI資料中心動工",
-      "score": 48,
-      "reason": "AI資料中心實體建設動工，具具體投資",
+      "event": "唐津 coal退役後首座AI資料中心動土",
+      "score": 42,
+      "reason": "AI資料中心實體建設動土",
       "tags": [
         "AI算力",
         "擴產投資"
@@ -102,13 +143,56 @@
       ]
     },
     {
-      "event": "美國對Nvidia晶片走私印尼公司實施制裁",
-      "score": 42,
-      "reason": "出口管制制裁影響AI晶片供應鏈",
+      "event": "歐洲電池自給失敗，韓中廠商市佔達94%",
+      "score": 38,
+      "reason": "兩則不同電池新聞，聚焦韓中市佔",
       "tags": [
-        "半導體",
-        "電子政策",
+        "電池",
         "供應鏈"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-20 10:30:28",
+      "titles": [
+        "배터리 자립 실패한 유럽…\"韓·中 94% 장악\"",
+        "CATL, 美 국방부에 소송 제기…\"중국군 지원 안해\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261219125235",
+        "https://zdnet.co.kr/view/?no=20261219150705"
+      ],
+      "sources": [
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星手機第三季累計生產1.8億支，領先蘋果1100萬支",
+      "score": 38,
+      "reason": "三星手機產量具體資料，消費電子",
+      "tags": [
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 17:30:07",
+      "titles": [
+        "삼성폰 3분기 누적 1.8억대 생산...애플에 1100만대 우위"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261219170929"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "美對Nvidia晶片走私嫌疑之印尼公司實施制裁",
+      "score": 30,
+      "reason": "多則不同新聞彙整，無單一事件",
+      "tags": [
+        "AI算力",
+        "電子政策"
       ],
       "coherent": false,
       "size": 4,
@@ -133,31 +217,128 @@
       ]
     },
     {
-      "event": "三星手機第三季累計產量1.8億支，領先蘋果1100萬支",
-      "score": 38,
-      "reason": "三星手機產量領先，終端組裝規模指標",
+      "event": "LG電子CES發表990克16型超輕筆電Gram Pro",
+      "score": 28,
+      "reason": "一級廠商消費性終端產品發表",
       "tags": [
-        "電子政策"
+        "電子政策",
+        "顯示面板"
+      ],
+      "coherent": false,
+      "size": 5,
+      "max_crawled_at": "2026-12-20 12:30:49",
+      "titles": [
+        "\"슈퍼카에 쓰는 소재 적용\"…LG전자, CES서 국내 최초 1㎏ 미만 16형 노트북 공개",
+        "LG Electronics to unveil 990-gram Gram Pro laptop at CES 2027",
+        "LG전자, 990g 초경량 16인치 'LG 그램 프로' CES서 공개",
+        "LG Innotek to unveil robotics and autonomous driving products at CES 2027",
+        "LG이노텍, CES서 로봇용 카메라·핸즈 솔루션 최초 공개"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261220_0003916194",
+        "https://biz.chosun.com/en/en-it/2026/12/20/XGQUVDS66RCN7JDFHD6UGS23S4/",
+        "https://zdnet.co.kr/view/?no=20261220112849",
+        "https://biz.chosun.com/en/en-it/2026/12/20/QLBK3VEWW5ETBOCTRJ6CZYFWBQ/",
+        "https://zdnet.co.kr/view/?no=20261220093941"
+      ],
+      "sources": [
+        "newsis",
+        "chosunbiz",
+        "zdkorea",
+        "chosunbiz",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "AI從瑕疵檢測擴充套件至工廠自主營運",
+      "score": 22,
+      "reason": "製造業AI應用趨勢，偏軟體面",
+      "tags": [
+        "AI軟體"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-19 17:30:07",
+      "max_crawled_at": "2026-12-20 14:30:04",
       "titles": [
-        "삼성폰 3분기 누적 1.8억대 생산...애플에 1100만대 우위"
+        "불량 잡던 AI, 이젠 공장 운영까지…제조업 '자율운영' 시대 온다"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261219170929"
+        "https://zdnet.co.kr/view/?no=20261218193721"
       ],
       "sources": [
         "zdkorea"
       ]
     },
     {
-      "event": "華為推出業界首創全SiC家用儲能系統LUTERRA S2",
-      "score": 32,
-      "reason": "華為全SiC儲能產品，對韓電池廠有競爭壓力",
+      "event": "英特爾公佈下一代筆電CPU Nova Lake 含NPU 70 TOPS",
+      "score": 22,
+      "reason": "競爭對手晶片規格 非韓廠直接事件",
       "tags": [
-        "電池",
+        "AI算力",
+        "半導體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 08:01:01",
+      "titles": [
+        "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261218170458"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Semicon Japan 2026聚焦投資與合作夥伴關係",
+      "score": 20,
+      "reason": "產業展會預覽，尚無具體成果",
+      "tags": [
+        "半導體設備"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 16:00:32",
+      "titles": [
+        "세미콘 재팬 2026: 투자와 파트너십에 초점"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220161003"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Nvidia董事會證實黃仁勳回歸為現實決定",
+      "score": 18,
+      "reason": "Nvidia公司治理事件，非硬體產業核心",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-20 10:30:28",
+      "titles": [
+        "엔비디아 이사회 \"젠슨 황 복귀, 현실적 결정…대안 없었다\" 의회 서한",
+        "\"엔비디아 이사회, 젠슨 황 사임 직후 트럼프 행정부와 접촉\""
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261220_0003916129",
+        "https://zdnet.co.kr/view/?no=20261219225838"
+      ],
+      "sources": [
+        "newsis",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "華為推出業界首款全碳化矽家用能源系統LUTERRA S2",
+      "score": 18,
+      "reason": "功率半導體應用但屬消費終端產品",
+      "tags": [
+        "電子政策",
         "供應鏈"
       ],
       "coherent": true,
@@ -174,52 +355,181 @@
       ]
     },
     {
-      "event": "Intel曝光下一代筆電CPU Nova Lake，NPU達70 TOPS",
-      "score": 30,
-      "reason": "Intel新CPU規格，間接影響AI運算生態",
+      "event": "國家AI資料中心助力企業成長",
+      "score": 15,
+      "reason": "多則AI應用新聞彙整，無單一事件",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": false,
+      "size": 4,
+      "max_crawled_at": "2026-12-20 19:30:47",
+      "titles": [
+        "\"국가 AI데이터센터, 기업성장에 큰 도움\"",
+        "아르토에이아이 \"음성 대화로 항공기 정비...모델 학습 5개월 단축\"",
+        "슈퍼브에이아이 \"실시간 동작 파운데이션 모델 확보 성과\"",
+        "\"우리도 한국처럼\"…해외서 호평받는 '모두의 AI'"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220181326",
+        "https://zdnet.co.kr/view/?no=20261220163421",
+        "https://zdnet.co.kr/view/?no=20261220190235",
+        "https://zdnet.co.kr/view/?no=20261220034315"
+      ],
+      "sources": [
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星電子CES發表2027年款Bespoke AI Combo洗烘機",
+      "score": 15,
+      "reason": "消費性家電新品 非核心電子製造",
+      "tags": [],
+      "coherent": true,
+      "size": 3,
+      "max_crawled_at": "2026-12-20 12:30:49",
+      "titles": [
+        "삼성전자, CES서 '2027년형 비스포크 AI 콤보' 공개…스페셜 케어 코스 탑재",
+        "\"고급·기능성 의류 관리 돕는다\"…삼성전자, 내년 CES서 '비스포크 AI 콤보' 신모델 공개",
+        "Samsung to unveil washer-dryer with premium fabric care at CES 2027"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220112305",
+        "https://www.newsis.com/view/NISX20261220_0003916180",
+        "https://biz.chosun.com/en/en-it/2026/12/20/FREMRAPM6BCXJMYZN23XKZQPDE/"
+      ],
+      "sources": [
+        "zdkorea",
+        "newsis",
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "AI熱潮致雲端運算容量不足問題加劇",
+      "score": 15,
+      "reason": "產業趨勢觀察，無具體事件",
       "tags": [
         "AI算力"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-19 08:01:01",
+      "max_crawled_at": "2026-12-20 10:30:28",
       "titles": [
-        "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\""
+        "[AI 고속도로] 클라우드도 무한하지 않다…AI 열풍에 용량 부족 심화"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261218170458"
+        "https://zdnet.co.kr/view/?no=20261219114438"
       ],
       "sources": [
         "zdkorea"
       ]
     },
     {
-      "event": "LG電子CES發表國內首創1公斤以下16吋筆電",
-      "score": 28,
-      "reason": "LG電子終端產品創新，應用super car材料",
+      "event": "Anthropic限制AI研究存取以防中國技術突圍",
+      "score": 12,
+      "reason": "AI軟體存取限制，非硬體製造",
       "tags": [
+        "AI軟體",
         "電子政策"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-20 09:00:05",
+      "max_crawled_at": "2026-12-20 14:30:04",
       "titles": [
-        "\"슈퍼카에 쓰는 소재 적용\"…LG전자, CES서 국내 최초 1㎏ 미만 16형 노트북 공개"
+        "Anthropic restricts AI research access to curb China's technology gains"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20261220_0003916194"
+        "https://biz.chosun.com/en/en-it/2026/12/20/XELDFF4PDVHOHHJMW5PE6DV4OU/"
+      ],
+      "sources": [
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "AI時代電力需求激增 核電角色受關注",
+      "score": 12,
+      "reason": "AI資料中心用電趨勢 非具體製造事件",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 10:00:53",
+      "titles": [
+        "석탄 60기 없애는데 전력수요는 급증…AI 시대 원전 역할 커지나[원전, 어디로①]"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261218_0003915324"
       ],
       "sources": [
         "newsis"
       ]
     },
     {
-      "event": "三星電子因稅務爭議暫停墨西哥烤箱生產",
-      "score": 25,
-      "reason": "三星家用電器海外產線調整，規模有限",
-      "tags": [
-        "電子政策"
+      "event": "三星Galaxy S27規格曝光",
+      "score": 12,
+      "reason": "旗艦手機規格爆料 非正式發表",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 10:30:28",
+      "titles": [
+        "[글로벌 줍줍] 베일 벗는 '갤럭시S27' 스펙"
       ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220092902"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "韓國行動通訊網路品質全球排名第一",
+      "score": 10,
+      "reason": "通訊品質排名 非電子製造事件",
+      "tags": [],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-20 12:30:49",
+      "titles": [
+        "South Korea tops mobile network index but ranks 10th in reliability",
+        "한국 이동통신 세계 1위...아시아 유일 톱10"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/20/4S6PHQK3VZCFHDERNA6UYILLQA/",
+        "https://zdnet.co.kr/view/?no=20261220121050"
+      ],
+      "sources": [
+        "chosunbiz",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "韓國中小企業影片壓縮技術成功打入美國大型科技廠",
+      "score": 10,
+      "reason": "技術輸出故事 非核心電子製造",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 14:30:04",
+      "titles": [
+        "美 빅테크 사로잡은 한국 중소기업…30년 '영상압축' 기술 통했다"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261218145302"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星電子因稅務爭議暫停墨西哥烤箱生產",
+      "score": 10,
+      "reason": "非核心電子產品且屬停產負面訊息",
+      "tags": [],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-19 00:30:58",
@@ -235,11 +545,9 @@
     },
     {
       "event": "Apple取得全玻璃iPhone設計專利",
-      "score": 22,
-      "reason": "Apple設計專利，對韓廠零元件供應有間接影響",
-      "tags": [
-        "顯示面板"
-      ],
+      "score": 10,
+      "reason": "Apple設計專利 非韓廠直接事件",
+      "tags": [],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-19 05:30:18",
@@ -254,9 +562,50 @@
       ]
     },
     {
-      "event": "이글루開發自主SoC之代理型AI平臺原型",
-      "score": 20,
-      "reason": "小型企業AI平臺原型，產業影響力有限",
+      "event": "AniPlus以K 웹툰· 웹소설 IP製作AI動畫",
+      "score": 10,
+      "reason": "AI動畫內容製作，屬軟體應用層",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 10:00:53",
+      "titles": [
+        "애니플러스, K웹툰·웹소설 IP로 AI 애니메이션 제작"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261218202250"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "韓國線上AI家電排名 LG領先三星縮短差距",
+      "score": 8,
+      "reason": "市場排名與信用評等 非製造事件",
+      "tags": [],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-20 13:00:45",
+      "titles": [
+        "LG leads Korean online AI appliance rankings as Samsung narrows gap",
+        "3 major Korean credit agencies raise LG Electronics outlook"
+      ],
+      "urls": [
+        "https://biz.chosun.com/en/en-it/2026/12/20/66QM2GGTZJD2VAF72AK2ZWJT2A/",
+        "https://biz.chosun.com/en/en-it/2026/12/20/JGKGXHQLHBB5JCAMMY4NOP2IW4/"
+      ],
+      "sources": [
+        "chosunbiz",
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "이글루開發自主型SoC之Agentic AI平臺原型",
+      "score": 8,
+      "reason": "小型企業AI軟體平臺原型",
       "tags": [
         "AI軟體"
       ],
@@ -274,69 +623,9 @@
       ]
     },
     {
-      "event": "coal電除役下電力需求暴增，AI時代核電角色受矚目",
-      "score": 18,
-      "reason": "AI用電政策討論，無具體硬體投資",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-19 10:00:53",
-      "titles": [
-        "석탄 60기 없애는데 전력수요는 급증…AI 시대 원전 역할 커지나[원전, 어디로①]"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261218_0003915324"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "Nvidia董事會：黃仁勳回歸是現實且無替代方案的決定",
-      "score": 12,
-      "reason": "企業治理新聞，無實質硬體產業影響",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-20 04:00:22",
-      "titles": [
-        "엔비디아 이사회 \"젠슨 황 복귀, 현실적 결정…대안 없었다\" 의회 서한"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261220_0003916129"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "三星電子將於CES發表Bespoke AI Combo新機型",
-      "score": 12,
-      "reason": "消費性家電新品，對產業結構影響有限",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-20 09:00:05",
-      "titles": [
-        "\"고급·기능성 의류 관리 돕는다\"…삼성전자, 내년 CES서 '비스포크 AI 콤보' 신모델 공개"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261220_0003916180"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "iPhone 18e規格傳與iPhone 18相近",
-      "score": 10,
-      "reason": "消費性產品 rumors，無產業結構影響",
+      "event": "iPhone 18e規格傳聞接近iPhone 18",
+      "score": 8,
+      "reason": "Apple產品傳聞 與韓廠無直接關聯",
       "tags": [],
       "coherent": true,
       "size": 1,
@@ -346,6 +635,104 @@
       ],
       "urls": [
         "https://zdnet.co.kr/view/?no=20261218153909"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "2026公共AX無會議舉辦，實務者共探公共領域AI轉型",
+      "score": 8,
+      "reason": "公共領域AI轉型活動，無硬體製造關聯",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 14:30:04",
+      "titles": [
+        "공공 AX 해법, 실무자들이 직접 찾는다…'2026 공공AX 언컨퍼런스' 개최"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220135238"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Agentic AI安全防護技術與韓國平臺監管指數發表",
+      "score": 5,
+      "reason": "AI軟體與監管綜合簡報 無製造意義",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 12:30:49",
+      "titles": [
+        "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220122833"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "AI代理支付缺乏統一標準 美Big Tech加速生態系圈地",
+      "score": 5,
+      "reason": "AI軟體生態系趨勢評論",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 10:30:28",
+      "titles": [
+        "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261220090353"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "中小企業部職員體驗AI眼鏡",
+      "score": 5,
+      "reason": "政府部門AI眼鏡體驗，無產業製造意義",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 11:00:07",
+      "titles": [
+        "\"써봐야 알죠\"…'AI안경' 체험나선 중기부 직원들"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261219_0003915771"
+      ],
+      "sources": [
+        "newsis"
+      ]
+    },
+    {
+      "event": "年內受關注影像裝置盤點",
+      "score": 5,
+      "reason": "消費影像裝置回顧，非產業結構性新聞",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 10:30:28",
+      "titles": [
+        "'손안 영화관부터 360도 드론까지'…올해 주목받은 영상기기는"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261219170440"
       ],
       "sources": [
         "zdkorea"
