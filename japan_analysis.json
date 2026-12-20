@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 07:15:00",
+  "generated": "2026-12-20 11:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 44,
-  "events": 10,
+  "input_titles": 48,
+  "events": 13,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 8.4,
-    "stage2_name_score": 17.5,
-    "total": 25.9
+    "stage1_cluster": 8.1,
+    "stage2_name_score": 21.4,
+    "total": 29.5
   },
   "stories": [
     {
       "event": "美國商務部將3家日本企業納入出口管制黑名單",
       "score": 68,
-      "reason": "美方出口管制衝擊日本半導體供應鏈",
+      "reason": "涉半導體竊轉出口管制，政策 binds",
       "tags": [
         "半導體",
         "電子政策",
@@ -47,7 +47,7 @@
     {
       "event": "瑞薩宣佈收購Aras，並買入龜山第二工廠",
       "score": 55,
-      "reason": "瑞薩購廠擴充車用半導體產能",
+      "reason": "瑞薩購Aras與龜山二廠，產能擴張",
       "tags": [
         "半導體",
         "擴產投資"
@@ -69,11 +69,12 @@
       ]
     },
     {
-      "event": "羅姆量產音訊轉換IC，封裝面積縮小66%",
+      "event": "羅姆音訊轉換IC量產，封裝面積縮小66%",
       "score": 42,
-      "reason": "羅姆新IC量產，封裝技術具體進展",
+      "reason": "羅姆量產新IC，封裝技術具體突破",
       "tags": [
-        "半導體"
+        "半導體",
+        "電子零組件"
       ],
       "coherent": true,
       "size": 1,
@@ -91,7 +92,7 @@
     {
       "event": "NVIDIA鞏固實體AI領先地位",
       "score": 30,
-      "reason": "NVIDIA實體AI佈局屬評論分析",
+      "reason": "實體AI與半導體策略評論，無具體事件",
       "tags": [
         "機器人",
         "AI算力"
@@ -114,8 +115,8 @@
     },
     {
       "event": "物材機構與IBM建構AI材料研究平臺",
-      "score": 28,
-      "reason": "AI輔助材料研究，屬軟體應用層",
+      "score": 18,
+      "reason": "AI輔助材料研究，屬軟體與IT服務",
       "tags": [
         "半導體材料"
       ],
@@ -133,11 +134,12 @@
       ]
     },
     {
-      "event": "澳洲要求AI資料中心業者承擔電力成本",
-      "score": 18,
-      "reason": "AI資料中心電力政策，間接影響產業",
+      "event": "澳洲擴大AI資料中心綠電採購義務",
+      "score": 12,
+      "reason": "澳洲綠電政策，對日出口間接影響",
       "tags": [
-        "AI算力"
+        "AI算力",
+        "太陽能"
       ],
       "coherent": true,
       "size": 1,
@@ -153,29 +155,30 @@
       ]
     },
     {
-      "event": "無色透明光電元件新創inQs清算",
-      "score": 15,
-      "reason": "新創清算，對產業鏈影響輕微",
+      "event": "UBE為聚碳酸酯二醇新建生產裝置",
+      "score": 10,
+      "reason": "化工材料新裝置，非核心電子材料",
       "tags": [
-        "太陽能"
+        "電池",
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-19 08:30:08",
+      "max_crawled_at": "2026-12-20 10:30:28",
       "titles": [
-        "無色透明の光発電素子開発のinQs、売り上げ確保に苦慮で会社清算の顛末"
+        "世界トップ級シェア握る「ポリカーボネートジオール」、UBEが新設備"
       ],
       "urls": [
-        "https://newswitch.jp/p/51130"
+        "https://newswitch.jp/p/51118"
       ],
       "sources": [
         "newswitch"
       ]
     },
     {
-      "event": "Edion難波本店進行人形機器人接客實證",
-      "score": 12,
-      "reason": "零售場景機器人測試，規模有限",
+      "event": "E Dion難波本店進行人型機器人客服實證",
+      "score": 8,
+      "reason": "零售展示性質，產業影響有限",
       "tags": [
         "機器人"
       ],
@@ -193,9 +196,49 @@
       ]
     },
     {
-      "event": "日經Tech Foresight本週注目five篇",
+      "event": "開發無色透明光發電元件的inQs清算",
+      "score": 5,
+      "reason": "新創公司清算，規模極小",
+      "tags": [
+        "太陽能"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 08:30:08",
+      "titles": [
+        "無色透明の光発電素子開発のinQs、売り上げ確保に苦慮で会社清算の顛末"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51130"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "智慧眼鏡Intelligent Eyewear試用上手報告",
+      "score": 5,
+      "reason": "產品體驗評測，無具體產業事件",
+      "tags": [
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 04:00:43",
+      "titles": [
+        "最新スマートグラスIntelligent Eyewear試してみた AIとの対話に使い出 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC17BWG0X11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "日經Tech Foresight本週注目五篇文章",
       "score": 0,
-      "reason": "媒體專欄摘要，無具體產業事件",
+      "reason": "媒體專欄彙整，非具體產業事件",
       "tags": [],
       "coherent": false,
       "size": 1,
@@ -213,7 +256,7 @@
     {
       "event": "日本啟動「主動式網路防禦」修法專家會議",
       "score": 0,
-      "reason": "純資訊安全政策，非電子產業核心",
+      "reason": "純資訊安全政策，非電子硬體範疇",
       "tags": [],
       "coherent": true,
       "size": 1,
@@ -226,6 +269,24 @@
       ],
       "sources": [
         "nhk_jp"
+      ]
+    },
+    {
+      "event": "IDEC前田育男獲經產大臣標準化表彰",
+      "score": 0,
+      "reason": "個人人事表彰，非產業結構性事件",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 04:30:43",
+      "titles": [
+        "IDECの前田育男氏に経済産業大臣表彰　令和8年度産業標準化事業表彰で長年の国際標準化活動を評価"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734440"
+      ],
+      "sources": [
+        "dempa"
       ]
     }
   ]
