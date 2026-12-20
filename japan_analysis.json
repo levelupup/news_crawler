@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 15:15:00",
+  "generated": "2026-12-20 19:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 51,
-  "events": 11,
+  "input_titles": 56,
+  "events": 14,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 9.0,
-    "stage2_name_score": 20.7,
-    "total": 29.7
+    "stage1_cluster": 8.5,
+    "stage2_name_score": 23.1,
+    "total": 31.6
   },
   "stories": [
     {
-      "event": "美國商務部將3家日本企業納入出口管制",
+      "event": "美國商務部將3家日本AI企業納入出口管制",
       "score": 68,
-      "reason": "美出口管制衝擊日本半導體供應鏈",
+      "reason": "美出口管制衝擊日本AI與半導體供應鏈",
       "tags": [
         "半導體",
         "電子政策",
@@ -47,7 +47,7 @@
     {
       "event": "瑞薩宣佈收購Aras，並買入龜山第二工廠",
       "score": 55,
-      "reason": "瑞薩購Aras並取得龜山二廠，擴充產能",
+      "reason": "瑞薩購廠擴充記憶體與類比產能",
       "tags": [
         "半導體",
         "擴產投資"
@@ -69,11 +69,31 @@
       ]
     },
     {
-      "event": "羅姆量產音訊轉換IC，封裝面積縮小66%",
-      "score": 42,
-      "reason": "羅姆量產小型化音訊IC，具體技術突破",
+      "event": "東芝將菲律賓SSD生產事業讓渡鎧俠",
+      "score": 48,
+      "reason": "東芝聚焦HDD，鎧俠整併SSD產線",
       "tags": [
-        "半導體",
+        "記憶體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 18:00:43",
+      "titles": [
+        "東芝、フィリピンのSSD生産事業をキオクシアに譲渡　データセンター向けHDDに経営資源集中"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734511"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "羅姆音訊轉換IC量產，封裝面積縮小66%",
+      "score": 42,
+      "reason": "類比IC封裝小型化量產，具體技術進展",
+      "tags": [
         "電子零組件"
       ],
       "coherent": true,
@@ -90,29 +110,9 @@
       ]
     },
     {
-      "event": "物材機構與IBM建構AI材料研究平臺",
-      "score": 35,
-      "reason": "AI輔助材料研究，屬軟體與研發基礎設施",
-      "tags": [
-        "半導體材料"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-19 08:01:01",
-      "titles": [
-        "AIエージェントと材料研究をする。物材機構・IBMが基盤構築"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51112"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "NVIDIA鞏固實體AI領先地位",
+      "event": "NVIDIA鞏固實體AI領先地位，日本勝出之道",
       "score": 30,
-      "reason": "NVIDIA實體AI佈局，屬產業趨勢評論",
+      "reason": "實體AI評論文章，無具體承諾事件",
       "tags": [
         "機器人",
         "AI算力"
@@ -134,11 +134,73 @@
       ]
     },
     {
-      "event": "各國擴大AI資料中心電力負擔義務",
-      "score": 20,
-      "reason": "AI資料中心電力政策，間接影響產業",
+      "event": "物材機構與IBM建構AI材料研究平臺",
+      "score": 30,
+      "reason": "AI輔助材料研究平臺，屬早期階段",
       "tags": [
-        "AI算力",
+        "半導體材料"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 08:01:01",
+      "titles": [
+        "AIエージェントと材料研究をする。物材機構・IBMが基盤構築"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51112"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "堀場Estec發表半導體製程用流量分配器",
+      "score": 28,
+      "reason": "單一小眾裝置新品，市場影響有限",
+      "tags": [
+        "半導體設備"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-20 16:00:32",
+      "titles": [
+        "堀場エステック、半導体製造向け圧力式ダイナミック・フロースプリッター発売"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734492"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "中國主導AI國際組織啟動，反制AI分斷",
+      "score": 25,
+      "reason": "中國AI地緣政治佈局，非直接產業事件",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-20 14:30:04",
+      "titles": [
+        "中国「AIの分断に反対」 新組織始動、米国と国際秩序の主導権争う 15:21",
+        "中国主導のAI国際組織が始動 ロシア・パキスタンなど参加 22:33"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGM200H00Q6A221C2000000/",
+        "https://www.nikkei.com/article/DGXZQOCB192UC0Z11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp",
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "AI電力成本全球擴大，澳洲強制綠電採購",
+      "score": 20,
+      "reason": "AI資料中心電力政策，非電子硬體事件",
+      "tags": [
         "太陽能"
       ],
       "coherent": true,
@@ -157,7 +219,7 @@
     {
       "event": "無色透明光電元件新創inQs清算",
       "score": 18,
-      "reason": "透明光電新創清算，規模小影響有限",
+      "reason": "新創公司清算，產業指標意義有限",
       "tags": [
         "太陽能"
       ],
@@ -175,9 +237,27 @@
       ]
     },
     {
-      "event": "E Dion難波本店進行人型機器人客服實證",
+      "event": "日經Tech Foresight週報：JX金屬與鎧俠NVIDIA合作",
       "score": 15,
-      "reason": "零售業人型機器人展示，產業影響有限",
+      "reason": "媒體週報摘要，無單一具體事件",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 08:30:08",
+      "titles": [
+        "NIKKEI Tech Foresight 「JX金属CTOが語った」「キオクシア×NVIDIA」 注目5本"
+      ],
+      "urls": [
+        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC180PC0Y6A211C2000000"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "Edion大阪本店進行人型機器人接客實證",
+      "score": 15,
+      "reason": "零售業機器人展示實驗，產業影響低",
       "tags": [
         "機器人"
       ],
@@ -195,28 +275,12 @@
       ]
     },
     {
-      "event": "日經Tech Foresight本週注目話題",
-      "score": 0,
-      "reason": "媒體每週精選摘要，非單一事件",
-      "tags": [],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-19 08:30:08",
-      "titles": [
-        "NIKKEI Tech Foresight 「JX金属CTOが語った」「キオクシア×NVIDIA」 注目5本"
-      ],
-      "urls": [
-        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC180PC0Y6A211C2000000"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
       "event": "日本啟動「主動式網路防禦」修法專家會議",
-      "score": 0,
-      "reason": "純資訊安全政策，與電子產業無直接關聯",
-      "tags": [],
+      "score": 10,
+      "reason": "網路安全政策討論階段，尚無具體承諾",
+      "tags": [
+        "電子政策"
+      ],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-19 11:00:49",
@@ -231,9 +295,9 @@
       ]
     },
     {
-      "event": "IDEC前田育男獲經產大臣表彰",
-      "score": 0,
-      "reason": "個人標準化貢獻表彰，非產業事件",
+      "event": "IDEC前田氏獲經產大臣標準化表彰",
+      "score": 5,
+      "reason": "個人表彰，非產業結構性事件",
       "tags": [],
       "coherent": true,
       "size": 1,
