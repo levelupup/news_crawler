@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 11:15:00",
+  "generated": "2026-12-20 15:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 48,
-  "events": 13,
+  "input_titles": 51,
+  "events": 11,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 8.1,
-    "stage2_name_score": 21.4,
-    "total": 29.5
+    "stage1_cluster": 9.0,
+    "stage2_name_score": 20.7,
+    "total": 29.7
   },
   "stories": [
     {
-      "event": "美國商務部將3家日本企業納入出口管制黑名單",
+      "event": "美國商務部將3家日本企業納入出口管制",
       "score": 68,
-      "reason": "涉半導體竊轉出口管制，政策 binds",
+      "reason": "美出口管制衝擊日本半導體供應鏈",
       "tags": [
         "半導體",
         "電子政策",
@@ -47,7 +47,7 @@
     {
       "event": "瑞薩宣佈收購Aras，並買入龜山第二工廠",
       "score": 55,
-      "reason": "瑞薩購Aras與龜山二廠，產能擴張",
+      "reason": "瑞薩購Aras並取得龜山二廠，擴充產能",
       "tags": [
         "半導體",
         "擴產投資"
@@ -69,9 +69,9 @@
       ]
     },
     {
-      "event": "羅姆音訊轉換IC量產，封裝面積縮小66%",
+      "event": "羅姆量產音訊轉換IC，封裝面積縮小66%",
       "score": 42,
-      "reason": "羅姆量產新IC，封裝技術具體突破",
+      "reason": "羅姆量產小型化音訊IC，具體技術突破",
       "tags": [
         "半導體",
         "電子零組件"
@@ -90,9 +90,29 @@
       ]
     },
     {
+      "event": "物材機構與IBM建構AI材料研究平臺",
+      "score": 35,
+      "reason": "AI輔助材料研究，屬軟體與研發基礎設施",
+      "tags": [
+        "半導體材料"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-19 08:01:01",
+      "titles": [
+        "AIエージェントと材料研究をする。物材機構・IBMが基盤構築"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51112"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
       "event": "NVIDIA鞏固實體AI領先地位",
       "score": 30,
-      "reason": "實體AI與半導體策略評論，無具體事件",
+      "reason": "NVIDIA實體AI佈局，屬產業趨勢評論",
       "tags": [
         "機器人",
         "AI算力"
@@ -114,29 +134,9 @@
       ]
     },
     {
-      "event": "物材機構與IBM建構AI材料研究平臺",
-      "score": 18,
-      "reason": "AI輔助材料研究，屬軟體與IT服務",
-      "tags": [
-        "半導體材料"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-19 08:01:01",
-      "titles": [
-        "AIエージェントと材料研究をする。物材機構・IBMが基盤構築"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51112"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "澳洲擴大AI資料中心綠電採購義務",
-      "score": 12,
-      "reason": "澳洲綠電政策，對日出口間接影響",
+      "event": "各國擴大AI資料中心電力負擔義務",
+      "score": 20,
+      "reason": "AI資料中心電力政策，間接影響產業",
       "tags": [
         "AI算力",
         "太陽能"
@@ -155,50 +155,9 @@
       ]
     },
     {
-      "event": "UBE為聚碳酸酯二醇新建生產裝置",
-      "score": 10,
-      "reason": "化工材料新裝置，非核心電子材料",
-      "tags": [
-        "電池",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-20 10:30:28",
-      "titles": [
-        "世界トップ級シェア握る「ポリカーボネートジオール」、UBEが新設備"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51118"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "E Dion難波本店進行人型機器人客服實證",
-      "score": 8,
-      "reason": "零售展示性質，產業影響有限",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-19 13:00:27",
-      "titles": [
-        "エディオン、人型ロボットで接客　なんば本店で実証実験"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734487"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "開發無色透明光發電元件的inQs清算",
-      "score": 5,
-      "reason": "新創公司清算，規模極小",
+      "event": "無色透明光電元件新創inQs清算",
+      "score": 18,
+      "reason": "透明光電新創清算，規模小影響有限",
       "tags": [
         "太陽能"
       ],
@@ -216,29 +175,29 @@
       ]
     },
     {
-      "event": "智慧眼鏡Intelligent Eyewear試用上手報告",
-      "score": 5,
-      "reason": "產品體驗評測，無具體產業事件",
+      "event": "E Dion難波本店進行人型機器人客服實證",
+      "score": 15,
+      "reason": "零售業人型機器人展示，產業影響有限",
       "tags": [
-        "顯示面板"
+        "機器人"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-19 04:00:43",
+      "max_crawled_at": "2026-12-19 13:00:27",
       "titles": [
-        "最新スマートグラスIntelligent Eyewear試してみた AIとの対話に使い出 5:00"
+        "エディオン、人型ロボットで接客　なんば本店で実証実験"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC17BWG0X11C26A2000000/"
+        "https://dempa-digital.com/article/734487"
       ],
       "sources": [
-        "nikkei_jp"
+        "dempa"
       ]
     },
     {
-      "event": "日經Tech Foresight本週注目五篇文章",
+      "event": "日經Tech Foresight本週注目話題",
       "score": 0,
-      "reason": "媒體專欄彙整，非具體產業事件",
+      "reason": "媒體每週精選摘要，非單一事件",
       "tags": [],
       "coherent": false,
       "size": 1,
@@ -256,7 +215,7 @@
     {
       "event": "日本啟動「主動式網路防禦」修法專家會議",
       "score": 0,
-      "reason": "純資訊安全政策，非電子硬體範疇",
+      "reason": "純資訊安全政策，與電子產業無直接關聯",
       "tags": [],
       "coherent": true,
       "size": 1,
@@ -272,9 +231,9 @@
       ]
     },
     {
-      "event": "IDEC前田育男獲經產大臣標準化表彰",
+      "event": "IDEC前田育男獲經產大臣表彰",
       "score": 0,
-      "reason": "個人人事表彰，非產業結構性事件",
+      "reason": "個人標準化貢獻表彰，非產業事件",
       "tags": [],
       "coherent": true,
       "size": 1,
