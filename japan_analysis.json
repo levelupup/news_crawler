@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 15:15:00",
+  "generated": "2026-12-22 19:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,22 +10,22 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 330,
-  "events": 98,
+  "input_titles": 368,
+  "events": 109,
   "kana_residue_rows": 1,
   "timings_seconds": {
-    "stage1_cluster": 13.3,
-    "stage2_name_score": 89.3,
-    "total": 102.6
+    "stage1_cluster": 12.8,
+    "stage2_name_score": 100.5,
+    "total": 113.3
   },
   "stories": [
     {
-      "event": "美參院通過對中AI晶片出口管制法案",
+      "event": "美國國會通過對中AI半導體輸出管制法案",
       "score": 72,
-      "reason": "美立法限制AI晶片出口，衝擊東京威力科創",
+      "reason": "直接衝擊東京威力科創、尼康等日商",
       "tags": [
         "半導體",
-        "半導體設備",
+        "供應鏈",
         "電子政策"
       ],
       "coherent": true,
@@ -54,59 +54,46 @@
       ]
     },
     {
-      "event": "瑞薩以3,645億圓收購美商Arteris",
-      "score": 62,
-      "reason": "瑞薩併購Arteris強化產品管理體制",
+      "event": "經產省27年度預算新增4.6兆圓強化AI與半導體",
+      "score": 68,
+      "reason": "政府預算承諾大額資金，具體且具約束力",
       "tags": [
-        "車用電子",
-        "半導體"
+        "電子政策",
+        "半導體",
+        "機器人"
       ],
       "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-22 05:30:11",
+      "size": 5,
+      "max_crawled_at": "2026-12-22 16:30:54",
       "titles": [
-        "ルネサス、米アラスを3645億円で買収…製品管理体制を強化"
+        "新投資枠に4.6兆円超　AI・半導体強化で経産省　27年度予算案",
+        "経産省、AI・半導体・ロボに1.1兆円 27年度予算",
+        "防衛費5年で66兆円超 防衛力整備計画 AI・無人機重点",
+        "防衛費5年で66兆円超、AI・無人機重点…防衛力整備計画の中身",
+        "文科省、AI駆動型科学に4.7倍2640億円 27年度予算、研究革新を加速"
       ],
       "urls": [
-        "https://newswitch.jp/p/51156",
-        "https://www.nikkan.co.jp/articles/view/800190"
+        "https://dempa-digital.com/article/734681",
+        "https://www.nikkan.co.jp/articles/view/800344",
+        "https://www.nikkan.co.jp/articles/view/800193",
+        "https://newswitch.jp/p/51152",
+        "https://www.nikkan.co.jp/articles/view/800207"
       ],
       "sources": [
+        "dempa",
+        "nikkan",
+        "nikkan",
         "newswitch",
         "nikkan"
       ]
     },
     {
-      "event": "京瓷村田等電子零元件廠增產攻勢",
+      "event": "東芝將SSD生產事業讓渡鎧俠，聚焦Nearline HDD",
       "score": 58,
-      "reason": "AI需求帶動被動元件廠擴大資本支出",
-      "tags": [
-        "電子零組件",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-21 04:30:57",
-      "titles": [
-        "【国内メーカー 電子部品増産へ攻勢】関西勢、投資規模を一段と拡大　京セラ・村田など　国内外で新棟",
-        "【国内メーカー 電子部品増産へ攻勢】AI需要で設備投資を加速　電子部品各社 増額・前倒し相次ぐ"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734534",
-        "https://dempa-digital.com/article/734523"
-      ],
-      "sources": [
-        "dempa",
-        "dempa"
-      ]
-    },
-    {
-      "event": "東芝讓渡SSD生產事業預鎧俠",
-      "score": 55,
-      "reason": "鎧俠取得SSD事業，組裝內製化",
+      "reason": "記憶體事業重組，鎧俠組裝內製化",
       "tags": [
         "記憶體",
-        "供應鏈"
+        "擴產投資"
       ],
       "coherent": true,
       "size": 3,
@@ -128,12 +115,35 @@
       ]
     },
     {
-      "event": "政府設半導體設計據點27年4月開設",
+      "event": "瑞薩以3645億圓收購美商Arteris強化產品管理",
       "score": 55,
-      "reason": "經產省設設計據點協助最佳化晶片量產",
+      "reason": "瑞薩具體收購金額，強化車用晶片佈局",
       "tags": [
         "半導體",
-        "電子政策"
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 05:30:11",
+      "titles": [
+        "ルネサス、米アラスを3645億円で買収…製品管理体制を強化"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51156",
+        "https://www.nikkan.co.jp/articles/view/800190"
+      ],
+      "sources": [
+        "newswitch",
+        "nikkan"
+      ]
+    },
+    {
+      "event": "政府半導體設計據點27年4月開設支援最適晶片量產",
+      "score": 55,
+      "reason": "政府具體設立設計據點，具時程承諾",
+      "tags": [
+        "電子政策",
+        "半導體"
       ],
       "coherent": true,
       "size": 1,
@@ -149,12 +159,12 @@
       ]
     },
     {
-      "event": "英飛凌與Resonac簽SiC外延多年供約",
-      "score": 52,
-      "reason": "200mm SiC外延材料多年供應契約",
+      "event": "英飛凌與Resonac簽訂多年期200mm SiC外延材料供應",
+      "score": 55,
+      "reason": "SiC材料多年期具體供應契約，功率半導體鏈",
       "tags": [
         "半導體材料",
-        "供應鏈"
+        "車用電子"
       ],
       "coherent": true,
       "size": 1,
@@ -170,9 +180,33 @@
       ]
     },
     {
+      "event": "川崎重工與鴻海設合資投入實體AI機器人",
+      "score": 52,
+      "reason": "合資設立具體，但物件頭條間不一致",
+      "tags": [
+        "機器人",
+        "擴產投資"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 18:30:44",
+      "titles": [
+        "川崎重工と鴻海、フィジカルAIで合弁設立へ 工場や病院に導入 19:30",
+        "AIロボティクス合弁会社設立へ、川崎重工と広宇科技がMOU締結"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGM229000S6A221C2000000/",
+        "https://ai.watch.impress.co.jp/docs/news/2167073.html"
+      ],
+      "sources": [
+        "nikkei_jp",
+        "impress"
+      ]
+    },
+    {
       "event": "三菱化學與日本製鋼開發GaN六吋基板",
       "score": 52,
-      "reason": "功率半導體國產化，具體技術目標",
+      "reason": "下一代功率半導體材料國產化",
       "tags": [
         "半導體材料",
         "供應鏈"
@@ -191,132 +225,33 @@
       ]
     },
     {
-      "event": "經產省新投資枠逾4.6兆圓強化AI與半導體",
+      "event": "京瓷村田等關西電子零元件大廠加速增產投資",
       "score": 50,
-      "reason": "預算案含AI與半導體投資，但混合多項政策",
+      "reason": "AI需求帶動被動元件大廠增產但金額未明",
       "tags": [
-        "電子政策",
-        "AI算力",
-        "半導體"
-      ],
-      "coherent": false,
-      "size": 4,
-      "max_crawled_at": "2026-12-22 05:30:11",
-      "titles": [
-        "防衛費5年で66兆円超 防衛力整備計画 AI・無人機重点",
-        "防衛費5年で66兆円超、AI・無人機重点…防衛力整備計画の中身",
-        "新投資枠に4.6兆円超　AI・半導体強化で経産省　27年度予算案",
-        "文科省、AI駆動型科学に4.7倍2640億円 27年度予算、研究革新を加速"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/800193",
-        "https://newswitch.jp/p/51152",
-        "https://dempa-digital.com/article/734681",
-        "https://www.nikkan.co.jp/articles/view/800207"
-      ],
-      "sources": [
-        "nikkan",
-        "newswitch",
-        "dempa",
-        "nikkan"
-      ]
-    },
-    {
-      "event": "東麗與AEMC設聚醯亞胺材料合資公司",
-      "score": 50,
-      "reason": "2027年設合資，供半導體用PI材料",
-      "tags": [
-        "半導體材料",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 18:30:27",
-      "titles": [
-        "東レと台湾AEMC、半導体向けポリイミド材料で合弁会社設立に合意　2027年2月設立予定"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734680"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "低缺陷6吋GaN基板開發成功",
-      "score": 48,
-      "reason": "GaN功率半導體基板技術突破",
-      "tags": [
-        "半導體"
-      ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-12-22 09:00:07",
-      "titles": [
-        "GaNパワー半導体の普及へ一歩、低欠陥の6インチ基板を開発",
-        "ヤマハが実践するBIとAIの融合／オムロンが取り組む「GEMBA DX」の現在地"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news033.html",
-        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news049.html"
-      ],
-      "sources": [
-        "itmedia",
-        "itmedia"
-      ]
-    },
-    {
-      "event": "機器人新創Mujin募資268億圓",
-      "score": 48,
-      "reason": "實體AI融資，電裝參投",
-      "tags": [
-        "機器人",
+        "電子零組件",
         "擴產投資"
       ],
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 01:00:49",
+      "size": 2,
+      "max_crawled_at": "2026-12-21 04:30:57",
       "titles": [
-        "ロボ新興Mujinが268億円調達 和製フィジカルAI、デンソーなど出資 2:00"
+        "【国内メーカー 電子部品増産へ攻勢】関西勢、投資規模を一段と拡大　京セラ・村田など　国内外で新棟",
+        "【国内メーカー 電子部品増産へ攻勢】AI需要で設備投資を加速　電子部品各社 増額・前倒し相次ぐ"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC187XK0Y6A211C2000000/"
+        "https://dempa-digital.com/article/734534",
+        "https://dempa-digital.com/article/734523"
       ],
       "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "EU放棄年內達成EV在地化優遇共識",
-      "score": 42,
-      "reason": "EU政策不確定影響日韓車用供應鏈",
-      "tags": [
-        "車用電子",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 3,
-      "max_crawled_at": "2026-12-22 05:30:11",
-      "titles": [
-        "EUのEV優遇、加盟国案の年内決定を断念 仏が日韓部品除外に固執 21:07",
-        "EU EV優遇措置年内合意見送り 導入の場合日本車に影響も",
-        "EU加盟国、「欧州製」優遇案の年内合意断念　日本製EV部品の扱い巡り協議継続"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGR219XW0R21C26A2000000/",
-        "https://news.web.nhk/newsweb/na/nd-20261222de95425",
-        "https://dempa-digital.com/article/734687"
-      ],
-      "sources": [
-        "nikkei_jp",
-        "nhk_jp",
+        "dempa",
         "dempa"
       ]
     },
     {
-      "event": "瑞薩以R-Car進軍人形機器人領域",
-      "score": 42,
-      "reason": "瑞薩將車用晶片延伸至機器人運算",
+      "event": "瑞薩以R-Car進軍人形機器人頭腦運算平臺",
+      "score": 50,
+      "reason": "瑞薩拓展機器人運算，具體產品佈局",
       "tags": [
         "車用電子",
         "機器人"
@@ -338,9 +273,225 @@
       ]
     },
     {
-      "event": "清水建設向臺商出資逾150億圓合作半導體廠",
+      "event": "東麗與臺AEMC合資生產半導體聚醯亞胺",
+      "score": 50,
+      "reason": "半導體材料跨國合資設廠",
+      "tags": [
+        "半導體材料",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 18:30:27",
+      "titles": [
+        "東レと台湾AEMC、半導体向けポリイミド材料で合弁会社設立に合意　2027年2月設立予定"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734680"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "臺灣IT 19家11月營收年增55%，AI效益擴及工業電腦",
+      "score": 50,
+      "reason": "臺灣IT產業AI動能強勁，反映供應鏈需求",
+      "tags": [
+        "AI算力",
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 06:00:58",
+      "titles": [
+        "台湾IT19社、11月55%増収 産業用コンピューターにもAI恩恵 7:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGM10CH90Q6A211C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "低缺陷6英寸GaN基板開發成功",
+      "score": 48,
+      "reason": "功率半導體基板技術突破，具體開發成果",
+      "tags": [
+        "半導體材料",
+        "車用電子"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 09:00:07",
+      "titles": [
+        "GaNパワー半導体の普及へ一歩、低欠陥の6インチ基板を開発",
+        "ヤマハが実践するBIとAIの融合／オムロンが取り組む「GEMBA DX」の現在地"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news033.html",
+        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news049.html"
+      ],
+      "sources": [
+        "itmedia",
+        "itmedia"
+      ]
+    },
+    {
+      "event": "泰瑞普洛布AI需求下將營收五成投入裝置投資",
+      "score": 48,
+      "reason": "測試設備大廠具體投資但規模未明",
+      "tags": [
+        "半導體設備",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 04:30:22",
+      "titles": [
+        "半導体検査で「国内一強」テラプローブ AI需要で売り上げの5割投資 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCC11A5W0R11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "日本化工擴充AI與資料中心用MLCC等高容量產品",
+      "score": 48,
+      "reason": "MLCC被動元件擴充，屬電子零元件產能擴張",
+      "tags": [
+        "電子零組件",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 11:30:35",
+      "titles": [
+        "MLCCなど高容量化…日本ケミコン、AI・DC向け拡充"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51119"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "日亞化學與英飛凌共同開發世界首創3D實裝MicroLED",
+      "score": 45,
+      "reason": "世界首創技術但應用於單一車款",
+      "tags": [
+        "車用電子",
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 18:30:44",
+      "titles": [
+        "新型レクサス「ES」が採用　日亜化学とInfineonが共同開発した「世界初」3D実装マイクロLED光源とは"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news096.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "10月全球半導體銷售年增2.5倍達29兆圓",
       "score": 42,
-      "reason": "半導體廠訂單帶動建築商跨海合作出資",
+      "reason": "統計資料，AI需求帶動但無具體承諾",
+      "tags": [
+        "半導體",
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 16:00:18",
+      "titles": [
+        "10月の世界半導体販売、2.5倍の29兆円 AI需要で36カ月連続プラス",
+        "電子部品グローバル出荷10月度、14カ月連続で前年同月比プラスに　19.5％増の4123億円、AI関連がけん引"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB10AQQ0Q6A211C2000000/",
+        "https://dempa-digital.com/article/734628"
+      ],
+      "sources": [
+        "nikkei_jp",
+        "dempa"
+      ]
+    },
+    {
+      "event": "機器人新創Mujin獲268億圓融資，電裝等出資",
+      "score": 42,
+      "reason": "具體融資但規模偏小，非產業結構性變化",
+      "tags": [
+        "機器人",
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 01:00:49",
+      "titles": [
+        "ロボ新興Mujinが268億円調達 和製フィジカルAI、デンソーなど出資 2:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC187XK0Y6A211C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "本田與GM合作告一段落 全面佈局SDV",
+      "score": 42,
+      "reason": "SDV競爭格局重組",
+      "tags": [
+        "車用電子",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 17:00:42",
+      "titles": [
+        "ホンダ、GMとの協業に区切り 次世代SDV競争へ国内外全方位と提携 18:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC292HI0Z21C26A1000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "SCREEN發售有機EL塗布顯影裝置",
+      "score": 42,
+      "reason": "OLED面板製程裝置新產品",
+      "tags": [
+        "顯示面板",
+        "半導體設備"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 05:00:31",
+      "titles": [
+        "SCREEN、有機ELパネルの塗布現像装置発売"
+      ],
+      "urls": [
+        "https://www.nikkan.co.jp/articles/view/800272"
+      ],
+      "sources": [
+        "nikkan"
+      ]
+    },
+    {
+      "event": "清水建設超150億日圓投資臺廠搶半導體廠",
+      "score": 42,
+      "reason": "具體出資，但屬半導體廠營建工程",
       "tags": [
         "半導體",
         "擴產投資"
@@ -359,74 +510,141 @@
       ]
     },
     {
-      "event": "政府制定防衛產業基礎戰略強化官民合作",
-      "score": 40,
-      "reason": "防衛電子政策框架確立",
+      "event": "imec GaN電晶體電力密度創世界紀錄",
+      "score": 42,
+      "reason": "imec氮化鎢技術突破，功率半導體里程碑",
       "tags": [
-        "電子政策",
-        "供應鏈"
+        "半導體"
       ],
       "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-21 08:00:57",
+      "size": 1,
+      "max_crawled_at": "2026-12-21 21:30:20",
       "titles": [
-        "「新しい戦い方」対応へ 防衛大手がスタートアップと協業も",
-        "政府、初の防衛産業基盤戦略を策定　官民連携で「新しい戦い方」への対応強化"
+        "ベルギーの半導体研究開発機関imec、6G基地局向けGaNトランジスター、電力密度で世界最高"
       ],
       "urls": [
-        "https://news.web.nhk/newsweb/na/nd-20261220de94721",
-        "https://dempa-digital.com/article/734615"
+        "https://dempa-digital.com/article/734692"
       ],
       "sources": [
-        "nhk_jp",
         "dempa"
       ]
     },
     {
-      "event": "テラプローブsemiconductor檢測AI需求旺",
-      "score": 40,
-      "reason": "AI測試需求帶動營收五成投入裝置",
+      "event": "甜甜圈機器人推出人形頭腦晶片，資訊處理速度六倍",
+      "score": 42,
+      "reason": "機器人專用晶片效能突破，屬硬體里程碑",
       "tags": [
-        "半導體設備"
+        "機器人",
+        "車用電子"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-22 04:30:22",
+      "max_crawled_at": "2026-12-21 04:30:57",
       "titles": [
-        "半導体検査で「国内一強」テラプローブ AI需要で売り上げの5割投資 5:00"
+        "ドーナッツロボ、ヒト型ロボ頭脳チップ 情報処理速度6倍"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOCC11A5W0R11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "防衛省發布產業基礎戰略目標國產化75%",
-      "score": 40,
-      "reason": "防衛電子國產化政策確定",
-      "tags": [
-        "電子政策",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 10:30:39",
-      "titles": [
-        "防衛装備品75%国産化 35年度 防衛省が産業基盤戦略"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/800322"
+        "https://www.nikkan.co.jp/articles/view/800109"
       ],
       "sources": [
         "nikkan"
       ]
     },
     {
-      "event": "艾普橫濱推出車用視窗電壓偵測IC",
+      "event": "富士軟片與イクシ斯合作四腳機器人自主化",
+      "score": 42,
+      "reason": "四腳機器人點檢至裝置操作自主化，屬機器人領域",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 12:30:54",
+      "titles": [
+        "富士ソフトとイクシスが協業、4脚ロボを点検から設備操作へ自律化"
+      ],
+      "urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2166478.html"
+      ],
+      "sources": [
+        "impress"
+      ]
+    },
+    {
+      "event": "索尼撤回對騰龍完全子會社化提案",
+      "score": 40,
+      "reason": "影像感測器領域整併破局",
+      "tags": [
+        "顯示面板",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 4,
+      "max_crawled_at": "2026-12-22 15:30:38",
+      "titles": [
+        "ソニー、タムロンの完全子会社化提案を撤回　タムロンが「検討終了」発表",
+        "タムロン、ソニーからの完全子会社化提案の検討を終了",
+        "タムロン、ソニーによる買収提案の取り下げを発表 受け入れ検討終了 10:00",
+        "ソニー、タムロンへの買収提案を取り下げ 協議長期化で戦略修正 20:36"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004277/",
+        "https://monoist.itmedia.co.jp/mn/articles/2612/22/news067.html",
+        "https://www.nikkei.com/article/DGXZQOUC21AFO0R21C26A2000000/",
+        "https://www.nikkei.com/article/DGXZQOUC2199N0R21C26A2000000/"
+      ],
+      "sources": [
+        "itmedia",
+        "itmedia",
+        "nikkei_jp",
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "Delta電子與羅姆推進HVDC技術社會實裝",
+      "score": 40,
+      "reason": "AI資料中心電力基礎設施",
+      "tags": [
+        "太陽能",
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 06:00:59",
+      "titles": [
+        "デルタ電子とロームはHVDC技術の社会実装を推進　両社が目指すAI電力インフラとは"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/22/news056.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "太陽誘電跨入4D雷達毫米波元件新事業",
+      "score": 40,
+      "reason": "被動元件大廠跨入毫米波，具體新事業",
+      "tags": [
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 13:00:36",
+      "titles": [
+        "太陽誘電、4Dレーダー向けミリ波デバイスで新規事業模索　AI向けMLCCも"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news048.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "艾普瑞克發表車用視窗電壓偵測IC，精度業界最高",
       "score": 38,
-      "reason": "車用IC新品發表，具體產品",
+      "reason": "車用高精度偵測IC發表，屬車用電子零元件",
       "tags": [
         "車用電子",
         "電子零組件"
@@ -448,30 +666,9 @@
       ]
     },
     {
-      "event": "SCREEN發售有機EL塗布顯影裝置",
+      "event": "南鳥海域稀土開發目標31年商用生產",
       "score": 38,
-      "reason": "新裝置發表，產量規模未明",
-      "tags": [
-        "顯示面板",
-        "半導體設備"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 05:00:31",
-      "titles": [
-        "SCREEN、有機ELパネルの塗布現像装置発売"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/800272"
-      ],
-      "sources": [
-        "nikkan"
-      ]
-    },
-    {
-      "event": "首相表明南鳥島稀土31年商用生產目標",
-      "score": 38,
-      "reason": "關鍵礦物國產化，目標明確",
+      "reason": "首相層級稀土政策宣示",
       "tags": [
         "供應鏈",
         "電子政策"
@@ -490,117 +687,32 @@
       ]
     },
     {
-      "event": "石化產業重組加速JSR經營權爭奪升溫",
+      "event": "永旺 plans 千店匯入鈣鈦礦太陽能 目標40年",
       "score": 38,
-      "reason": "JSR為光阻劑關鍵供應商",
+      "reason": "鈣鈦礦大規模商業化部署",
       "tags": [
-        "半導體材料",
-        "供應鏈"
+        "太陽能",
+        "擴產投資"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-22 10:00:15",
+      "max_crawled_at": "2026-12-21 22:00:02",
       "titles": [
-        "ナフサ危機が加速させる石油化学再編 構造転換へJSR争奪戦が過熱 11:00"
+        "イオン、1000拠点にペロブスカイト太陽電池導入 40年めど"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC1697H0W6A211C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "Doughnut Robotics人形機器人頭腦晶片速度增6倍",
-      "score": 38,
-      "reason": "人形機器人專用晶片效能突破",
-      "tags": [
-        "機器人",
-        "半導體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 04:30:57",
-      "titles": [
-        "ドーナッツロボ、ヒト型ロボ頭脳チップ 情報処理速度6倍"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/800109"
+        "https://www.nikkan.co.jp/articles/view/800307"
       ],
       "sources": [
         "nikkan"
       ]
     },
     {
-      "event": "Marvell擬收購Lumentum光通訊佈局",
+      "event": "鎧俠開發可自我再生之太空用SSD",
       "score": 38,
-      "reason": "美國光通訊併購，非日本廠商事件",
+      "reason": "鎧俠太空固態碟新技術，記憶體應用延伸",
       "tags": [
-        "半導體",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 11:00:18",
-      "titles": [
-        "理にかなっているが「大ばくち」の危うさも　MarvellのLumentum買収を深掘り"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news040.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "德爾塔電子與羅姆推進HVDC技術",
-      "score": 35,
-      "reason": "HVDC技術社會實裝，規模未明",
-      "tags": [
-        "太陽能",
-        "電子零組件"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 06:00:59",
-      "titles": [
-        "デルタ電子とロームはHVDC技術の社会実装を推進　両社が目指すAI電力インフラとは"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/22/news056.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "澳州州長提議鐵礦石型稀土長約",
-      "score": 35,
-      "reason": "稀土穩定供應機制構想",
-      "tags": [
-        "供應鏈",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 04:00:11",
-      "titles": [
-        "レアアースを日本に安定供給 豪州州首相、鉄鉱石型の長期契約を提案 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOCB15C6U0V11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "鎧俠開發太空用自我再生SSD",
-      "score": 32,
-      "reason": "記憶體大廠跨入太空級固態儲存",
-      "tags": [
-        "記憶體",
-        "防衛宇宙"
+        "記憶體"
       ],
       "coherent": true,
       "size": 1,
@@ -616,236 +728,72 @@
       ]
     },
     {
-      "event": "富士軟體與IKIXS合作四軸機器人自律化",
-      "score": 32,
-      "reason": "具體機器人協業，規模偏小",
+      "event": "鑽石中介層技術：以雷射變質碳形成電路",
+      "score": 38,
+      "reason": "先進封裝材料技術，屬半導體材料範疇",
       "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 12:30:54",
-      "titles": [
-        "富士ソフトとイクシスが協業、4脚ロボを点検から設備操作へ自律化"
-      ],
-      "urls": [
-        "https://ai.watch.impress.co.jp/docs/news/2166478.html"
-      ],
-      "sources": [
-        "impress"
-      ]
-    },
-    {
-      "event": "松下與積水化學啟動鈣鈦礦太陽能事業",
-      "score": 30,
-      "reason": "鈣鈦礦商業化起步，松下 participates",
-      "tags": [
-        "太陽能",
-        "擴產投資"
-      ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-12-22 14:00:35",
-      "titles": [
-        "パナソニック、積水化学が事業開始 26年ペロブスカイト太陽電池動向",
-        "マイクロ波で太陽光パネルをリサイクル　MWCCとタケエイが実証"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news075.html",
-        "https://www.itmedia.co.jp/smartjapan/articles/2612/21/news066.html"
-      ],
-      "sources": [
-        "itmedia",
-        "itmedia"
-      ]
-    },
-    {
-      "event": "imec GaN電晶體電力密度創世界紀錄",
-      "score": 30,
-      "reason": "imec GaN技術突破屬功率半導體研究",
-      "tags": [
+        "半導體材料",
         "半導體"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 21:30:20",
+      "max_crawled_at": "2026-12-21 10:30:48",
       "titles": [
-        "ベルギーの半導体研究開発機関imec、6G基地局向けGaNトランジスター、電力密度で世界最高"
+        "レーザーで炭素を変質させ回路形成 ダイヤモンドインターポーザーとは"
       ],
       "urls": [
-        "https://dempa-digital.com/article/734692"
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news038.html"
       ],
       "sources": [
-        "dempa"
+        "itmedia"
       ]
     },
     {
-      "event": "2027年自駕車東京商業化 Robotaxi上路",
-      "score": 30,
-      "reason": "自動駕駛商業化時程預言",
+      "event": "Marvell傳收購Lumentum深化光通訊佈局",
+      "score": 38,
+      "reason": "光通訊模組整合，規模可觀",
       "tags": [
-        "車用電子"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 04:00:11",
-      "titles": [
-        "2027年は自動運転車の「普及元年」 ロボタクシーが都内で商用化 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOCD143XJ0U6A211C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "日本化工擴充AI資料中心用MLCC產能",
-      "score": 30,
-      "reason": "被動元件廠擴充AI與資料中心需求產能",
-      "tags": [
-        "電子零組件",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 11:30:35",
-      "titles": [
-        "MLCCなど高容量化…日本ケミコン、AI・DC向け拡充"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51119"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "日立以實體AI與資安貢獻社會基礎設施",
-      "score": 30,
-      "reason": "企業策略訪談，無具體承諾",
-      "tags": [
-        "機器人",
+        "半導體",
         "AI算力"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 08:00:57",
+      "max_crawled_at": "2026-12-21 11:00:18",
       "titles": [
-        "フィジカルAIとセキュリティで社会インフラに貢献　日立が誇る「剣と盾」とは何か"
+        "理にかなっているが「大ばくち」の危うさも　MarvellのLumentum買収を深掘り"
       ],
       "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news044.html"
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news040.html"
       ],
       "sources": [
         "itmedia"
       ]
     },
     {
-      "event": "柯尼卡美能達目標感測事業千億日圓",
-      "score": 30,
-      "reason": "感測事業目標，屬策略性規劃",
+      "event": "住友電工AI資料中心帶動電力電纜成長",
+      "score": 38,
+      "reason": "AI資料中心電力基建需求",
       "tags": [
-        "電子零組件"
+        "電子零組件",
+        "AI算力"
       ],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-21 04:00:11",
       "titles": [
-        "コニカミノルタ、センシング事業で売上高1000億円へ　「光」と「色」の計測で成長加速　データ×AIでソリューション拡大"
+        "住友電工、AI・DC需要で成長加速　欧州で電力ケーブル拡大、住友理工と連携深化"
       ],
       "urls": [
-        "https://dempa-digital.com/article/734430"
+        "https://dempa-digital.com/article/734422"
       ],
       "sources": [
         "dempa"
       ]
     },
     {
-      "event": "中國企業開發非堆疊式影像感測器新結構",
-      "score": 28,
-      "reason": "中國感測器技術競爭態勢",
-      "tags": [
-        "電子零組件",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 08:00:53",
-      "titles": [
-        "中国企業、積層せずにイメージセンサー高性能化　新構造開発で"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news058.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "太陽誘電跨入4D雷達毫米波元件新事業",
-      "score": 28,
-      "reason": "被動元件大廠跨入毫米波與AI用MLCC",
-      "tags": [
-        "電子零組件"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 13:00:36",
-      "titles": [
-        "太陽誘電、4Dレーダー向けミリ波デバイスで新規事業模索　AI向けMLCCも"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news048.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "產總研以CNT覆矽開發鋰電池負極",
-      "score": 28,
-      "reason": "碳奈米管負極材料研究突破",
-      "tags": [
-        "電池"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 04:01:00",
-      "titles": [
-        "産総研、CNTでシリコン被覆 リチウム電池負極"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/800243"
-      ],
-      "sources": [
-        "nikkan"
-      ]
-    },
-    {
-      "event": "T2自動駕駛卡車在物流園區成功免持駕駛",
-      "score": 28,
-      "reason": "自動駕駛物流實證，具體成果",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 11:30:15",
-      "titles": [
-        "三菱地所と自動運転トラックのT2、物流施設内で「手放し運転」に成功 12:22"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC2220P0S6A221C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "NTT西日本在京都宮津進行自動駕駛巴士實證",
-      "score": 28,
-      "reason": "自動駕駛巴士具體實證計畫",
+      "event": "NTT西日本與京都府宮津市進行自動駕駛巴士實證",
+      "score": 38,
+      "reason": "自動駕駛巴士實證測試，屬車用電子應用案例",
       "tags": [
         "車用電子"
       ],
@@ -863,50 +811,178 @@
       ]
     },
     {
-      "event": "AI打造自律工廠：美國FA現場報告",
-      "score": 28,
-      "reason": "工廠自動化趨勢報導，無具體投資",
+      "event": "歐姆龍資料服務事業與工廠自主化之1500億日圓佈局",
+      "score": 38,
+      "reason": "歐姆龍工廠自主化資料服務，具體營收目標",
       "tags": [
-        "機器人"
+        "機器人",
+        "電子零組件"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 12:00:23",
+      "max_crawled_at": "2026-12-21 06:00:58",
       "titles": [
-        "AIで拓く「自律型工場」の現在地　米国FA現地レポート"
+        "オムロン、データサービスの現在地　工場自律化と医療データ1500億円の行方"
       ],
       "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news016.html"
+        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news030.html"
       ],
       "sources": [
         "itmedia"
       ]
     },
     {
-      "event": "國交省2031年底改ETC資安規格，舊載器停用",
-      "score": 28,
-      "reason": "政府資安規格變更，影響車用電子",
+      "event": "EU對日製EV零元件優遇案延未決定",
+      "score": 35,
+      "reason": "EU貿易規則影響日製車用零元件",
       "tags": [
         "車用電子",
-        "電子政策"
+        "供應鏈"
       ],
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 15:00:24",
+      "size": 2,
+      "max_crawled_at": "2026-12-22 04:30:22",
       "titles": [
-        "国交省など、2031年度末にETCセキュリティ規格を変更へ 旧規格のETC車載器は順次利用不可に"
+        "EU加盟国、「欧州製」優遇案の年内合意断念　日本製EV部品の扱い巡り協議継続",
+        "EUのEV優遇、加盟国案の年内決定を断念 仏が日韓部品除外に固執 21:07"
       ],
       "urls": [
-        "https://car.watch.impress.co.jp/docs/news/2166926.html"
+        "https://dempa-digital.com/article/734687",
+        "https://www.nikkei.com/article/DGXZQOGR219XW0R21C26A2000000/"
       ],
       "sources": [
-        "impress"
+        "dempa",
+        "nikkei_jp"
       ]
     },
     {
-      "event": "大和房建與軟銀合作匯入實體AI施工",
-      "score": 25,
-      "reason": "建築業實體AI應用 非電子核心",
+      "event": "澳州提議以鐵礦石模式長期穩定供稀土",
+      "score": 35,
+      "reason": "稀土供應鏈多元化",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 04:00:11",
+      "titles": [
+        "レアアースを日本に安定供給 豪州州首相、鉄鉱石型の長期契約を提案 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCB15C6U0V11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "中國企業開發非堆疊式影像感測器新結構",
+      "score": 35,
+      "reason": "中國影像感測器技術突破",
+      "tags": [
+        "顯示面板",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 08:00:53",
+      "titles": [
+        "中国企業、積層せずにイメージセンサー高性能化　新構造開発で"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news058.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "三菱地所與T2物流園區自動駕駛卡車成功",
+      "score": 35,
+      "reason": "自駕卡車物流實證，具體成果",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 11:30:15",
+      "titles": [
+        "三菱地所と自動運転トラックのT2、物流施設内で「手放し運転」に成功 12:22"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC2220P0S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "柯尼卡美能達目標感測事業營收達1000億日圓",
+      "score": 35,
+      "reason": "感測事業目標千億日圓，屬具體營收目標",
+      "tags": [
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 04:00:11",
+      "titles": [
+        "コニカミノルタ、センシング事業で売上高1000億円へ　「光」と「色」の計測で成長加速　データ×AIでソリューション拡大"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734430"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "_stamp式電極貼附技術實現低成本可撓式電子元件",
+      "score": 35,
+      "reason": "可撓式電子元件低成本製程技術突破",
+      "tags": [
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 09:00:48",
+      "titles": [
+        "スタンプで電極を貼る！ フレキシブル電子デバイスの低コスト化へ"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news035.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "松下與積水化學鈣鈦礦太陽能事業啟動",
+      "score": 33,
+      "reason": "鈣鈦礦商業化進程",
+      "tags": [
+        "太陽能"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 14:00:35",
+      "titles": [
+        "パナソニック、積水化学が事業開始 26年ペロブスカイト太陽電池動向",
+        "太陽光パネルを法面ブロックと一体化　パシフィックコンサルタンツが実証実験"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/22/news075.html",
+        "https://www.itmedia.co.jp/smartjapan/articles/2612/22/news048.html"
+      ],
+      "sources": [
+        "itmedia",
+        "itmedia"
+      ]
+    },
+    {
+      "event": "大和房建與軟銀合作匯入實體AI",
+      "score": 32,
+      "reason": "建築業實體AI協作，軟銀層級",
       "tags": [
         "機器人"
       ],
@@ -927,29 +1003,92 @@
       ]
     },
     {
-      "event": "電子零元件全球出貨連14個月年增",
-      "score": 25,
-      "reason": "AI相關需求帶動出貨年增19.5%",
+      "event": "防衛省產業基盤戰略目標國產化75%",
+      "score": 32,
+      "reason": "防衛省政策，電子國產化內涵有限",
       "tags": [
-        "電子零組件"
+        "防衛宇宙",
+        "電子政策"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 10:30:48",
+      "max_crawled_at": "2026-12-22 10:30:39",
       "titles": [
-        "電子部品グローバル出荷10月度、14カ月連続で前年同月比プラスに　19.5％増の4123億円、AI関連がけん引"
+        "防衛装備品75%国産化 35年度 防衛省が産業基盤戦略"
       ],
       "urls": [
-        "https://dempa-digital.com/article/734628"
+        "https://www.nikkan.co.jp/articles/view/800322"
       ],
       "sources": [
-        "dempa"
+        "nikkan"
       ]
     },
     {
-      "event": "資料中心用電需求相當於15座核電廠",
-      "score": 25,
-      "reason": "AI算力電力需求規模描述",
+      "event": "心無研削盤跨足DC與人形機器人零元件",
+      "score": 32,
+      "reason": "精密研磨機切入DC與機器人",
+      "tags": [
+        "機器人",
+        "半導體設備"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 04:00:11",
+      "titles": [
+        "心なし研削盤のミクロン精密、DC・ヒト型ロボット関連需要も開拓"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCC074SP0X01C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "DRAM大額合約價漲勢趨緩 現貨下跌",
+      "score": 30,
+      "reason": "記憶體價格迴圈變化",
+      "tags": [
+        "記憶體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 11:30:35",
+      "titles": [
+        "DRAM大口価格の急騰鈍る 高値で中国勢が買い控え、スポットは下落"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB118UP0R11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "群馬縣官民投1920億發展航太防衛產業",
+      "score": 30,
+      "reason": "地方產業投資計畫",
+      "tags": [
+        "防衛宇宙",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 18:00:12",
+      "titles": [
+        "群馬県、航空・宇宙や防衛産業に投資 36年までに官民で1920億円 19:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCC227D60S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "日本資料中心用電達核電15基規模",
+      "score": 30,
+      "reason": "資料中心電力需求，屬基礎設施議題",
       "tags": [
         "AI算力",
         "太陽能"
@@ -968,155 +1107,52 @@
       ]
     },
     {
-      "event": "DRAM現貨價格漲勢趨緩 中國買方縮手",
-      "score": 25,
-      "reason": "DRAM現貨市場價格走勢變化",
+      "event": "2027年自駕車東京經緯度商用化",
+      "score": 30,
+      "reason": "自駕車商用預言，缺乏具體承諾",
       "tags": [
-        "記憶體"
+        "車用電子"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 11:30:35",
+      "max_crawled_at": "2026-12-21 04:00:11",
       "titles": [
-        "DRAM大口価格の急騰鈍る 高値で中国勢が買い控え、スポットは下落"
+        "2027年は自動運転車の「普及元年」 ロボタクシーが都内で商用化 5:00"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUB118UP0R11C26A2000000/"
+        "https://www.nikkei.com/article/DGXZQOCD143XJ0U6A211C2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "歐姆龍資料服務佈局與1500億投資去向",
-      "score": 25,
-      "reason": "企業業務現況說明，無具體事件",
+      "event": "越南金龍汽車於富壽市設EV電池工廠，匯入BYD技術",
+      "score": 30,
+      "reason": "海外電池工廠設點，中國技術移轉供應鏈",
       "tags": [
-        "電子零組件"
+        "電池",
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 06:00:58",
+      "max_crawled_at": "2026-12-21 21:30:20",
       "titles": [
-        "オムロン、データサービスの現在地　工場自律化と医療データ1500億円の行方"
+        "ベトナムのキムロン・モーター、EV向け電池工場をフエ市に開設　中国BYDの電池技術導入"
       ],
       "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news030.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "雷射變質碳形成積層介電質技術解析",
-      "score": 22,
-      "reason": "先進封裝技術說明，非具體事件",
-      "tags": [
-        "半導體設備",
-        "半導體材料"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 10:30:48",
-      "titles": [
-        "レーザーで炭素を変質させ回路形成 ダイヤモンドインターポーザーとは"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news038.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "永旺匯入鎧鈣鈦礦太陽能電池 目標40年",
-      "score": 22,
-      "reason": "零售通路大規模匯入鈣鈦礦太陽能",
-      "tags": [
-        "太陽能",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 22:00:02",
-      "titles": [
-        "イオン、1000拠点にペロブスカイト太陽電池導入 40年めど"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/800307"
-      ],
-      "sources": [
-        "nikkan"
-      ]
-    },
-    {
-      "event": "心無研削盤拓展資料中心與人形機器人需求",
-      "score": 22,
-      "reason": "精密研磨裝置拓展機器人相關訂單",
-      "tags": [
-        "機器人",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 04:00:11",
-      "titles": [
-        "心なし研削盤のミクロン精密、DC・ヒト型ロボット関連需要も開拓"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOCC074SP0X01C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "住友電工AI資料中心需求帶動成長加速",
-      "score": 22,
-      "reason": "業務成長方向，無具體投資",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 04:00:11",
-      "titles": [
-        "住友電工、AI・DC需要で成長加速　欧州で電力ケーブル拡大、住友理工と連携深化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734422"
+        "https://dempa-digital.com/article/734695"
       ],
       "sources": [
         "dempa"
       ]
     },
     {
-      "event": "NVIDIA投資策略帶動AI新創淘汰與商機",
-      "score": 22,
-      "reason": "AI投資生態評論，非具體事件",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 01:00:40",
-      "titles": [
-        "AI新興企業の淘汰も商機に エヌビディアの巧みな投資戦略 2:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC157O10V11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
       "event": "免費提供車載電波故障雜訊再現模型",
-      "score": 22,
-      "reason": "車用EMC設計工具，規模有限",
+      "score": 30,
+      "reason": "車載電波故障預測模型，屬車用電子開發工具",
       "tags": [
-        "車用電子",
-        "電子零組件"
+        "車用電子"
       ],
       "coherent": true,
       "size": 1,
@@ -1132,11 +1168,12 @@
       ]
     },
     {
-      "event": "半導體市場2030年上看2兆美元預測",
-      "score": 20,
-      "reason": "市場預測報告，無具體承諾事件",
+      "event": "半導體市場2030年上看2兆美元規模預測",
+      "score": 28,
+      "reason": "市場預測與趨勢分析，缺乏具體承諾",
       "tags": [
-        "半導體"
+        "半導體",
+        "AI算力"
       ],
       "coherent": true,
       "size": 3,
@@ -1158,188 +1195,53 @@
       ]
     },
     {
-      "event": "防衛與經濟好迴圈能否實現引討論",
-      "score": 20,
-      "reason": "政策評論文章，無具體決策",
+      "event": "歐姆龍集團與GSX結盟強化工廠網路安全",
+      "score": 28,
+      "reason": "工廠資安合作，間接影響製造業數位安全",
       "tags": [
+        "機器人",
         "電子政策"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 17:00:42",
+      "titles": [
+        "米テナブルCSO「工場へのサイバー攻撃、老朽システムに警戒を」 5:00",
+        "オムロン系、サイバー防御のGSXと業務提携 工場のセキュリティー強化 17:35"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC192QR0Z11C26A2000000/",
+        "https://www.nikkei.com/article/DGXZQOUF226JN0S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp",
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "石油化學再編加速 JSR經營權爭奪升溫",
+      "score": 28,
+      "reason": "JSR經營權影響材料供應鏈",
+      "tags": [
+        "半導體材料"
       ],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-22 10:00:15",
       "titles": [
-        "「防衛と経済の好循環」は実現するか 政府の産業基盤戦略とは？ 11:01"
+        "ナフサ危機が加速させる石油化学再編 構造転換へJSR争奪戦が過熱 11:00"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUA156UR0V11C26A2000000/"
+        "https://www.nikkei.com/article/DGXZQOUC1697H0W6A211C2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "韓國政府主導建立實體AI資料工廠",
-      "score": 20,
-      "reason": "韓國國家政策，非日本事件",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 13:00:36",
-      "titles": [
-        "韓国、政府主導でフィジカルAIデータ工場 ロボットが「家事見習い」 14:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC17A250X11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "特斯拉統合破局後轉型機器人，年3兆投資艱鉅",
-      "score": 20,
-      "reason": "特斯拉非日本廠商，產業指標性低",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 04:00:11",
-      "titles": [
-        "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGN150130V11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "Third Intelligence公開國內自主AI模型",
-      "score": 20,
-      "reason": "軟體模型發表，非硬體事件",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 19:30:46",
-      "titles": [
-        "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "Anthropic發布Claude Opus與Sonnet 5.6",
-      "score": 18,
-      "reason": "AI模型版本更新，軟體層面",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": false,
-      "size": 8,
-      "max_crawled_at": "2026-12-22 15:00:24",
-      "titles": [
-        "AIの開発能力はあえて制限、Claude Opus 5.6が価格据え置きで登場",
-        "Anthropic「Claude Opus/Sonnet 5.6」を発表。価格は据え置き 視覚・空間認識が向上、高リスク分野には安全対策を導入",
-        "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
-        "OpenAI、企業・研究者向けプログラム「OpenAI Voyager」発表　初回モデル「GPT-Ada」提供へ",
-        "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
-        "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
-        "OpenAI、セキュリティ特化「GPT-6.2 Cyber」発表　出力トークン節約でも「Mythos」「Titanium」超えうたう",
-        "Anthropic、次期OpusからLLMプレトレーニングの研究をブロック"
-      ],
-      "urls": [
-        "https://pc.watch.impress.co.jp/docs/news/2166729.html",
-        "https://ai.watch.impress.co.jp/docs/news/2166918.html",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-        "https://k-tai.watch.impress.co.jp/docs/news/2166830.html",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
-        "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
-        "https://ai.watch.impress.co.jp/docs/news/2166557.html"
-      ],
-      "sources": [
-        "impress",
-        "impress",
-        "itmedia",
-        "impress",
-        "itmedia",
-        "itmedia",
-        "itmedia",
-        "impress"
-      ]
-    },
-    {
-      "event": "Anthropic上市後首發新模型Claude 5.6",
-      "score": 18,
-      "reason": "AI模型發表，軟體服務層面",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 06:30:14",
-      "titles": [
-        "アンソロピック、上場後初の新モデル投入 最高性能で画像・動画も生成 7:25"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGN220220S6A221C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "蓋章式電極貼附技術降低柔性電子成本",
-      "score": 18,
-      "reason": "柔性電子低成本製程研究階段",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 09:00:48",
-      "titles": [
-        "スタンプで電極を貼る！ フレキシブル電子デバイスの低コスト化へ"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news035.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "臺灣19家IT業者11月營收年增55%",
-      "score": 18,
-      "reason": "營收統計報導，非單一事件",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 06:00:58",
-      "titles": [
-        "台湾IT19社、11月55%増収 産業用コンピューターにもAI恩恵 7:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOGM10CH90Q6A211C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "美國資料中心四成計畫位於管制州恐延宕",
-      "score": 18,
-      "reason": "市場趨勢報導，非具體事件",
+      "event": "美國資料中心四成計畫落於規制州恐停工",
+      "score": 28,
+      "reason": "美國資料中心建置風險，非日本產業事件",
       "tags": [
         "AI算力"
       ],
@@ -1357,149 +1259,156 @@
       ]
     },
     {
-      "event": "宇宙新興企業開發費增四成、年薪升7%",
-      "score": 18,
-      "reason": "產業人才與經費趨勢，無具體事件",
+      "event": "日立談實體AI與資安對社會基礎設施之貢獻",
+      "score": 28,
+      "reason": "實體AI與資安應用訪談，缺乏具體承諾",
       "tags": [
-        "防衛宇宙"
+        "機器人"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-22 04:30:22",
+      "max_crawled_at": "2026-12-21 08:00:57",
       "titles": [
-        "有力新興「技術や人」に投資 宇宙けん引し開発費4割増、年収は7%上昇"
+        "フィジカルAIとセキュリティで社会インフラに貢献　日立が誇る「剣と盾」とは何か"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC074HB0X01C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "北陸銀行對田中精密美國法人19億融資",
-      "score": 18,
-      "reason": "銀行融資，HV零元件規模小",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 18:30:27",
-      "titles": [
-        "北陸銀行、田中精密工業の米国法人に19億円直接融資 HV部品拡大 19:09"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOCC216BQ0R21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "越南Khimron Motor引入BYD技術設EV電池廠",
-      "score": 15,
-      "reason": "越南電池廠，非日本企業事件",
-      "tags": [
-        "電池"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 21:30:20",
-      "titles": [
-        "ベトナムのキムロン・モーター、EV向け電池工場をフエ市に開設　中国BYDの電池技術導入"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734695"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "自工會佐藤評稅制大綱電動車課稅方式",
-      "score": 15,
-      "reason": "政策評論，無具體承諾",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 12:30:54",
-      "titles": [
-        "自工会、令和9年度税制改正大綱に佐藤会長がコメント 電動車の「車両重量に応じた課税方式」変更を評価"
-      ],
-      "urls": [
-        "https://car.watch.impress.co.jp/docs/news/2166489.html"
-      ],
-      "sources": [
-        "impress"
-      ]
-    },
-    {
-      "event": "船舶與營建機械電動化趨勢擴充",
-      "score": 15,
-      "reason": "產業趨勢報導，無具體事件",
-      "tags": [
-        "電池"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 10:00:59",
-      "titles": [
-        "船舶と建設機械に広がる電動化"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news039.html"
+        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news044.html"
       ],
       "sources": [
         "itmedia"
       ]
     },
     {
-      "event": "系統級儲能市場持續成長動能強勁",
-      "score": 14,
-      "reason": "儲能市場概況，無具體投資",
+      "event": "島津製作所獲JAXA基金採選，開發太空光格子鐘",
+      "score": 25,
+      "reason": "太空計時器開發，屬防衛宇宙電子應用",
       "tags": [
-        "電池"
+        "防衛宇宙"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 05:30:34",
+      "max_crawled_at": "2026-12-22 17:30:56",
       "titles": [
-        "系統用蓄電所ビジネスの勢いが衰えない。向かい風も強気姿勢の背景"
+        "島津製作所、JAXA基金に採択 宇宙向け光格子時計の開発事業で 18:30"
       ],
       "urls": [
-        "https://newswitch.jp/p/51141"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "實體AI機器人夾爪手指數量之探討",
-      "score": 12,
-      "reason": "技術性討論，無具體產業事件",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 04:01:00",
-      "titles": [
-        "フィジカルAIの最適なロボットハンドは何本指？ 2指から5指を考察"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC082V90Y6A201C2000000/"
+        "https://www.nikkei.com/article/DGXZQOUF2267S0S6A221C2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "RLWRLD與日本政府交換實體AI社會實裝意見",
-      "score": 12,
-      "reason": "意見交換，無具體承諾",
+      "event": "福島核廢爐工程來夏改訂，官房長官指示採用AI機器人",
+      "score": 25,
+      "reason": "廢爐工程匯入AI機器人，屬機器人應用",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 10:00:15",
+      "titles": [
+        "福島廃炉工程の来夏改定、木原官房長官が検討指示 AIロボット活用へ 10:53"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUA221760S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "北海道千歲市自動駕駛巴士實證，挑戰Level 4",
+      "score": 22,
+      "reason": "自動駕駛巴士實證，屬車用電子應用層",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 17:30:56",
+      "titles": [
+        "北海道千歳市で自動運転バス実証。凍結路面対応を強化しレベル4実装へ",
+        "つくば市の自動運転バス、路側カメラで自転車の接近検知を実証へ KDDIスマートモビリティら、路車協調を2027年1月25日から開始"
+      ],
+      "urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2167037.html",
+        "https://ai.watch.impress.co.jp/docs/news/2166551.html"
+      ],
+      "sources": [
+        "impress",
+        "impress"
+      ]
+    },
+    {
+      "event": "政府制定首份防衛產業基礎戰略，強化官民協作",
+      "score": 22,
+      "reason": "防衛產業政策制定，含無人載具電子面向",
+      "tags": [
+        "防衛宇宙",
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-21 08:00:57",
+      "titles": [
+        "「新しい戦い方」対応へ 防衛大手がスタートアップと協業も",
+        "政府、初の防衛産業基盤戦略を策定　官民連携で「新しい戦い方」への対応強化"
+      ],
+      "urls": [
+        "https://news.web.nhk/newsweb/na/nd-20261220de94721",
+        "https://dempa-digital.com/article/734615"
+      ],
+      "sources": [
+        "nhk_jp",
+        "dempa"
+      ]
+    },
+    {
+      "event": "Noetra投320億開發國產AI模型",
+      "score": 22,
+      "reason": "國產AI軟體投資",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 18:00:12",
+      "titles": [
+        "ノエトラ、国産AI開発に320億円 12月公表の新モデル開発で 18:35"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC227QM0S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "產總研以CNT覆矽開發鋰電池負極",
+      "score": 22,
+      "reason": "產總研負極新技術，屬電池材料研發",
+      "tags": [
+        "電池"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 04:01:00",
+      "titles": [
+        "産総研、CNTでシリコン被覆 リチウム電池負極"
+      ],
+      "urls": [
+        "https://www.nikkan.co.jp/articles/view/800243"
+      ],
+      "sources": [
+        "nikkan"
+      ]
+    },
+    {
+      "event": "RLWRLD與日本政府討論實體AI社會實裝",
+      "score": 22,
+      "reason": "實體AI落地討論，尚屬意見交換",
       "tags": [
         "機器人"
       ],
@@ -1517,401 +1426,69 @@
       ]
     },
     {
-      "event": "實體AI國產模型題材帶動發那科等股價大漲",
-      "score": 10,
-      "reason": "股價波動，非具體產業事件",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 18:30:27",
-      "titles": [
-        "フィジカルAI株が国産モデル開発で大幅高 ファナック2カ月ぶり高値 18:55"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUB212OE0R21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "Anthropic承諾9000億美元支出後展望IPO",
-      "score": 10,
-      "reason": "軟體公司財務新聞",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 04:01:00",
-      "titles": [
-        "9000億ドル「支払い確約」のアンソロピック、巨大IPOの今後は 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOCD214JR0R21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "專家論述主權AI意涵與日本困境",
-      "score": 8,
-      "reason": "意見評論性質 無具體產業事件",
-      "tags": [],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 07:30:25",
-      "titles": [
-        "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/21/2000004162/"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "AI加速核融合開發目標30年代中實現",
-      "score": 8,
-      "reason": "長期技術展望，短期無影響",
-      "tags": [
-        "太陽能"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 04:30:22",
-      "titles": [
-        "核融合発電、AIで開発加速　30年代半ばにも実現　米研究所"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734689"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "筑波自動駕駛巴士路車協調實證",
-      "score": 8,
-      "reason": "自動駕駛路側偵測實證，具體時程",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 15:00:12",
-      "titles": [
-        "つくば市の自動運転バス、路側カメラで自転車の接近検知を実証へ KDDIスマートモビリティら、路車協調を2027年1月25日から開始"
-      ],
-      "urls": [
-        "https://ai.watch.impress.co.jp/docs/news/2166551.html"
-      ],
-      "sources": [
-        "impress"
-      ]
-    },
-    {
-      "event": "羅姆發表最新音訊DAC產品體驗",
-      "score": 8,
-      "reason": "羅姆音訊DAC新品，類比IC產品線",
-      "tags": [
-        "電子零組件"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 12:00:23",
-      "titles": [
-        "小型化しつつ音は大進化！ ロームの最新オーディオDACを聴いてきた"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news057.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "豐田與愛信共同開發跑車用AT獲機械振興賞",
-      "score": 5,
-      "reason": "自動變速箱技術獲獎，屬傳統動力總成",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-22 11:30:15",
-      "titles": [
-        "「機械振興賞」受賞…トヨタとアイシンが共同開発、スポーツ車向けATの性能",
-        "トヨタとアイシン、スポーツ車向けATで機械振興賞受賞"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51157",
-        "https://www.nikkan.co.jp/articles/view/800176"
-      ],
-      "sources": [
-        "newswitch",
-        "nikkan"
-      ]
-    },
-    {
-      "event": "通用凍結北美電動商用車開發",
-      "score": 5,
-      "reason": "純車輛產品策略 無電子內容",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 11:30:15",
-      "titles": [
-        "米GМ、北米向け電動商用車の開発凍結、投資負担などが障壁に"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734719"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "都市資料中心與居民共存問題交由地方政府",
-      "score": 5,
-      "reason": "社會議題評論，產業關聯低",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 10:00:15",
-      "titles": [
-        "都市部のデータセンター、住民とどう生きるか 共存は自治体任せ 11:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOCC1510K0V11C26A1000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "索尼撤回對騰龍完全子公司化提案",
-      "score": 5,
-      "reason": "光學模組大廠整併，索尼撤回提案",
-      "tags": [
-        "電子零組件"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 11:00:25",
-      "titles": [
-        "ソニー、タムロンの完全子会社化提案を撤回　タムロンが「検討終了」発表"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/22/2000004277/"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "Cellid推出全綵AR眼鏡顯示模組",
-      "score": 5,
-      "reason": "AR顯示器全綵色化，具體產品時程",
-      "tags": [
-        "顯示面板"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 14:00:15",
-      "titles": [
-        "ARグラス用ディスプレーにフルカラーモデル　Cellid、来年投入"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/734646"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "先鋒擴大車載雲端導航應用COCCHi支援車款",
-      "score": 5,
-      "reason": "車載資訊娛樂應用擴充，屬軟體服務",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 13:30:42",
-      "titles": [
-        "パイオニア、車載クラウド型ナビゲーションアプリ「COCCHi for Automotive」の対応車両拡大"
-      ],
-      "urls": [
-        "https://car.watch.impress.co.jp/docs/news/2166903.html"
-      ],
-      "sources": [
-        "impress"
-      ]
-    },
-    {
-      "event": "新興Marutoop發表小型EV充電器可自動調整輸出",
-      "score": 5,
-      "reason": "小型EV充電器產品發表，規模有限",
+      "event": "系統用儲能事業動能延續",
+      "score": 22,
+      "reason": "儲能市場成長，無具體投資",
       "tags": [
         "電池"
       ],
       "coherent": true,
       "size": 1,
+      "max_crawled_at": "2026-12-21 05:30:34",
+      "titles": [
+        "系統用蓄電所ビジネスの勢いが衰えない。向かい風も強気姿勢の背景"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51141"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "輝達投資策略帶動AI新創洗牌",
+      "score": 22,
+      "reason": "輝達投資佈局，無具體金額",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 01:00:40",
+      "titles": [
+        "AI新興企業の淘汰も商機に エヌビディアの巧みな投資戦略 2:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC157O10V11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "中國EV轉向開發優先，隱藏方向盤規制外溢",
+      "score": 22,
+      "reason": "中國EV法規變動影響全球",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
       "max_crawled_at": "2026-12-22 04:30:22",
       "titles": [
-        "新興マルトープ、小型のEV充電器発売 自動で出力調整"
+        "中国EV、開発優先に転機　格納ハンドル規制、世界に波及も　来年1月"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC182630Y6A211C2000000/"
+        "https://dempa-digital.com/article/734676"
       ],
       "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "耐200℃高溫藥品的基礎設施檢查透視感測器開發",
-      "score": 5,
-      "reason": "工業感測器新品，非車用或半導體級",
-      "tags": [
-        "電子零組件"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 14:00:15",
-      "titles": [
-        "200℃の熱や薬品にも耐える、インフラ検査向け透視センサー"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news036.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "SKY Perfect JSAT計畫27年發射自營觀測衛星",
-      "score": 5,
-      "reason": "自營觀測衛星，安保用途，電子含量低",
-      "tags": [
-        "防衛宇宙"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 15:00:12",
-      "titles": [
-        "スカパーJSAT、自社観測衛星27年打ち上げへ 安保向け画像販売 15:45"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC214OW0R21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "美三大電信商與AST衛星直連合作",
-      "score": 3,
-      "reason": "衛星通訊服務，非電子硬體事件",
-      "tags": [],
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-22 11:30:15",
-      "titles": [
-        "米国3大キャリアが楽天出資の衛星会社と提携、市販スマホで使える衛星通信を2027年開始へ",
-        "米通信大手3社、ASTスペースモバイルと「D2D」通信で提携　27年の商用サービス開始へ"
-      ],
-      "urls": [
-        "https://k-tai.watch.impress.co.jp/docs/news/2166827.html",
-        "https://dempa-digital.com/article/734709"
-      ],
-      "sources": [
-        "impress",
         "dempa"
       ]
     },
     {
-      "event": "新設產研共創據點加速高分子開發",
-      "score": 3,
-      "reason": "材料研發據點，非電子核心領域",
-      "tags": [],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 05:30:34",
-      "titles": [
-        "生産と研究開発をつなぐ共創拠点を新設、次世代のポリマー開発加速"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news023.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "IHI系企業匯入AI技能傳承平臺",
-      "score": 3,
-      "reason": "AI匯入製造現場，規模有限",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-22 12:30:17",
-      "titles": [
-        "キャディ、IHI系にAI基盤 技能伝承環境を整備"
-      ],
-      "urls": [
-        "https://www.nikkan.co.jp/articles/view/800267"
-      ],
-      "sources": [
-        "nikkan"
-      ]
-    },
-    {
-      "event": "CosmoRoute上市瞄準製造AI匯入",
-      "score": 3,
-      "reason": "AI軟體公司上市，規模有限",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 17:00:10",
-      "titles": [
-        "コスモルートが上場、島本社長「製造現場のAI導入に商機」 17:51"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOFD212WC0R21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "MIMAKI發表新型3D印表機並展示成型樣品",
-      "score": 3,
-      "reason": "工業用3D印表機，非核心電子供應鏈",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-21 08:30:26",
-      "titles": [
-        "ミマキ新型3Dプリンタの実力は？　造形サンプルで見る3つの進化"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news034.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "東大教授談AI伺服器擴充法則",
-      "score": 1,
-      "reason": "專欄評論，無具體產業事件",
+      "event": "東京大學教授江崎浩談AI伺服器擴充法則",
+      "score": 22,
+      "reason": "AI伺服器擴充法則為學術評論文章",
       "tags": [
         "AI算力"
       ],
@@ -1929,28 +1506,491 @@
       ]
     },
     {
-      "event": "調查：72%企業Agentic AI預算超支",
-      "score": 1,
-      "reason": "軟體問卷調查，無具體產業事件",
-      "tags": [],
+      "event": "北陸銀行對田中精密工業美國法人直接融資19億日圓",
+      "score": 22,
+      "reason": "HV零元件 expands，銀行融資屬間接產業訊號",
+      "tags": [
+        "擴產投資"
+      ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-22 11:00:25",
+      "max_crawled_at": "2026-12-21 18:30:27",
       "titles": [
-        "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは"
+        "北陸銀行、田中精密工業の米国法人に19億円直接融資 HV部品拡大 19:09"
       ],
       "urls": [
-        "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html"
+        "https://www.nikkei.com/article/DGXZQOCC216BQ0R21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "韓國政府主導實體AI資料工廠與機器人",
+      "score": 20,
+      "reason": "韓國政策，非日本電子產業事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 13:00:36",
+      "titles": [
+        "韓国、政府主導でフィジカルAIデータ工場 ロボットが「家事見習い」 14:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC17A250X11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "都市資料中心與居民共存問題交由地方自治",
+      "score": 20,
+      "reason": "資料中心與地方共存議題，缺乏具體投資",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 10:00:15",
+      "titles": [
+        "都市部のデータセンター、住民とどう生きるか 共存は自治体任せ 11:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCC1510K0V11C26A1000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "NTT集團提供後量子密碼過渡支援解決方案",
+      "score": 18,
+      "reason": "後量子密碼服務，屬IT軟體與資安服務",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 16:30:54",
+      "titles": [
+        "NTTグループ、AIによる暗号解読に備え「PQC移行支援ソリューション」を提供",
+        "NTT、次世代暗号への移行を支援　高性能AIでセキュリティーに懸念広がる"
+      ],
+      "urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2166505.html",
+        "https://www.itmedia.co.jp/news/article/2612/22/2000004299/"
+      ],
+      "sources": [
+        "impress",
+        "itmedia"
+      ]
+    },
+    {
+      "event": "Third Intelligence公開國產AI模型",
+      "score": 18,
+      "reason": "國產AI模型發布，軟體層",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-21 19:30:46",
+      "titles": [
+        "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可",
+        "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+        "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/"
+      ],
+      "sources": [
+        "itmedia",
+        "itmedia"
+      ]
+    },
+    {
+      "event": "Anthropic承諾9000億美元與IPO前景",
+      "score": 18,
+      "reason": "AI公司財務與IPO，非日本產業",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 04:01:00",
+      "titles": [
+        "9000億ドル「支払い確約」のアンソロピック、巨大IPOの今後は 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCD214JR0R21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "ENEOS於CES展示資料中心冷卻系統",
+      "score": 18,
+      "reason": "資料中心基礎設施展示，無具體投資承諾",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 16:30:54",
+      "titles": [
+        "ENEOS、データセンター冷却システムを展示 CESに出展 17:33"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC224RZ0S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "德國電訊商5G裝置更新持續採用華為產品",
+      "score": 18,
+      "reason": "華為持續取得歐洲5G訂單，地緣訊號",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 21:30:20",
+      "titles": [
+        "ドイツテレコム、5G設備の更新でファーウェイ製品を継続採用"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734698"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "AI自主工廠進度與挑戰",
+      "score": 18,
+      "reason": "美國FA工廠智慧化報導",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 12:00:23",
+      "titles": [
+        "AIで拓く「自律型工場」の現在地　米国FA現地レポート"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news016.html"
       ],
       "sources": [
         "itmedia"
       ]
     },
     {
-      "event": "大發發表第二代強油電混合系統",
-      "score": 0,
-      "reason": "純車款動力系統，無電子內容",
+      "event": "宇宙新創開發費增四成攬才留人",
+      "score": 18,
+      "reason": "宇宙新創人才與研發投資",
+      "tags": [
+        "防衛宇宙"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 04:30:22",
+      "titles": [
+        "有力新興「技術や人」に投資 宇宙けん引し開発費4割増、年収は7%上昇"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC074HB0X01C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "船舶與營建機械電動化趨勢",
+      "score": 18,
+      "reason": "船舶與工程機械電動化趨勢報導，無具體承諾",
       "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 10:00:59",
+      "titles": [
+        "船舶と建設機械に広がる電動化"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news039.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "洋馬HD以AI繼承現場暗默知識",
+      "score": 15,
+      "reason": "引擎廠AI知識管理，規模有限",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 15:30:38",
+      "titles": [
+        "不具合対応AIで洗練、まず小型エンジン…ヤンマーHDが現場の暗黙知継承へ模索",
+        "ニュース拡大鏡／ヤンマーホールディングス 現場の暗黙知集約 不具合対応 AIで洗練"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51159",
+        "https://www.nikkan.co.jp/articles/view/800160"
+      ],
+      "sources": [
+        "newswitch",
+        "nikkan"
+      ]
+    },
+    {
+      "event": "Moonshot公開Kimi低價版對應國產晶片",
+      "score": 15,
+      "reason": "AI模型軟體發布，非硬體事件",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 17:30:56",
+      "titles": [
+        "ムーンショットAI、Kimiの低料金版を公開 国産半導体に対応 18:15"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGM225LV0S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "Anthropic上市後首發新模型，支援影像與影片生成",
+      "score": 15,
+      "reason": "AI模型發布，軟體層面，非硬體製造",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 06:30:14",
+      "titles": [
+        "アンソロピック、上場後初の新モデル投入 最高性能で画像・動画も生成 7:25"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGN220220S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "日本自動車工業會佐藤會長評論稅制大綱電動車課稅方式",
+      "score": 15,
+      "reason": "稅制政策評論，對電子產業直接影響有限",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 12:30:54",
+      "titles": [
+        "自工会、令和9年度税制改正大綱に佐藤会長がコメント 電動車の「車両重量に応じた課税方式」変更を評価"
+      ],
+      "urls": [
+        "https://car.watch.impress.co.jp/docs/news/2166489.html"
+      ],
+      "sources": [
+        "impress"
+      ]
+    },
+    {
+      "event": "實體AI概念股因國產模型大漲發那科創高",
+      "score": 12,
+      "reason": "純股價漲跌，無具體產業事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 18:30:27",
+      "titles": [
+        "フィジカルAI株が国産モデル開発で大幅高 ファナック2カ月ぶり高値 18:55"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB212OE0R21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "實體AI機器人手部設計：二指至五指之探討",
+      "score": 12,
+      "reason": "機器人設計概念性討論，無具體承諾",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 04:01:00",
+      "titles": [
+        "フィジカルAIの最適なロボットハンドは何本指？ 2指から5指を考察"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC082V90Y6A201C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "日本主權AI政策辯論",
+      "score": 12,
+      "reason": "專家意見性評論，無具體決策",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 07:30:25",
+      "titles": [
+        "日本のAIは米中に振り回され続けるのか　3人の識者に聞く「ソブリンAI」の本当の意味"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/21/2000004162/"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "通用汽車凍結北美電動商用車開發",
+      "score": 12,
+      "reason": "GM凍結電動商用車，與日本電子產業關聯低",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 11:30:15",
+      "titles": [
+        "米GМ、北米向け電動商用車の開発凍結、投資負担などが障壁に"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734719"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "EOS發表新型樹脂3D列印機並展示實測樣品",
+      "score": 12,
+      "reason": "工業用3D列印裝置新機型，屬相鄰工業",
+      "tags": [
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 15:00:12",
+      "titles": [
+        "微細スリットや一体造形ヒンジで比較、EOS新型樹脂3Dプリンタの実力"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news071.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "防衛與經濟好迴圈能否實現引討論",
+      "score": 10,
+      "reason": "評論性文章，無具體決策",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 10:00:15",
+      "titles": [
+        "「防衛と経済の好循環」は実現するか 政府の産業基盤戦略とは？ 11:01"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUA156UR0V11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "美研究所利用AI加速核融合開發，目標30年代中",
+      "score": 10,
+      "reason": "核融合為能源議題，非電子產業核心",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 04:30:22",
+      "titles": [
+        "核融合発電、AIで開発加速　30年代半ばにも実現　米研究所"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/734689"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "耐200℃高溫藥品的基礎設施透視感測器亮相",
+      "score": 10,
+      "reason": "感測器新品，屬電子零元件但規模有限",
+      "tags": [
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 14:00:15",
+      "titles": [
+        "200℃の熱や薬品にも耐える、インフラ検査向け透視センサー"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news036.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "MIMAKI發表新型3D列印機並展示列印樣品",
+      "score": 10,
+      "reason": "噴墨3D列印裝置新機，產業影響輕微",
+      "tags": [
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 08:30:26",
+      "titles": [
+        "ミマキ新型3Dプリンタの実力は？　造形サンプルで見る3つの進化"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news034.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "大發發表第二代串聯式強油電混合系統",
+      "score": 8,
+      "reason": "輕車用油電系統含馬達電力電子控制",
+      "tags": [
+        "車用電子"
+      ],
       "coherent": true,
       "size": 3,
       "max_crawled_at": "2026-12-22 14:00:35",
@@ -1971,63 +2011,211 @@
       ]
     },
     {
-      "event": "大發輕車首用油電混合2027年春發售",
-      "score": 0,
-      "reason": "純車款動力系統，無電子內容",
-      "tags": [],
+      "event": "日本國交省將修改ETC資安標準",
+      "score": 8,
+      "reason": "ETC車載資安標準變更影響車用電子",
+      "tags": [
+        "車用電子",
+        "電子政策"
+      ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-22 12:00:38",
+      "max_crawled_at": "2026-12-22 15:00:24",
       "titles": [
-        "ダイハツ、軽初の｢本格HV｣を27年春発売 普及の焦点はEVとの価格差 13:00"
+        "国交省など、2031年度末にETCセキュリティ規格を変更へ 旧規格のETC車載器は順次利用不可に"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUF1662C0W6A211C2000000/"
+        "https://car.watch.impress.co.jp/docs/news/2166926.html"
+      ],
+      "sources": [
+        "impress"
+      ]
+    },
+    {
+      "event": "本田新創Ashirase開發室內GPS導航系統",
+      "score": 8,
+      "reason": "車用室內定位導航屬車用電子領域",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 04:00:11",
+      "titles": [
+        "GPS届かぬ屋内をナビ ホンダ発Ashiraseが開発、三井不動産も採用 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC070GQ0X01C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "美資CSO示警工廠遭網路攻擊風險",
-      "score": 0,
-      "reason": "資安警告，非電子產業具體事件",
-      "tags": [],
+      "event": "H3火箭新型發射 民間過渡實現商業化",
+      "score": 5,
+      "reason": "太空發射商業化，電子相關性低",
+      "tags": [
+        "防衛宇宙"
+      ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-22 04:01:00",
+      "max_crawled_at": "2026-12-21 04:30:57",
       "titles": [
-        "米テナブルCSO「工場へのサイバー攻撃、老朽システムに警戒を」 5:00"
+        "検証2026／H3新形態打ち上げ 民間移行で商用化"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC192QR0Z11C26A2000000/"
+        "https://www.nikkan.co.jp/articles/view/800156"
       ],
       "sources": [
-        "nikkei_jp"
+        "nikkan"
       ]
     },
     {
-      "event": "中國EV轉向開發優先，方向盤規制波及",
-      "score": 0,
-      "reason": "中國車規政策，非日本電子產業",
-      "tags": [],
+      "event": "Cellid推出全綵AR眼鏡顯示器 明年上市",
+      "score": 5,
+      "reason": "AR顯示器屬顯示面板領域",
+      "tags": [
+        "顯示面板"
+      ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-22 04:30:22",
+      "max_crawled_at": "2026-12-21 14:00:15",
       "titles": [
-        "中国EV、開発優先に転機　格納ハンドル規制、世界に波及も　来年1月"
+        "ARグラス用ディスプレーにフルカラーモデル　Cellid、来年投入"
       ],
       "urls": [
-        "https://dempa-digital.com/article/734676"
+        "https://dempa-digital.com/article/734646"
       ],
       "sources": [
         "dempa"
       ]
     },
     {
-      "event": "川崎鶴見臨港bus開始10分鐘充電EV",
+      "event": "德國ISAR目標年產40枚火箭 脫離對美依賴",
+      "score": 5,
+      "reason": "歐洲太空產業，與日本電子關聯低",
+      "tags": [
+        "防衛宇宙"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 01:00:40",
+      "titles": [
+        "スペースX追え、独ISARがロケット年40機製造 宇宙の米依存を脱却 2:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGR02ADU0S6A201C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "SKY Perfect JSAT自製觀測衛星2027年發射",
+      "score": 5,
+      "reason": "安保用途觀測衛星，屬防衛電子",
+      "tags": [
+        "防衛宇宙"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 15:00:12",
+      "titles": [
+        "スカパーJSAT、自社観測衛星27年打ち上げへ 安保向け画像販売 15:45"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC214OW0R21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "美國三大電信商與AST合作2027年商用手機直連衛星",
+      "score": 3,
+      "reason": "衛星直連手機通訊，屬電信服務",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-22 11:30:15",
+      "titles": [
+        "米国3大キャリアが楽天出資の衛星会社と提携、市販スマホで使える衛星通信を2027年開始へ",
+        "米通信大手3社、ASTスペースモバイルと「D2D」通信で提携　27年の商用サービス開始へ"
+      ],
+      "urls": [
+        "https://k-tai.watch.impress.co.jp/docs/news/2166827.html",
+        "https://dempa-digital.com/article/734709"
+      ],
+      "sources": [
+        "impress",
+        "dempa"
+      ]
+    },
+    {
+      "event": "新設產研共創據點加速次世代聚合物開發",
+      "score": 3,
+      "reason": "聚合物材料研發，非半導體材料",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 05:30:34",
+      "titles": [
+        "生産と研究開発をつなぐ共創拠点を新設、次世代のポリマー開発加速"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/21/news023.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "CosmoRoute上市 瞄準製造現場AI匯入商機",
+      "score": 3,
+      "reason": "AI匯入製造現場，屬軟體服務層面",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 17:00:10",
+      "titles": [
+        "コスモルートが上場、島本社長「製造現場のAI導入に商機」 17:51"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOFD212WC0R21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "特斯拉整合合作破局，轉型機器人企業風險升高",
       "score": 0,
-      "reason": "純公車營運，無電子產業意義",
+      "reason": "純車用商業策略新聞，無電子產業關聯",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 04:00:11",
+      "titles": [
+        "統合破談のテスラ、ロボ企業へ転換険しく 身の丈超える年3兆円投資"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGN150130V11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "川崎鶴見臨港巴士開始10分鐘充電EV巴士營運",
+      "score": 0,
+      "reason": "純車輛營運新聞，無電子產業關聯",
       "tags": [],
       "coherent": true,
       "size": 1,
@@ -2043,11 +2231,29 @@
       ]
     },
     {
-      "event": "半導體人才培育系列報導：電路設計與高專生",
+      "event": "羅姆最新音訊DAC體驗報告",
       "score": 0,
-      "reason": "人才培育專題報導，無具體產業事件",
+      "reason": "產品評測體驗文章，非具體產業事件",
       "tags": [],
       "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 12:00:23",
+      "titles": [
+        "小型化しつつ音は大進化！ ロームの最新オーディオDACを聴いてきた"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/21/news057.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "半導體人才培育：高專生與半導體的相遇",
+      "score": 0,
+      "reason": "人才培育系列報導，非具體產業事件",
+      "tags": [],
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-21 04:00:11",
       "titles": [
@@ -2061,21 +2267,57 @@
       ]
     },
     {
-      "event": "小學教師想以社會科教半導體，走訪東京威力科創",
+      "event": "新興Martop推出小型EV充電器 自動調整輸出",
       "score": 0,
-      "reason": "教育推廣人物故事，無產業實質影響",
+      "reason": "EV充電器為純車輛基礎設施新聞",
       "tags": [],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-21 04:00:11",
+      "max_crawled_at": "2026-12-22 04:30:22",
       "titles": [
-        "｢社会科で半導体を教えたい｣ 小学校教諭、東京エレクトロンを動かす"
+        "新興マルトープ、小型のEV充電器発売 自動で出力調整"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC155NF0V11C26A2000000/"
+        "https://www.nikkei.com/article/DGXZQOUC182630Y6A211C2000000/"
       ],
       "sources": [
         "nikkei_jp"
+      ]
+    },
+    {
+      "event": "大發輕車首款油電混合車2027年春發售",
+      "score": 0,
+      "reason": "純車輛動力系統產品發表，無電子內容",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-22 12:00:38",
+      "titles": [
+        "ダイハツ、軽初の｢本格HV｣を27年春発売 普及の焦点はEVとの価格差 13:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUF1662C0W6A211C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "三菱重工社長稱防衛費增對公司業務影響有限",
+      "score": 0,
+      "reason": "純防衛預算政治談話，無電子內容",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-21 05:30:34",
+      "titles": [
+        "三菱重工社長、防衛費増に「当社の事業に急激に大きな変化があるとは考えていない」"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51139"
+      ],
+      "sources": [
+        "newswitch"
       ]
     }
   ]
