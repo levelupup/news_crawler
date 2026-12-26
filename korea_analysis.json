@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 09:15:01",
+  "generated": "2026-12-26 21:15:00",
   "window_days": 2,
   "sources": [
     "businesskorea",
@@ -9,21 +9,71 @@
     "yonhap",
     "zdkorea"
   ],
-  "input_titles": 59,
-  "events": 26,
+  "input_titles": 69,
+  "events": 27,
   "timings_seconds": {
-    "stage1_cluster": 8.9,
-    "stage2_name_score": 34.8,
-    "total": 43.7
+    "stage1_cluster": 10.1,
+    "stage2_name_score": 30.4,
+    "total": 40.5
   },
   "stories": [
     {
-      "event": "記憶體半導體佔韓國貿易順差96%，支撐出口破兆美元",
+      "event": "美國預告簽署半導體出口管制法案，韓中業界示警",
+      "score": 68,
+      "reason": "出口管制屬重大政策，直接衝擊韓廠中國佈局",
+      "tags": [
+        "電子政策",
+        "半導體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 3,
+      "max_crawled_at": "2026-12-26 21:00:45",
+      "titles": [
+        "中, 트럼프 반도체 수출통제 법안 서명 예고에 “강력 대응” 경고",
+        "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
+        "미중 AI 패권 경쟁, 반도체 넘어 학습 데이터로…美 업체들 中 철수"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261225_0003924112",
+        "https://zdnet.co.kr/view/?no=20261225114854",
+        "https://www.newsis.com/view/NISX20261226_0003924490"
+      ],
+      "sources": [
+        "newsis",
+        "zdkorea",
+        "newsis"
+      ]
+    },
+    {
+      "event": "三星接近採用國產EUV遮罩空白材料",
       "score": 58,
-      "reason": "記憶體主導韓國出口，產業地位凸顯",
+      "reason": "國產EUV材料驗證，關鍵材料在地化突破",
+      "tags": [
+        "半導體設備",
+        "半導體材料",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 10:00:40",
+      "titles": [
+        "Samsung Nears Adoption of Domestic EUV Mask Blanks"
+      ],
+      "urls": [
+        "https://www.thelec.net/news/articleView.html?idxno=16767"
+      ],
+      "sources": [
+        "thelec"
+      ]
+    },
+    {
+      "event": "貿易順差96%來自記憶體半導體",
+      "score": 52,
+      "reason": "記憶體出口佔比統計，反映DRAM景氣貢獻",
       "tags": [
         "記憶體",
-        "供應鏈"
+        "半導體"
       ],
       "coherent": false,
       "size": 3,
@@ -45,57 +95,33 @@
       ]
     },
     {
-      "event": "美國預告強化半導體出口管制，中國警告強力反制",
-      "score": 55,
-      "reason": "出口管制政策直接影響韓廠中國營運",
+      "event": "中國裝置材料管制升溫，龍仁叢整合新動能",
+      "score": 48,
+      "reason": "中國管制風險下 소부장與龍仁叢集展望",
       "tags": [
+        "半導體材料",
         "電子政策",
         "供應鏈"
       ],
       "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-25 18:30:01",
+      "size": 1,
+      "max_crawled_at": "2026-12-25 23:30:57",
       "titles": [
-        "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
-        "中, 트럼프 반도체 수출통제 법안 서명 예고에 “강력 대응” 경고"
+        "반도체 소부장, 中 규제 우려↑…용인 클러스터가 새 모멘텀 될까"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261225114854",
-        "https://www.newsis.com/view/NISX20261225_0003924112"
+        "https://www.newsis.com/view/NISX20261223_0003921461"
       ],
       "sources": [
-        "zdkorea",
         "newsis"
       ]
     },
     {
-      "event": "三星接近採用國產 EUV 光罩空白材料",
-      "score": 52,
-      "reason": "國產EUV光罩材料突破，소부장在地化",
+      "event": "華爾街對AI支出分歧，韓記憶體廠示警",
+      "score": 45,
+      "reason": "AI支出前景影響HBM與DRAM需求預期",
       "tags": [
-        "半導體設備",
-        "半導體材料",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 10:00:40",
-      "titles": [
-        "Samsung Nears Adoption of Domestic EUV Mask Blanks"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=16767"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "台積電拿下Q4晶圓代工9成成長，韓記憶體廠示警",
-      "score": 48,
-      "reason": "晶圓代工版圖變化，AI記憶體需求存疑",
-      "tags": [
-        "半導體",
+        "記憶體",
         "AI算力"
       ],
       "coherent": false,
@@ -115,33 +141,10 @@
       ]
     },
     {
-      "event": "中國半導體裝置出口管制加劇 소부장 供應鏈風險",
+      "event": "LG與LS電池材料合作在美開花結果",
       "score": 42,
-      "reason": "中國管制衝擊國產裝置材料需求",
+      "reason": "LG與LS材料合作落地美國在地的具體成果",
       "tags": [
-        "半導體設備",
-        "供應鏈",
-        "電子政策"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 23:30:57",
-      "titles": [
-        "반도체 소부장, 中 규제 우려↑…용인 클러스터가 새 모멘텀 될까"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261223_0003921461"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "LG與LS電池材料合資的美國事業開始見效",
-      "score": 42,
-      "reason": "韓系電池材料合資在美落地生產",
-      "tags": [
-        "電池",
         "電池材料",
         "供應鏈"
       ],
@@ -159,51 +162,31 @@
       ]
     },
     {
-      "event": "新加坡公司涉嫌非法轉口Nvidia GPU至中國將遭起訴",
-      "score": 38,
-      "reason": "GPU非法轉口涉及出口管制執法",
+      "event": "三星電機玻璃基板合資公司「Glaseem」商標",
+      "score": 40,
+      "reason": "玻璃基板合資公司商標登記，產離具體度尚低",
       "tags": [
-        "AI算力",
-        "電子政策",
-        "供應鏈"
+        "顯示面板",
+        "供應鏈",
+        "擴產投資"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-25 12:00:02",
+      "max_crawled_at": "2026-12-26 13:00:42",
       "titles": [
-        "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
+        "삼성전기, 유리기판 합작사 '글라셈' 상표 추가 출원"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261225113221"
+        "https://zdnet.co.kr/view/?no=20261226113643"
       ],
       "sources": [
         "zdkorea"
       ]
     },
     {
-      "event": "三星Exynos 2700採用新晶片佈局降低發熱",
-      "score": 35,
-      "reason": "三星自研SoC設計技術改進",
-      "tags": [
-        "半導體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 10:00:40",
-      "titles": [
-        "Samsung Cuts Exynos 2700 Heat With New Chip Layout"
-      ],
-      "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=16770"
-      ],
-      "sources": [
-        "thelec"
-      ]
-    },
-    {
-      "event": "零件短缺使中國微影裝置商僅能生產5臺機臺",
-      "score": 30,
-      "reason": "中國微影產能受限，反映裝置供應鏈瓶頸",
+      "event": "零件短缺使中國微影機廠僅能產5臺",
+      "score": 38,
+      "reason": "中國光微影產能受限，裝置供應鏈瓶頸",
       "tags": [
         "半導體設備",
         "供應鏈"
@@ -222,51 +205,29 @@
       ]
     },
     {
-      "event": "三星LG於CES展示次世代AI家電與TV",
-      "score": 28,
-      "reason": "消費性電子展示，硬體層面有限",
+      "event": "三星Exynos 2700新晶片佈局降熱",
+      "score": 33,
+      "reason": "自研SoC設計改良，屬產品層面進展",
       "tags": [
-        "顯示面板",
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 09:30:36",
-      "titles": [
-        "삼성·LG, CES서 차세대 AI 가전·TV 뽐낸다"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261224170002"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Haechitech向韓國晶片廠供應eSSD溫度感測器",
-      "score": 28,
-      "reason": "國產零元件進入SSD供應鏈，規模尚小",
-      "tags": [
-        "半導體",
-        "供應鏈"
+        "半導體"
       ],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-25 10:00:40",
       "titles": [
-        "Haechitech Supplies eSSD Temperature Sensors to Korean Chipmaker"
+        "Samsung Cuts Exynos 2700 Heat With New Chip Layout"
       ],
       "urls": [
-        "https://www.thelec.net/news/articleView.html?idxno=16768"
+        "https://www.thelec.net/news/articleView.html?idxno=16770"
       ],
       "sources": [
         "thelec"
       ]
     },
     {
-      "event": "SK集團重組事業結構，以AI電力為新成長動能",
-      "score": 22,
-      "reason": "集團重組偏向電力基礎設施與策略調整",
+      "event": "SK集團重組事業，以AI電力為成長軸",
+      "score": 30,
+      "reason": "集團事業重組與電力裝置佈局，關聯度偏低",
       "tags": [
         "電池",
         "AI算力"
@@ -288,49 +249,9 @@
       ]
     },
     {
-      "event": "中國人形機器人進入汽車零元件工廠就業",
-      "score": 18,
-      "reason": "機器人應用屬軟體與自動化範疇",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 08:00:07",
-      "titles": [
-        "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261225072636"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Octave CPO指出韓國AI競爭力在製造現場",
-      "score": 12,
-      "reason": "產業論壇意見性評論，無具體承諾",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 12:00:02",
-      "titles": [
-        "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\""
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261224223949"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Rainbow Robotics RB-Y1獲美國有條件核准出口",
-      "score": 12,
-      "reason": "機器人出口核准，屬Adjacent工業",
+      "event": "Rainbow Robotics RB-Y1獲美國條件性批准",
+      "score": 28,
+      "reason": "機器人取得美國出口條件批准，屬市場准入",
       "tags": [
         "供應鏈"
       ],
@@ -348,9 +269,171 @@
       ]
     },
     {
-      "event": "Naver Cloud客戶管理員個資外洩、金融業引警報",
+      "event": "三星LG於CES發表次世代AI家電與TV",
+      "score": 25,
+      "reason": "消費性AI家電與TV展示，產業指標性偏低",
+      "tags": [
+        "顯示面板",
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 09:30:36",
+      "titles": [
+        "삼성·LG, CES서 차세대 AI 가전·TV 뽐낸다"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261224170002"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "新加坡擬起訴涉嫌違規轉口輝達GPU業者",
+      "score": 22,
+      "reason": "GPU轉口查緝，對韓廠直接影響有限",
+      "tags": [
+        "AI算力",
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 12:00:02",
+      "titles": [
+        "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261225113221"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Haechitech向韓國晶片商供應eSSD溫度感測器",
+      "score": 18,
+      "reason": "零元件供貨，對記憶體產業小幅利好",
+      "tags": [
+        "記憶體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 10:00:40",
+      "titles": [
+        "Haechitech Supplies eSSD Temperature Sensors to Korean Chipmaker"
+      ],
+      "urls": [
+        "https://www.thelec.net/news/articleView.html?idxno=16768"
+      ],
+      "sources": [
+        "thelec"
+      ]
+    },
+    {
+      "event": "iPhone 18與iPhone 20 Pro模型機外觀外洩",
+      "score": 15,
+      "reason": "蘋果新機外觀爆料，無韓廠訂單資訊",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-26 11:00:28",
+      "titles": [
+        "\"아이폰18·아이폰18e 꼭 닮았네\"…나란히 놓인 모형 사진 유출",
+        "네 면이 다 둥글다…아이폰20 프로 사면 곡면 유리 유출"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261226071244",
+        "https://zdnet.co.kr/view/?no=20261226071446"
+      ],
+      "sources": [
+        "zdkorea",
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Octave CPO：韓國AI競爭力在製造現場",
+      "score": 15,
+      "reason": "業者對AI製造應用的意見性評論",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 12:00:02",
+      "titles": [
+        "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\""
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261224223949"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "可食用「線狀」電池問世",
+      "score": 12,
+      "reason": "前瞻可食用電池概念，離產量化尚遠",
+      "tags": [
+        "電池"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-26 08:30:31",
+      "titles": [
+        "국수처럼 생긴 ‘먹는’ 배터리 나왔다"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261226071047"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "中國人形機器人進入汽車零件工廠",
+      "score": 12,
+      "reason": "機器人應用展示，無具體產業承諾",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 08:00:07",
+      "titles": [
+        "춤추던 중국 휴머노이드, 자동차 부품 공장에 취직했다"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261225072636"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "車用夾層玻璃中間膜專利訴訟，SEKISUI勝訴",
+      "score": 12,
+      "reason": "汽車玻璃材料專利裁決，影響有限",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 05:00:30",
+      "titles": [
+        "차량 접합유리 중간막 특허분쟁...세키스이, 쿠라레코리아에 우위"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261224215546"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Naver Cloud客戶管理員資料外洩，金融圈質疑CSP安全",
       "score": 10,
-      "reason": "雲端資安事件，非硬體製造",
+      "reason": "雲端資安事件，與電子硬體鏈無關",
       "tags": [
         "AI軟體"
       ],
@@ -374,73 +457,10 @@
       ]
     },
     {
-      "event": "韓國AI安全研究所僅評測模型、未做上市前檢查",
+      "event": "AI帶動PC與主機市場回溫，K-遊戲有望反彈",
       "score": 8,
-      "reason": "AI治理政策，與硬體製造無關",
-      "tags": [
-        "AI軟體",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 12:00:02",
-      "titles": [
-        "한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건'"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261225103413"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "車用接合玻璃中間膜專利爭議、Sekisui勝出",
-      "score": 6,
-      "reason": "車用材料專利裁決，影響有限",
-      "tags": [
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 05:00:30",
-      "titles": [
-        "차량 접합유리 중간막 특허분쟁...세키스이, 쿠라레코리아에 우위"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261224215546"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "荷蘭禁止Meta AI眼鏡銷售，個資疑慮升溫",
-      "score": 5,
-      "reason": "隱私監管與韓國電子產業關聯低",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 08:00:07",
-      "titles": [
-        "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261225072141"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "AI帶動PC與主機市場復甦、韓國遊戲有望反彈",
-      "score": 5,
-      "reason": "市場展望評論，無具體承諾",
-      "tags": [
-        "AI軟體"
-      ],
+      "reason": "終端市場展望，缺乏具體投資",
+      "tags": [],
       "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-25 09:30:36",
@@ -455,29 +475,47 @@
       ]
     },
     {
-      "event": "可食用「麵條狀」電池問世",
-      "score": 4,
-      "reason": "概念性研發，無量產規模",
-      "tags": [
-        "電池"
-      ],
-      "coherent": true,
+      "event": "觸控回應式智慧戒指問世，無螢幕操作",
+      "score": 8,
+      "reason": "消費性穿戴裝置，規模與指標性低",
+      "tags": [],
+      "coherent": false,
       "size": 1,
-      "max_crawled_at": "2026-12-26 08:30:31",
+      "max_crawled_at": "2026-12-26 11:00:28",
       "titles": [
-        "국수처럼 생긴 ‘먹는’ 배터리 나왔다"
+        "만지면 응답하는 스마트반지 나왔다…\"화면 없이 조작\""
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20261226071047"
+        "https://zdnet.co.kr/view/?no=20261225164053"
       ],
       "sources": [
         "zdkorea"
       ]
     },
     {
-      "event": "AI並未蠶食軟體市場、反而加速成長",
-      "score": 3,
-      "reason": "產業趨勢評論，無具體事件",
+      "event": "韓國AI安全研究所完成42種模型評估",
+      "score": 5,
+      "reason": "AI治理評估，與硬體產業鏈無關",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 12:00:02",
+      "titles": [
+        "한국 AI안전연구소, 모델 42종 평가했지만…출시 전 점검 '0건'"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261225103413"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "AI反使軟體市場加速成長",
+      "score": 4,
+      "reason": "軟體市場趨勢評論，無具體事件",
       "tags": [
         "AI軟體"
       ],
@@ -495,13 +533,31 @@
       ]
     },
     {
-      "event": "韓國公務員開發法令搜尋工具列入ChatGPT官方外掛",
+      "event": "荷蘭禁售Meta AI眼鏡，個資疑慮升溫",
       "score": 3,
-      "reason": "軟體外掛上架，影響輕微",
+      "reason": "海外消費產品監管，非韓廠核心",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-25 08:00:07",
+      "titles": [
+        "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20261225072141"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "韓國公務員開發法令搜尋工具列入ChatGPT外掛",
+      "score": 3,
+      "reason": "軟體工具上線，無硬體產業影響",
       "tags": [
         "AI軟體"
       ],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-25 12:00:02",
       "titles": [
@@ -515,51 +571,13 @@
       ]
     },
     {
-      "event": "華爾街資料科學家以AI挑戰大型科技廠",
+      "event": "DeSKin推出韓文遠端桌面解決方案",
       "score": 2,
-      "reason": "人物故事，無產業結構影響",
+      "reason": "小型軟體在地化，無產業關聯",
       "tags": [
         "AI軟體"
       ],
       "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 09:30:36",
-      "titles": [
-        "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다"
-      ],
-      "urls": [
-        "https://zdnet.co.kr/view/?no=20261224183943"
-      ],
-      "sources": [
-        "zdkorea"
-      ]
-    },
-    {
-      "event": "Kodak重啟類比底片技術",
-      "score": 2,
-      "reason": "類比底片，與電子供應鏈無關",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-25 06:00:58",
-      "titles": [
-        "AI 시대에 웬 필름?…코닥이 '아날로그 기술' 다시 꺼내 든 이유"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261221_0003917942"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "DeSKin推出韓文遠端桌面解決方案",
-      "score": 1,
-      "reason": "小型軟體產品上市",
-      "tags": [
-        "AI軟體"
-      ],
-      "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-25 12:00:02",
       "titles": [
