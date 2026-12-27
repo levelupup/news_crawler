@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 03:15:00",
+  "generated": "2026-12-28 07:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,61 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 34,
-  "events": 12,
+  "input_titles": 60,
+  "events": 21,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 10.2,
-    "stage2_name_score": 17.1,
-    "total": 27.2
+    "stage1_cluster": 10.4,
+    "stage2_name_score": 33.1,
+    "total": 43.5
   },
   "stories": [
     {
-      "event": "東北大與三井不動產來夏啟用半導體共用設施",
-      "score": 52,
-      "reason": "具體設施來夏營運，屬半導體基礎建設",
+      "event": "川普不簽署半導體對中出口管制法案但容其成立",
+      "score": 55,
+      "reason": "美國對中晶片出口管制影響日本供應鏈",
+      "tags": [
+        "半導體",
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 06:00:20",
+      "titles": [
+        "トランプ氏、半導体の中国輸出規制に「署名しない」 法案成立は容認 6:59 更新"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGN2802S0Y6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "瑞薩與安川電機合作開發人形機器人晶片",
+      "score": 48,
+      "reason": "車用晶片大廠跨入人形機器人半導體",
+      "tags": [
+        "半導體",
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 05:30:48",
+      "titles": [
+        "ルネサスとアトム、ヒト型ロボット向け半導体で協業…「競合よりも先に行く大きな可能性を秘める」"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51219"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "東北大與三井不動產來夏開設半導體共用設施",
+      "score": 42,
+      "reason": "東京都內最大半導體共用設施，具體開業時間",
       "tags": [
         "半導體",
         "擴產投資"
@@ -41,30 +83,9 @@
       ]
     },
     {
-      "event": "日本官民協作推動實體AI發展",
-      "score": 42,
-      "reason": "官民協業推動實體AI，屬國家級產業政策",
-      "tags": [
-        "機器人",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-27 05:30:17",
-      "titles": [
-        "フィジカルAI、「日本発」へ官民協業が目指すモノ"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51212"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
       "event": "長州產業新建太陽光面板工廠年產200MW",
-      "score": 38,
-      "reason": "具體新工廠與產能規模，屬太陽能製造",
+      "score": 32,
+      "reason": "具體產能與新工廠投資，規模中等",
       "tags": [
         "太陽能",
         "擴產投資"
@@ -83,11 +104,32 @@
       ]
     },
     {
-      "event": "日立與富士通聚焦實體AI發展策略",
-      "score": 25,
-      "reason": "兩家公司各自主管談實體AI展望，非單一事件",
+      "event": "產官合作推動日本自主實體AI發展",
+      "score": 30,
+      "reason": "實體AI產官協業方向性討論，尚無具體承諾",
       "tags": [
         "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-27 05:30:17",
+      "titles": [
+        "フィジカルAI、「日本発」へ官民協業が目指すモノ"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51212"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "日立與富士通佈局實體AI與NVIDIA合作",
+      "score": 28,
+      "reason": "兩家公司實體AI策略訪談，無具體承諾",
+      "tags": [
+        "機器人",
+        "AI算力"
       ],
       "coherent": false,
       "size": 2,
@@ -106,49 +148,9 @@
       ]
     },
     {
-      "event": "鎧俠面臨記憶體市況惡化",
-      "score": 18,
-      "reason": "記者觀點彙編，鎧俠市況惡化僅為其中一則",
-      "tags": [
-        "記憶體"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 03:00:36",
-      "titles": [
-        "キオクシアに迫る市況悪化・住友電工の多角化ジレンマ…記者の目5選"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUB24BK70U6A221C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "日本數位廳設定耐量子密碼遷移任務小組",
-      "score": 18,
-      "reason": "政府設定任務小組，屬政策方向性措施",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-27 17:30:57",
-      "titles": [
-        "デジタル庁、「耐量子暗号」移行へタスクフォース設置　AI発達に備え安全対策を加速"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735144"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "NVIDIA投資之新創半數互相競爭AI領域",
-      "score": 15,
-      "reason": "投資組合分析報導，無具體硬體決策",
+      "event": "NVIDIA投資組閤中近半數為互相競爭企業",
+      "score": 22,
+      "reason": "NVIDIA投資佈局分析，無具體新承諾",
       "tags": [
         "AI算力"
       ],
@@ -166,29 +168,29 @@
       ]
     },
     {
-      "event": "鎧俠舊東芝記憶體業務獲利分析",
-      "score": 12,
-      "reason": "科普性質介紹文章，無具體產業決策",
+      "event": "環境蘊含AI作為實體AI社會實作關鍵",
+      "score": 18,
+      "reason": "實體AI概念性評論文章，無具體事件",
       "tags": [
-        "記憶體"
+        "機器人"
       ],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
-      "max_crawled_at": "2026-12-27 07:30:43",
+      "max_crawled_at": "2026-12-28 07:00:12",
       "titles": [
-        "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】"
+        "空間情報をつなげ――フィジカルAIの社会実装の鍵は「環境に宿るAI」"
       ],
       "urls": [
-        "https://www.itmedia.co.jp/business/articles/2612/27/news008.html"
+        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news047.html"
       ],
       "sources": [
         "itmedia"
       ]
     },
     {
-      "event": "NTT東西自動駕駛EV巴士業務引KDDI等反彈",
-      "score": 12,
-      "reason": "電信集團內部業務角力，電子產業影響有限",
+      "event": "KDDI等業者反對NTT東西投入自動駕駛電動巴士",
+      "score": 18,
+      "reason": "電信服務與自動駕駛巴士商業競爭，非電子硬體",
       "tags": [
         "車用電子"
       ],
@@ -206,11 +208,31 @@
       ]
     },
     {
-      "event": "AI普及致電力自由化機制陷入瓶頸",
-      "score": 5,
-      "reason": "電力政策結構性評論，非電子產業具體事件",
-      "tags": [],
+      "event": "數位廳設定耐量子密碼移行任務小組",
+      "score": 12,
+      "reason": "政府設定任務小組，政策方向性措施",
+      "tags": [
+        "電子政策"
+      ],
       "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-27 17:30:57",
+      "titles": [
+        "デジタル庁、「耐量子暗号」移行へタスクフォース設置　AI発達に備え安全対策を加速"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735144"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "電力自由化與AI普及使電力規制結構陷入僵局",
+      "score": 12,
+      "reason": "電力政策與AI用電，非電子產業核心",
+      "tags": [],
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-27 10:30:54",
       "titles": [
@@ -224,11 +246,113 @@
       ]
     },
     {
-      "event": "2026年IPO募資額較去年腰斬日本表現低迷",
-      "score": 0,
-      "reason": "純資本市場統計，與電子產業無直接關聯",
+      "event": "H3火箭成功與Hayusa 2地球防衛實證",
+      "score": 10,
+      "reason": "火箭發射成功，無明確電子晶片角度",
+      "tags": [
+        "防衛宇宙"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 04:00:01",
+      "titles": [
+        "H3ロケット成功、「はやぶさ2」の地球防衛実証 日本の宇宙開発前進 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOSG220S50S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "荷蘭法院命令Meta停止銷售AI眼鏡",
+      "score": 10,
+      "reason": "海外法院裁決，對日本電子產業無直接影響",
       "tags": [],
       "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 04:30:49",
+      "titles": [
+        "メタAI眼鏡に販売停止命令　盗撮でプライバシー侵害恐れ　オランダ裁判所"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735061"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "俄羅斯利用IoT裝置漏洞攻擊歐洲基礎設施",
+      "score": 8,
+      "reason": "IoT資安威脅報導，對電子產業影響有限",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 04:00:01",
+      "titles": [
+        "狙われた冷凍庫、IoT機器の脆弱性に隙 ロシア攻撃に欧州政府身構え 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGR18AWS0Y6A211C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "市值前六大業種洗牌，住友電工超越藤倉",
+      "score": 8,
+      "reason": "個別股價輪動，非實質產業結構變化",
+      "tags": [
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 04:00:01",
+      "titles": [
+        "時価総額トップ6業種で交代、住友電工がフジクラ抜く 非AIに注目"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB232KG0T21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "AI大模型2026年動態與主權AI新創專訪",
+      "score": 5,
+      "reason": "AI軟體模型回顧與專訪，非硬體事件",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 3,
+      "max_crawled_at": "2026-12-28 06:30:19",
+      "titles": [
+        "AI主要3社が2026年に発表したモデルを振り返る　「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+        "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+        "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃　“主権AI”どう実現する？"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+        "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+        "https://www.itmedia.co.jp/business/articles/2612/28/news026.html"
+      ],
+      "sources": [
+        "itmedia",
+        "itmedia",
+        "itmedia"
+      ]
+    },
+    {
+      "event": "2026年IPO募資額減半，日本表現低迷",
+      "score": 5,
+      "reason": "IPO募資統計，與電子供應鏈無關",
+      "tags": [],
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-27 10:00:13",
       "titles": [
@@ -242,11 +366,65 @@
       ]
     },
     {
-      "event": "記者見學半導體工廠見聞報導",
+      "event": "2026年半導體熱門話題年度回顧",
       "score": 0,
-      "reason": "記者個人見聞隨筆，無具體產業資訊",
+      "reason": "年度回顧整理文章，非具體事件",
       "tags": [],
-      "coherent": true,
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 05:30:48",
+      "titles": [
+        "メモリー不足・光電融合…2026年に注目を集めた「半導体」記事３選"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51148"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "鎧俠記憶體業務爆益與市場話題整理",
+      "score": 0,
+      "reason": "記者取材總結文章，非具體事件",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-27 07:30:43",
+      "titles": [
+        "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/27/news008.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "鎧俠市況惡化與住友電工多角化困境評論",
+      "score": 0,
+      "reason": "記者個人評論選文，非具體事件",
+      "tags": [],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 03:00:36",
+      "titles": [
+        "キオクシアに迫る市況悪化・住友電工の多角化ジレンマ…記者の目5選"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB24BK70U6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "半導體產線取材見聞",
+      "score": 0,
+      "reason": "記者取材隨筆，無實質產業資訊",
+      "tags": [],
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-27 04:00:36",
       "titles": [
