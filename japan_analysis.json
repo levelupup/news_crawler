@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27 15:15:00",
+  "generated": "2026-12-27 19:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 53,
+  "input_titles": 54,
   "events": 18,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 8.9,
-    "stage2_name_score": 24.0,
-    "total": 32.9
+    "stage1_cluster": 8.8,
+    "stage2_name_score": 30.4,
+    "total": 39.2
   },
   "stories": [
     {
-      "event": "台積電率先發表1.6奈米製程技術",
-      "score": 50,
-      "reason": "台積電領先製程，對日本邏輯製程追趕構成壓力",
+      "event": "台積電1.6奈米製程搶下業界首發",
+      "score": 55,
+      "reason": "臺積領先製程，日本邏輯製程對手的關鍵指標",
       "tags": [
         "半導體",
         "供應鏈"
@@ -41,11 +41,12 @@
       ]
     },
     {
-      "event": "東北大學與三井不動產推半導體共用設施",
+      "event": "東北大與三井不動產推東京最大半導體共用設施",
       "score": 48,
-      "reason": "東京都內最大半導體共用設施，具具體開業時程",
+      "reason": "產學共用設施有助新創與人才培育",
       "tags": [
         "半導體",
+        "半導體設備",
         "擴產投資"
       ],
       "coherent": true,
@@ -62,9 +63,9 @@
       ]
     },
     {
-      "event": "本田與日產洽談EV電池合作及股權取得",
-      "score": 45,
-      "reason": "兩大車廠電池合作，影響日本車用電池版圖",
+      "event": "本田與日產洽談EV電池合作及交叉持股",
+      "score": 42,
+      "reason": "兩車廠電池合作若成真將重組日本車用供應鏈",
       "tags": [
         "電池",
         "供應鏈"
@@ -83,12 +84,156 @@
       ]
     },
     {
-      "event": "富士通與NVIDIA合作開發實體AI「大腦」",
+      "event": "郡守山工廠投40億圓半導體烯烴片產能增2.5倍",
       "score": 42,
-      "reason": "實體AI為機器人與工廠自動化核心方向",
+      "reason": "半導體材料具體擴產，產能倍增幅度大",
       "tags": [
-        "機器人",
+        "半導體材料",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-26 05:30:43",
+      "titles": [
+        "半導体向けオレフィンシート2.5倍…グンゼ、守山工場に40億円"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51207"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "住友化學收購東麗韓子公司擴蓄電池材料",
+      "score": 38,
+      "reason": "蓄電池材料版圖擴張，具體併購行動",
+      "tags": [
+        "電池",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-26 05:30:43",
+      "titles": [
+        "住友化学、東レの韓国子会社買収の狙い…蓄電池向け基材拡充"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51208"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "豐田加速對外出售車用動力技術",
+      "score": 35,
+      "reason": "動力技術外銷或重組車用電子供應鏈版圖",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-26 05:30:43",
+      "titles": [
+        "トヨタ、車の“心臓”外販加速する、日産は受け入れるか"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51210"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "長州產業設新工廠年產200MW太陽能面板",
+      "score": 32,
+      "reason": "具體擴產投資，但規模偏小",
+      "tags": [
+        "太陽能",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-27 05:30:17",
+      "titles": [
+        "年産200MW…長州産業、太陽光パネル増産で新工場"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51216"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "鎧俠semiconductor獲利爆發引市場關注",
+      "score": 30,
+      "reason": "NAND市場回溫，屬市場分析非具體事件",
+      "tags": [
+        "記憶體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-27 07:30:43",
+      "titles": [
+        "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/27/news008.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "出光興產開發光通訊新材料速率翻倍",
+      "score": 30,
+      "reason": "光通訊材料突破，對接生成AI頻寬需求",
+      "tags": [
+        "電子零組件",
         "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-26 19:00:04",
+      "titles": [
+        "出光興産、光通信速度2倍へ新素材 生成AI需要増で29年にも投入 19:30"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC25A2B0V21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "哈里馬化成開發電子零元件外部電極銅膏",
+      "score": 28,
+      "reason": "被動元件電極材料新突破，具體產品開發",
+      "tags": [
+        "電子零組件",
+        "半導體材料"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-26 11:00:28",
+      "titles": [
+        "ハリマ化成グループ　導電性と柔軟性を備えた樹脂銅ペースト開発　電子部品の外部電極用途向け"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735124"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "實體AI成日本電子大廠共同策略方向",
+      "score": 22,
+      "reason": "多家訪談非單一事件，實體AI方向明確",
+      "tags": [
+        "機器人"
       ],
       "coherent": false,
       "size": 3,
@@ -110,197 +255,9 @@
       ]
     },
     {
-      "event": "郡是投資40億日圓增產半導體離型膜",
-      "score": 42,
-      "reason": "半導體離型膜產能增2.5倍，具體投資金額",
-      "tags": [
-        "半導體材料",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-26 05:30:43",
-      "titles": [
-        "半導体向けオレフィンシート2.5倍…グンゼ、守山工場に40億円"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51207"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "住友化學收購東麗韓子公司擴蓄電池材料",
-      "score": 42,
-      "reason": "具體併購行為，擴充蓄電池基材產能",
-      "tags": [
-        "電池",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-26 05:30:43",
-      "titles": [
-        "住友化学、東レの韓国子会社買収の狙い…蓄電池向け基材拡充"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51208"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "日本官民協作推動實體AI在地發展",
-      "score": 40,
-      "reason": "官民協業推動實體AI，屬政策與產業方向",
-      "tags": [
-        "機器人",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-27 05:30:17",
-      "titles": [
-        "フィジカルAI、「日本発」へ官民協業が目指すモノ"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51212"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "長州產業設新工廠增產200MW太陽能板",
-      "score": 38,
-      "reason": "具體產能與新工廠，屬太陽能製造投資",
-      "tags": [
-        "太陽能",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-27 05:30:17",
-      "titles": [
-        "年産200MW…長州産業、太陽光パネル増産で新工場"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51216"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "豐田加速對外銷售車用動力系統",
-      "score": 35,
-      "reason": "豐田外銷動力總成，重組車用電子供應鏈",
-      "tags": [
-        "車用電子",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-26 05:30:43",
-      "titles": [
-        "トヨタ、車の“心臓”外販加速する、日産は受け入れるか"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51210"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "出光興產開發新材料提速光通訊",
-      "score": 30,
-      "reason": "光通訊新材料對應生成AI頻寬需求",
-      "tags": [
-        "電子零組件",
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-26 19:00:04",
-      "titles": [
-        "出光興産、光通信速度2倍へ新素材 生成AI需要増で29年にも投入 19:30"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC25A2B0V21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "哈里馬化成開發樹脂銅膏供電子零元件",
-      "score": 30,
-      "reason": "導電樹脂銅膏用於電子零元件外部電極",
-      "tags": [
-        "電子零組件",
-        "半導體材料"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-26 11:00:28",
-      "titles": [
-        "ハリマ化成グループ　導電性と柔軟性を備えた樹脂銅ペースト開発　電子部品の外部電極用途向け"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735124"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "名古屋工大開發車內電磁雜訊再現技術",
-      "score": 28,
-      "reason": "車內電磁雜訊技術有助自動駕駛安全驗證",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-26 11:00:28",
-      "titles": [
-        "名工大、車内の電磁ノイズ再現技術を開発　自動運転の安全性向上へ"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735127"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "經產省設量子電腦評估指標",
-      "score": 25,
-      "reason": "經產省政策引導民間量子投資，尚屬框架階段",
-      "tags": [
-        "AI算力",
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-26 05:30:43",
-      "titles": [
-        "量子コンピューターに評価指標…経産省、民間導入・投資を促す"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51137"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "關西電力增投500億日圓供電裝置",
+      "event": "關西電力加碼500億圓輸電投資供資料中心",
       "score": 22,
-      "reason": "資料中心擴張帶動供電裝置投資",
+      "reason": "資料中心用電基建，間接支撐AI算力擴張",
       "tags": [
         "AI算力"
       ],
@@ -318,33 +275,73 @@
       ]
     },
     {
-      "event": "鎧俠獲利暴增引發市場關注",
-      "score": 20,
-      "reason": "單檔公司獲利與股價話題，非具體產業事件",
+      "event": "名工大開發車內電磁雜訊再現技術助自動駕駛",
+      "score": 22,
+      "reason": "學術研究階段，對車用電子安全有間接幫助",
       "tags": [
-        "記憶體"
+        "車用電子"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-27 07:30:43",
+      "max_crawled_at": "2026-12-26 11:00:28",
       "titles": [
-        "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】"
+        "名工大、車内の電磁ノイズ再現技術を開発　自動運転の安全性向上へ"
       ],
       "urls": [
-        "https://www.itmedia.co.jp/business/articles/2612/27/news008.html"
+        "https://dempa-digital.com/article/735127"
       ],
       "sources": [
-        "itmedia"
+        "dempa"
       ]
     },
     {
-      "event": "韓方談與日本AI長期技術合作",
-      "score": 1,
-      "reason": "泛論技術合作，無具體承諾",
+      "event": "日本官民推動實體AI產業合作",
+      "score": 20,
+      "reason": "政策方向性報導，尚無具體承諾",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-27 05:30:17",
+      "titles": [
+        "フィジカルAI、「日本発」へ官民協業が目指すモノ"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51212"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "經產省設量子電腦評估指標促民間匯入",
+      "score": 18,
+      "reason": "政策引導性質，尚無具體採購或投資",
       "tags": [
         "AI算力"
       ],
       "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-26 05:30:43",
+      "titles": [
+        "量子コンピューターに評価指標…経産省、民間導入・投資を促す"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51137"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "韓日AI技術合作與暗知識資料化需求",
+      "score": 8,
+      "reason": "泛論合作需求，無具體承諾",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-26 04:00:59",
       "titles": [
@@ -358,29 +355,31 @@
       ]
     },
     {
-      "event": "AI普及衝擊日本電力自由化",
-      "score": 0,
-      "reason": "電力政策評論，非電子產業",
-      "tags": [],
-      "coherent": true,
+      "event": "月面砂3D列印與低成本機器人製造構想",
+      "score": 5,
+      "reason": "概念性報導，無具體承諾事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
       "size": 1,
-      "max_crawled_at": "2026-12-27 10:30:54",
+      "max_crawled_at": "2026-12-26 06:30:57",
       "titles": [
-        "電力自由化、AI普及で状況一変 「広域機関」肥大化に映る行き詰まり 11:30"
+        "人より安いロボに月の砂で家づくり　年末年始に読みたい「次のモノづくり」"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOCD2418G0U6A221C2000000/"
+        "https://monoist.itmedia.co.jp/mn/articles/2612/26/news005.html"
       ],
       "sources": [
-        "nikkei_jp"
+        "itmedia"
       ]
     },
     {
-      "event": "記者取材見聞：半導體工廠",
+      "event": "半導體工廠現場取材見聞",
       "score": 0,
-      "reason": "記者隨筆，無產業資訊",
+      "reason": "記者取材隨筆，非產業事件",
       "tags": [],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-27 04:00:36",
       "titles": [
