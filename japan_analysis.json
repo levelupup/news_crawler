@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 07:15:02",
+  "generated": "2026-12-29 11:15:01",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,22 +10,23 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 120,
-  "events": 35,
+  "input_titles": 134,
+  "events": 40,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 13.0,
-    "stage2_name_score": 56.8,
-    "total": 69.8
+    "stage1_cluster": 10.8,
+    "stage2_name_score": 58.5,
+    "total": 69.3
   },
   "stories": [
     {
       "event": "川普不簽署半導體對中出口管制法案但容其成立",
-      "score": 50,
-      "reason": "美國對中晶片出口政策影響日本供應鏈",
+      "score": 55,
+      "reason": "美國對中晶片出口管制政策影響日本供應鏈",
       "tags": [
         "半導體",
-        "電子政策"
+        "電子政策",
+        "供應鏈"
       ],
       "coherent": true,
       "size": 1,
@@ -41,9 +42,72 @@
       ]
     },
     {
-      "event": "瑞薩與安川電機合作開發人形機器人用半導體",
+      "event": "Daicel啟動半導體材料量產並建下一代化學工廠",
+      "score": 55,
+      "reason": "半導體材料量產為具體投資事件",
+      "tags": [
+        "半導體材料",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 05:31:01",
+      "titles": [
+        "半導体材料量産へ…ダイセル、次世代型化学プラントの全容"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51134"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "萊思科擬收購東芝裝置事業並合辨化",
+      "score": 52,
+      "reason": "東芝裝置事業股權結構重大變動",
+      "tags": [
+        "半導體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 08:30:59",
+      "titles": [
+        "レスターが東芝デバイス買収へ、27年6月に合弁会社化"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news049.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "萊思科將東芝裝置事業納入連結子公司",
+      "score": 52,
+      "reason": "與故事3同事件，東芝裝置事業股權變動",
+      "tags": [
+        "半導體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 11:30:41",
+      "titles": [
+        "レスター、東芝デバイスを連結子会社化へ　東芝D&Sと合弁、開発力と顧客基盤を融合"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735156"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "瑞薩與Toshiba發那科合作開發人形機器人晶片",
       "score": 50,
-      "reason": "瑞薩跨入機器人晶片，具體合作但規模未明",
+      "reason": "人形機器人專用晶片合作開發",
       "tags": [
         "半導體",
         "機器人",
@@ -63,72 +127,9 @@
       ]
     },
     {
-      "event": "Resonac與東芝裝置將合資並使東芝裝置子公司化",
-      "score": 48,
-      "reason": "Resonac與東芝裝置合資，具體但規模未明",
-      "tags": [
-        "半導體材料",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 11:30:41",
-      "titles": [
-        "レスター、東芝デバイスを連結子会社化へ　東芝D&Sと合弁、開発力と顧客基盤を融合"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735156"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "Resonac與東芝裝置合資，2027年6月成合資公司",
-      "score": 48,
-      "reason": "與Story 9同事件，Resonac合資東芝裝置",
-      "tags": [
-        "半導體材料",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 08:30:59",
-      "titles": [
-        "レスターが東芝デバイス買収へ、27年6月に合弁会社化"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news049.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "Daicel次世代化學工廠將量產半導體材料",
+      "event": "東電HD等全球首建含鈣鈦礦太陽能建築外牆",
       "score": 42,
-      "reason": "半導體材料量產工廠，具體投資但規模未明",
-      "tags": [
-        "半導體材料",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 05:31:01",
-      "titles": [
-        "半導体材料量産へ…ダイセル、次世代型化学プラントの全容"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51134"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "東電HD等全球首創大樓外牆內建鈣鈦礦太陽電池",
-      "score": 30,
-      "reason": "全球首創鈣鈦礦外牆應用，量產尚待建立",
+      "reason": "鈣鈦礦太陽能具體匯入案例",
       "tags": [
         "太陽能",
         "擴產投資"
@@ -150,30 +151,179 @@
       ]
     },
     {
-      "event": "海思推出智慧手錶新低價AI處理晶片",
+      "event": "日本新創大量持有Tenstorrent AI晶片",
+      "score": 35,
+      "reason": "AI晶片採購與主權AI策略討論",
+      "tags": [
+        "AI算力",
+        "半導體"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-29 07:30:20",
+      "titles": [
+        "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+        "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃　“主権AI”どう実現する？"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+        "https://www.itmedia.co.jp/business/articles/2612/28/news026.html"
+      ],
+      "sources": [
+        "itmedia",
+        "itmedia"
+      ]
+    },
+    {
+      "event": "川崎重工社長談實體AI與中小企業競爭力",
       "score": 30,
-      "reason": "中國海思穿戴晶片低價化，影響日商競爭位置",
+      "reason": "企業經營訪談，非具體技術或投資事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-29 04:00:43",
+      "titles": [
+        "川崎重工･橋本社長「フィジカルAIを中小企業の競争力に」 米中に対抗 5:00",
+        "AIブームにわく電機メーカー 今こそ新ビジネスモデル確立急げ 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC245V10U6A121C2000000/",
+        "https://www.nikkei.com/article/DGXZQOCD2500Q0V21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp",
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "2026年記憶體產業回顧：特需、中國追趕與重組",
+      "score": 30,
+      "reason": "年度回顧文章，無具體事件",
+      "tags": [
+        "記憶體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 16:30:37",
+      "titles": [
+        "メモリ特需、中国猛追、業界再編――記事ランキングで振り返る2026年"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news053.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "東芝D&S量產Arm Cortex-M4系統控制微控制器",
+      "score": 30,
+      "reason": "東芝微控制器量產，具具體生產意義",
       "tags": [
         "半導體",
         "車用電子"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-28 13:00:50",
+      "max_crawled_at": "2026-12-28 12:00:19",
       "titles": [
-        "中国ハイシリコン、スマートウォッチ向け新型半導体　AI処理機能搭載で低価格実現"
+        "東芝D&S、システム制御向けマイコン量産　Arm Cortex-M4搭載、セキュリティーとデータ管理を強化"
       ],
       "urls": [
-        "https://dempa-digital.com/article/735170"
+        "https://dempa-digital.com/article/735153"
       ],
       "sources": [
         "dempa"
       ]
     },
     {
-      "event": "日本電產尖端科技發表高速X光CT檢查裝置新產品",
+      "event": "日立與Sakana AI合作，防範實體AI停機風險",
       "score": 28,
-      "reason": "新產品發表，具體但屬檢查裝置利基市場",
+      "reason": "日立佈局實體AI安全，屬軟體服務合作",
+      "tags": [
+        "機器人",
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 07:30:30",
+      "titles": [
+        "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "鎧俠四日市NAND新廠動向與記憶體產業回顧",
+      "score": 25,
+      "reason": "回顧性文章，無具體新事件",
+      "tags": [
+        "記憶體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 05:31:01",
+      "titles": [
+        "「ペロブスカイト太陽電池」国際標準化、日本の現在地と主導するために必要なこと"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51227"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "美商安靠在韓國新設半導體檢測廠",
+      "score": 25,
+      "reason": "海外封裝測試廠設點，對日本影響有限",
+      "tags": [
+        "半導體設備",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 16:00:29",
+      "titles": [
+        "米アムコー、韓国に半導体検査施設を新設　AI・高性能計算向けの対応力強化"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735189"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "索尼半導體影像感測器2026年回顧",
+      "score": 25,
+      "reason": "年度回顧文章，無具體新事件",
+      "tags": [
+        "半導體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 10:30:04",
+      "titles": [
+        "イメージセンサー世界首位が迎えた転換点　ソニーセミコンの2026年を振り返る"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news014.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "日本電產先進科技推出高速X光CT檢查裝置",
+      "score": 22,
+      "reason": "高速基板檢查新裝置發表，屬具體產品",
       "tags": [
         "電子零組件",
         "半導體設備"
@@ -195,116 +345,53 @@
       ]
     },
     {
-      "event": "安靠於韓國新設半導體檢測廠強化AI與HPC應用",
-      "score": 25,
-      "reason": "美光旗下OSAT於韓國設廠，非日本廠商事件",
+      "event": "中國NIO與CATL合作開發大型圓柱形電池並量產",
+      "score": 22,
+      "reason": "中國車電電池合作，與日本產業鏈間接相關",
       "tags": [
-        "半導體",
+        "電池",
         "供應鏈"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-28 16:00:29",
+      "max_crawled_at": "2026-12-28 13:00:50",
       "titles": [
-        "米アムコー、韓国に半導体検査施設を新設　AI・高性能計算向けの対応力強化"
+        "中国のNIOとCATL、大型円筒形電池の開発・量産で協力強化"
       ],
       "urls": [
-        "https://dempa-digital.com/article/735189"
+        "https://dempa-digital.com/article/735165"
       ],
       "sources": [
         "dempa"
       ]
     },
     {
-      "event": "鎘鎘鉛鈣鈦礦太陽電池國際標準化與日本主導地位",
+      "event": "輝達投資組閤中近半數標的互相競爭市佔",
       "score": 22,
-      "reason": "標準化討論文章，缺乏具體量產承諾",
+      "reason": "輝達創投佈局重疊，屬AI算力生態觀察",
       "tags": [
-        "太陽能"
+        "AI算力"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-29 05:31:01",
+      "max_crawled_at": "2026-12-28 01:00:47",
       "titles": [
-        "「ペロブスカイト太陽電池」国際標準化、日本の現在地と主導するために必要なこと"
+        "エヌビディアの出資先、競合も半数が出資でシェア競う 2:00"
       ],
       "urls": [
-        "https://newswitch.jp/p/51227"
+        "https://www.nikkei.com/article/DGXZQOUC22AF90S6A221C2000000/"
       ],
       "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "人形機器人時代的真空吸附控制與智慧化技術",
-      "score": 22,
-      "reason": "人形機器人吸附技術，屬機器人領域但偏技術介紹",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 09:30:31",
-      "titles": [
-        "ヒューマノイド時代に向けた、真空吸着の制御と知能化"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news018.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "川崎重工社長談實體AI與中小企業競爭力",
-      "score": 20,
-      "reason": "社長訪談與觀點評論，缺乏具體承諾",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-12-29 04:00:43",
-      "titles": [
-        "川崎重工･橋本社長「フィジカルAIを中小企業の競争力に」 米中に対抗 5:00",
-        "AIブームにわく電機メーカー 今こそ新ビジネスモデル確立急げ 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC245V10U6A121C2000000/",
-        "https://www.nikkei.com/article/DGXZQOCD2500Q0V21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp",
         "nikkei_jp"
       ]
     },
     {
-      "event": "索尼半導體影像感測器2026年回顧與轉型關口",
-      "score": 18,
-      "reason": "年度回顧文章，非具體新事件",
+      "event": "半導體景氣迴圈與裝置材料廠角色討論",
+      "score": 20,
+      "reason": "產業展望評論，無具體事件",
       "tags": [
-        "電子零組件"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 10:30:04",
-      "titles": [
-        "イメージセンサー世界首位が迎えた転換点　ソニーセミコンの2026年を振り返る"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news014.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "2026年半導體產業展望：冰河期與裝置材料廠角色",
-      "score": 15,
-      "reason": "產業展望與預測文章，非具體事件",
-      "tags": [
-        "半導體",
-        "半導體設備"
+        "半導體設備",
+        "半導體材料"
       ],
       "coherent": false,
       "size": 2,
@@ -323,13 +410,13 @@
       ]
     },
     {
-      "event": "美光連續五季獲利、連續四季利潤率創歷史新高",
-      "score": 15,
-      "reason": "美光財務表現回顧，非日本廠商事件",
+      "event": "美光獲利連續五季寫下歷史新高",
+      "score": 20,
+      "reason": "財報表現，非產業結構性事件",
       "tags": [
         "記憶體"
       ],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-28 09:00:12",
       "titles": [
@@ -343,9 +430,152 @@
       ]
     },
     {
-      "event": "新加坡當局起訴NVIDIA半導體非法交易",
-      "score": 12,
-      "reason": "NVIDIA違規交易，具體司法行動",
+      "event": "Elephantec結束FPC製造業務，全面轉向AI伺服器裝置材料",
+      "score": 20,
+      "reason": "FPC廠商退出，聚焦AI伺服器材料",
+      "tags": [
+        "電子零組件",
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 13:00:50",
+      "titles": [
+        "エレファンテックがFPC製造に幕　AIサーバ向け装置／材料に完全集中"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news103.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "日新電機獲食品工廠蓄電池系統訂單",
+      "score": 20,
+      "reason": "蓄電池系統訂單，規模有限且非車用",
+      "tags": [
+        "電池",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 20:00:07",
+      "titles": [
+        "日新電機、食品工場向け蓄電池システム受注　工場のピーク抑制と電力市場活用を両立"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735202"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "真空吸附技術智慧化，支援人形機器人時代",
+      "score": 18,
+      "reason": "人形機器人吸附技術，屬技術文章無具體投資",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 09:30:31",
+      "titles": [
+        "ヒューマノイド時代に向けた、真空吸着の制御と知能化"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news018.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "英國與EU延續EV零關稅貿易並放寬原產地規則",
+      "score": 18,
+      "reason": "英EU關稅規則影響日本車用供應鏈",
+      "tags": [
+        "車用電子",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 13:00:50",
+      "titles": [
+        "英国とEU、EVの無関税貿易を継続　原産地規則を緩和　28年末まで追加関税を回避"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735167"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "AI解析衝擊製造業軟體商業模式與智慧財產保護",
+      "score": 18,
+      "reason": "製造業軟體與IP保護議題，無具體硬體事件",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 08:00:45",
+      "titles": [
+        "AI解析で崩れる安全の前提、製造業向けソフトの収益化とIP保護をどう両立するか"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news041.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "SCREEN於ISSM 2026獲優秀論文獎",
+      "score": 15,
+      "reason": "學術論文獎，產業影響有限",
+      "tags": [
+        "半導體設備"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 13:30:17",
+      "titles": [
+        "SCREENアドバンストシステムソリューションズ、半導体製造技術の国際会議「ISSM 2026」で優秀論文賞受賞"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735172"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "鎧俠面臨記憶體市況惡化，住友電工多角化困境",
+      "score": 15,
+      "reason": "記者觀點彙整，非單一具體事件",
+      "tags": [
+        "記憶體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 03:00:36",
+      "titles": [
+        "キオクシアに迫る市況悪化・住友電工の多角化ジレンマ…記者の目5選"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB24BK70U6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "新加坡當局起訴Megasync涉NVIDIA半導體非法交易",
+      "score": 15,
+      "reason": "NVIDIA晶片非法轉售案，非日本廠商事件",
       "tags": [
         "半導體",
         "供應鏈"
@@ -364,231 +594,12 @@
       ]
     },
     {
-      "event": "東芝D&S量產Arm Cortex-M4安全微控制器",
-      "score": 12,
-      "reason": "具體量產，系統控制MCU新品",
+      "event": "俄羅斯攻擊物聯網裝置弱點，歐政府提高警戒",
+      "score": 15,
+      "reason": "IoT裝置資安威脅，偏政策與資安面向",
       "tags": [
-        "半導體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 12:00:19",
-      "titles": [
-        "東芝D&S、システム制御向けマイコン量産　Arm Cortex-M4搭載、セキュリティーとデータ管理を強化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735153"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "AMD前幹部創辦新創AI企業談主權AI實現路徑",
-      "score": 12,
-      "reason": "主權AI軟體與平臺話題，非硬體製造",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 06:30:19",
-      "titles": [
-        "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃　“主権AI”どう実現する？"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/business/articles/2612/28/news026.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "2026年記憶體特需與中國追趕等年度回顧",
-      "score": 10,
-      "reason": "年度回顧文章，非具體事件",
-      "tags": [
-        "記憶體"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 16:30:37",
-      "titles": [
-        "メモリ特需、中国猛追、業界再編――記事ランキングで振り返る2026年"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/28/news053.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "日立與Sakana AI合作實體AI安全策略",
-      "score": 9,
-      "reason": "日立投入實體AI安全，具體合作",
-      "tags": [
-        "機器人",
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 07:30:30",
-      "titles": [
-        "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "英歐達成EV零關稅貿易至2028年底",
-      "score": 9,
-      "reason": "具體貿易協定，影響車用供應鏈",
-      "tags": [
-        "供應鏈",
         "電子政策"
       ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 13:00:50",
-      "titles": [
-        "英国とEU、EVの無関税貿易を継続　原産地規則を緩和　28年末まで追加関税を回避"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735167"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "鎧俠市況惡化與住友電工多角化困境等記者觀點",
-      "score": 8,
-      "reason": "記者個人觀點彙整，非具體事件",
-      "tags": [
-        "記憶體"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 03:00:36",
-      "titles": [
-        "キオクシアに迫る市況悪化・住友電工の多角化ジレンマ…記者の目5選"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUB24BK70U6A221C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "AI解析衝擊製造業軟體商業模式與智慧財產保護",
-      "score": 8,
-      "reason": "製造業軟體授權與IP保護議題，偏軟體面",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 08:00:45",
-      "titles": [
-        "AI解析で崩れる安全の前提、製造業向けソフトの収益化とIP保護をどう両立するか"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news041.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "NIO與CATL合作開發大圓柱形電池",
-      "score": 7,
-      "reason": "中國車廠與電池大廠量產合作",
-      "tags": [
-        "電池"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 13:00:50",
-      "titles": [
-        "中国のNIOとCATL、大型円筒形電池の開発・量産で協力強化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735165"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "日新電機獲食品工廠蓄電池系統訂單",
-      "score": 7,
-      "reason": "具體蓄電池系統訂單",
-      "tags": [
-        "電池"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 20:00:07",
-      "titles": [
-        "日新電機、食品工場向け蓄電池システム受注　工場のピーク抑制と電力市場活用を両立"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735202"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "NVIDIA投資之新創半數同時接受競品投資",
-      "score": 6,
-      "reason": "AI算力生態系競爭態勢描述",
-      "tags": [
-        "AI算力"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 01:00:47",
-      "titles": [
-        "エヌビディアの出資先、競合も半数が出資でシェア競う 2:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC22AF90S6A221C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "Elephantec結束FPC業務全面轉向AI伺服器",
-      "score": 5,
-      "reason": "具體業務退出與轉型決定",
-      "tags": [
-        "電子零組件",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 13:00:50",
-      "titles": [
-        "エレファンテックがFPC製造に幕　AIサーバ向け装置／材料に完全集中"
-      ],
-      "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/25/news103.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "俄羅斯攻擊物聯網裝置漏洞，歐西政府戒備",
-      "score": 5,
-      "reason": "IoT資安事件，與電子產業供應鏈無直接關聯",
-      "tags": [],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-28 04:00:01",
@@ -603,9 +614,9 @@
       ]
     },
     {
-      "event": "東洋炭素取得高溫氣冷反應爐石墨訂單",
-      "score": 3,
-      "reason": "SMR核能材料，非電子核心",
+      "event": "東洋炭素取得次世代SMR高溫氣冷爐石墨製品訂單",
+      "score": 12,
+      "reason": "核能石墨訂單，非電子產業核心",
       "tags": [
         "擴產投資"
       ],
@@ -624,8 +635,8 @@
     },
     {
       "event": "內閣府新設安全保障與科學技術AI部門",
-      "score": 1,
-      "reason": "政策層面，非具體製造投資",
+      "score": 12,
+      "reason": "政府組織調整，對電子產業影響有限",
       "tags": [
         "電子政策"
       ],
@@ -643,10 +654,72 @@
       ]
     },
     {
-      "event": "實體AI社會實裝關鍵在環境空間資訊整合",
-      "score": 1,
-      "reason": "評論文章，無具體事件",
-      "tags": [],
+      "event": "中國海思推出AI處理智慧手錶新晶片，低價化",
+      "score": 12,
+      "reason": "中國智慧手錶晶片，對日本廠商競爭有限",
+      "tags": [
+        "半導體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 13:00:50",
+      "titles": [
+        "中国ハイシリコン、スマートウォッチ向け新型半導体　AI処理機能搭載で低価格実現"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735170"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "H3火箭成功並驗證探測器地球防衛技術",
+      "score": 12,
+      "reason": "火箭發射成功，電子與半導體含量低",
+      "tags": [
+        "防衛宇宙"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 04:00:01",
+      "titles": [
+        "H3ロケット成功、「はやぶさ2」の地球防衛実証 日本の宇宙開発前進 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOSG220S50S6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "宜得利推出1990日圓凝膠狀半固態行動電源",
+      "score": 12,
+      "reason": "低價消費性電池產品，規模與技術含量低",
+      "tags": [
+        "電池"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 08:30:59",
+      "titles": [
+        "ニトリ、1990円の半固体モバイルバッテリー　燃えにくいゲル状電池"
+      ],
+      "urls": [
+        "https://kaden.watch.impress.co.jp/docs/news/2167755.html"
+      ],
+      "sources": [
+        "impress"
+      ]
+    },
+    {
+      "event": "環境蘊含AI被視為實體AI社會實作的關鍵",
+      "score": 10,
+      "reason": "實體AI概念性評論，無具體事件",
+      "tags": [
+        "機器人"
+      ],
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-28 07:00:12",
@@ -661,9 +734,85 @@
       ]
     },
     {
-      "event": "2026年自動車與半導體熱門文章回顧",
-      "score": 0,
-      "reason": "年度回顧彙編，非單一事件",
+      "event": "調查顯示76%貨主與運輸業期待自動駕駛卡車",
+      "score": 10,
+      "reason": "自動卡車問卷調查，無具體承諾",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 04:00:43",
+      "titles": [
+        "自動運転トラック、荷主や運送企業の76%が期待 普及は30年代か 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC246YP0U6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "荷蘭法院下令Meta AI眼鏡停售涉隱私侵害",
+      "score": 10,
+      "reason": "消費性穿戴裝置裁決，對產業鏈影響有限",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 04:30:49",
+      "titles": [
+        "メタAI眼鏡に販売停止命令　盗撮でプライバシー侵害恐れ　オランダ裁判所"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735061"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "2026電機專利資產排名三菱電機居冠",
+      "score": 8,
+      "reason": "專利排名屬統計性質，無具體產業事件",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 13:30:17",
+      "titles": [
+        "電気機器の特許資産規模ランキング2026、トップは三菱電機"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news057.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "實體AI社會實裝關鍵與JT子公司 relax 產品",
+      "score": 8,
+      "reason": "專欄式評論，無具體硬體投資事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-28 10:00:10",
+      "titles": [
+        "JT子会社が展開する瞬間リラックス製品とは／フィジカルAIの社会実装の鍵"
+      ],
+      "urls": [
+        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news050.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "2026年自動車與半導體熱門報導年度回顧",
+      "score": 5,
+      "reason": "年度回顧彙整，非具體產業事件",
       "tags": [],
       "coherent": false,
       "size": 2,
@@ -682,57 +831,21 @@
       ]
     },
     {
-      "event": "SCREEN獲ISSM 2026優秀論文獎",
-      "score": 0,
-      "reason": "學術論文獎，無產業實質影響",
+      "event": "住友電工市值超越藤倉，非AI股受青睞",
+      "score": 5,
+      "reason": "純市值排名變化，無實質產業事件",
       "tags": [],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-28 13:30:17",
+      "max_crawled_at": "2026-12-28 04:00:01",
       "titles": [
-        "SCREENアドバンストシステムソリューションズ、半導体製造技術の国際会議「ISSM 2026」で優秀論文賞受賞"
+        "時価総額トップ6業種で交代、住友電工がフジクラ抜く 非AIに注目"
       ],
       "urls": [
-        "https://dempa-digital.com/article/735172"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "自駕卡車調查：76%貨主期待，普及在30年代",
-      "score": 0,
-      "reason": "問卷調查預測，無具體承諾",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 04:00:43",
-      "titles": [
-        "自動運転トラック、荷主や運送企業の76%が期待 普及は30年代か 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC246YP0U6A221C2000000/"
+        "https://www.nikkei.com/article/DGXZQOUB232KG0T21C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
-      ]
-    },
-    {
-      "event": "2026電機專利資產排名三菱電機居首",
-      "score": 0,
-      "reason": "專利排名，無具體產業事件",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-28 13:30:17",
-      "titles": [
-        "電気機器の特許資産規模ランキング2026、トップは三菱電機"
-      ],
-      "urls": [
-        "https://monoist.itmedia.co.jp/mn/articles/2612/28/news057.html"
-      ],
-      "sources": [
-        "itmedia"
       ]
     }
   ]
