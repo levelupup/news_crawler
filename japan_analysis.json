@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 07:15:00",
+  "generated": "2026-12-30 11:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 82,
-  "events": 24,
+  "input_titles": 95,
+  "events": 28,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 10.7,
-    "stage2_name_score": 37.5,
-    "total": 48.2
+    "stage1_cluster": 9.3,
+    "stage2_name_score": 34.3,
+    "total": 43.6
   },
   "stories": [
     {
-      "event": "東京威力科創semiconduct測試設備出貨年增60%，產能全開",
-      "score": 62,
-      "reason": "測試設備出貨大增，反映產能擴張",
+      "event": "東京威力科創半導體檢測裝置出貨量增60%",
+      "score": 58,
+      "reason": "具體出貨資料，產能已開始拉昇",
       "tags": [
         "半導體設備",
         "擴產投資"
@@ -41,72 +41,33 @@
       ]
     },
     {
-      "event": "鎧俠四日市NAND新廠產能全開，業績大幅好轉",
-      "score": 55,
-      "reason": "NAND大廠產能與業績同步回升",
-      "tags": [
-        "記憶體",
-        "擴產投資"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 05:31:01",
-      "titles": [
-        "「ペロブスカイト太陽電池」国際標準化、日本の現在地と主導するために必要なこと"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51227"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "富士軟片半導體材料事業提前達5000億日圓目標",
+      "event": "富士軟片目標提前達成FY2030半導體材料5000億日圓營收",
       "score": 52,
-      "reason": "半導體材料事業規模擴張",
+      "reason": "富士軟片半導體材料事業目標，具體金額但為年度回顧",
       "tags": [
         "半導體材料",
         "擴產投資"
       ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 17:00:14",
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-30 07:30:36",
       "titles": [
+        "半導体でかせぐ企業たち　ソフトバンクG、富士通、東京エレ、TOTO──キーマンが語る、AI特需の“裏側“【2026年ヒット記事】",
         "富士フイルム、前工程・後工程・フィジカルAIのワンストップソリューション提供　半導体材料事業で30年度売上高5000億円の前倒し目指す"
       ],
       "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
         "https://dempa-digital.com/article/735365"
       ],
       "sources": [
+        "itmedia",
         "dempa"
       ]
     },
     {
-      "event": "高通在日設機器人開發基地，與產學協作",
-      "score": 50,
-      "reason": "外廠落地的機器人研發基地",
-      "tags": [
-        "機器人",
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 16:30:40",
-      "titles": [
-        "米クアルコム、日本にロボティクス開発拠点を開所　多様な企業・団体と協業、次世代ロボティクスの開発加速"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735355"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "迪賽爾化學生產半導體材料，次世代工廠全貌",
-      "score": 48,
-      "reason": "化學材料廠跨入半導體材料",
+      "event": "Daicel半導體材料進入量產階段",
+      "score": 42,
+      "reason": "具體量產里程碑，屬材料國產化趨勢",
       "tags": [
         "半導體材料",
         "擴產投資"
@@ -125,9 +86,51 @@
       ]
     },
     {
-      "event": "大發先端封裝用EFEM上市，跨入系統供應",
-      "score": 48,
-      "reason": "封裝搬送裝置新產品線",
+      "event": "高通在日本設立機器人開發據點",
+      "score": 40,
+      "reason": "具體設點，但高通為美商，對日產業有限",
+      "tags": [
+        "機器人",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 16:30:40",
+      "titles": [
+        "米クアルコム、日本にロボティクス開発拠点を開所　多様な企業・団体と協業、次世代ロボティクスの開発加速"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735355"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "SK海力士開始量產AI用高頻寬記憶體HBM",
+      "score": 38,
+      "reason": "韓國廠商HBM量產，非日本企業事件",
+      "tags": [
+        "記憶體",
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 16:30:40",
+      "titles": [
+        "韓国SKハイニックス、AI向け高帯域幅メモリーの量産開始　データ処理・省電力性能を強化"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735360"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "大原製作所推出先端封裝用EFEM系統",
+      "score": 38,
+      "reason": "具體產品上市，屬裝置市場擴充",
       "tags": [
         "半導體設備",
         "電子零組件"
@@ -146,51 +149,29 @@
       ]
     },
     {
-      "event": "日本新創大量採購Tenstorrent AI晶片",
-      "score": 42,
-      "reason": "AI晶片採購，屬算力佈局",
+      "event": "鎧俠等日本廠商主導鈣鈦礦太陽電池國際標準化",
+      "score": 35,
+      "reason": "標準化進展屬程序性報導，非量產承諾",
       "tags": [
-        "AI算力",
-        "半導體"
+        "太陽能"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-29 07:30:20",
+      "max_crawled_at": "2026-12-29 05:31:01",
       "titles": [
-        "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか"
+        "「ペロブスカイト太陽電池」国際標準化、日本の現在地と主導するために必要なこと"
       ],
       "urls": [
-        "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+        "https://newswitch.jp/p/51227"
       ],
       "sources": [
-        "itmedia"
+        "newswitch"
       ]
     },
     {
-      "event": "Tamlon推出全球首顆晶片型近紅外光源",
-      "score": 42,
-      "reason": "感測光源零元件技術突破",
-      "tags": [
-        "電子零組件",
-        "半導體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 17:00:14",
-      "titles": [
-        "タムロン、熱に強いチップ型近赤外光源をサンプル提供　独自の微細構造で世界初の実用化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735394"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "AWS幹部稱將擴大與日本企業光技術合作，含NTT",
-      "score": 38,
-      "reason": "光互連合作關係，屬AI資料中心基礎建設",
+      "event": "AWS幹部宣佈擴大與日本企業光技術合作",
+      "score": 35,
+      "reason": "白皮書式合作意向，無具體金額或規模",
       "tags": [
         "AI算力",
         "電子零組件"
@@ -209,12 +190,53 @@
       ]
     },
     {
-      "event": "電機大廠急推實體AI新商業模式",
-      "score": 35,
-      "reason": "產業趨勢評論，非具體事件",
+      "event": "Apple與美光簽訂記憶體長期供應合約",
+      "score": 32,
+      "reason": "具體長期合約，但非日本企業直接事件",
       "tags": [
-        "機器人",
-        "AI算力"
+        "記憶體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 08:30:21",
+      "titles": [
+        "メモリ争奪戦に動くApple、Micronとの長期供給契約が持つ意味"
+      ],
+      "urls": [
+        "https://eetimes.itmedia.co.jp/ee/articles/2612/30/news015.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "日本新創大量採購Tenstorrent AI晶片引關注",
+      "score": 30,
+      "reason": "採購行為描述，無具體金額或規模",
+      "tags": [
+        "AI算力",
+        "半導體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 07:30:20",
+      "titles": [
+        "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "川崎重工社長談實體AI助力中小企業競爭力",
+      "score": 28,
+      "reason": "論壇訪談性質，無具體承諾或投資",
+      "tags": [
+        "機器人"
       ],
       "coherent": false,
       "size": 3,
@@ -236,50 +258,30 @@
       ]
     },
     {
-      "event": "SK海力士AI用HBM量產，強化頻寬與省電",
-      "score": 30,
-      "reason": "韓廠HBM量產，非日本廠商事件",
+      "event": "三美電機開發一串二並聯LIB保護IC",
+      "score": 28,
+      "reason": "電池保護IC具體新品，縮減零件數",
       "tags": [
-        "記憶體",
-        "AI算力"
+        "電子零組件",
+        "電池"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-29 16:30:40",
+      "max_crawled_at": "2026-12-29 17:30:24",
       "titles": [
-        "韓国SKハイニックス、AI向け高帯域幅メモリーの量産開始　データ処理・省電力性能を強化"
+        "ミツミ電機、1直2並列ソリューション向けLIB保護ICを開発　個別監視で安全性強化、部品点数削減で省スペース・低コスト化"
       ],
       "urls": [
-        "https://dempa-digital.com/article/735360"
+        "https://dempa-digital.com/article/735372"
       ],
       "sources": [
         "dempa"
       ]
     },
     {
-      "event": "實體AI快速擴張，資料收集最佳化服務",
-      "score": 30,
-      "reason": "產業趨勢描述，缺乏具體承諾",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 05:30:10",
-      "titles": [
-        "急拡大するフィジカルAI、人に応用…データ収集しサービス最適化"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51239"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "針繪化成開發「樹脂銅」材料，兼顧柔軟與導電",
-      "score": 28,
-      "reason": "電極材料新品，屬電子材料國產化",
+      "event": "哈裡馬化成導電樹脂銅材料商品化",
+      "score": 25,
+      "reason": "電極材料國產化，屬上游材料突破",
       "tags": [
         "供應鏈"
       ],
@@ -297,13 +299,13 @@
       ]
     },
     {
-      "event": "ASML預測2030年營收突破1000億歐元",
-      "score": 25,
+      "event": "ASML預測2030年營收將突破1000億歐元",
+      "score": 22,
       "reason": "第三方預測，非具體承諾事件",
       "tags": [
         "半導體設備"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-29 12:30:28",
       "titles": [
@@ -317,9 +319,69 @@
       ]
     },
     {
-      "event": "BYD中國免費提供一般道路駕駛輔助",
-      "score": 25,
-      "reason": "中國車廠軟體服務，非日本鏈",
+      "event": "TAMRON推出全球首顆晶片型近紅外光源樣品",
+      "score": 22,
+      "reason": "光電元件新品樣品，規模有限",
+      "tags": [
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 17:00:14",
+      "titles": [
+        "タムロン、熱に強いチップ型近赤外光源をサンプル提供　独自の微細構造で世界初の実用化"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735394"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "歐姆龍數位與GSX結盟強化工廠資安",
+      "score": 22,
+      "reason": "工廠資安軟體合作，非硬體製造",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 13:30:41",
+      "titles": [
+        "オムロン デジタル、GSXと業務提携　工場のセキュリティー対策支援を強化"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735281"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "富士通描繪空間理解型實體AI藍圖",
+      "score": 20,
+      "reason": "實體AI應用仍屬概念階段，無具體承諾",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 07:30:36",
+      "titles": [
+        "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/30/news007.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "BYD對中國300萬使用者免費提供駕駛輔助",
+      "score": 20,
+      "reason": "中國市場軟體服務，非日本產業核心",
       "tags": [
         "車用電子"
       ],
@@ -337,110 +399,9 @@
       ]
     },
     {
-      "event": "三美電機開發直並列電池保護IC，強化安全性並縮減零件數",
-      "score": 22,
-      "reason": "電池管理IC新品，屬車用電子零元件",
-      "tags": [
-        "電子零組件",
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 17:30:24",
-      "titles": [
-        "ミツミ電機、1直2並列ソリューション向けLIB保護ICを開発　個別監視で安全性強化、部品点数削減で省スペース・低コスト化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735372"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "東洋炭素取得高溫氣態反應爐石墨訂單",
+      "event": "三社電機開發高耐壓大電流六款工業電源",
       "score": 20,
-      "reason": "核能材料訂單，非電子主軸",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 05:31:01",
-      "titles": [
-        "次世代SMR「高温ガス炉」向け…東洋炭素、黒鉛製品受注"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51223"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "歐姆龍數位與GSX結盟，強化工廠安全對策",
-      "score": 20,
-      "reason": "工廠資安合作，對自動化工廠有間接影響",
-      "tags": [
-        "機器人",
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 13:30:41",
-      "titles": [
-        "オムロン デジタル、GSXと業務提携　工場のセキュリティー対策支援を強化"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735281"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "調查：76%貨主與運輸商期待自動駕駛卡車，普及看30年代",
-      "score": 18,
-      "reason": "自動駕駛卡車問卷調查，缺乏具體承諾",
-      "tags": [
-        "車用電子"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-29 04:00:43",
-      "titles": [
-        "自動運転トラック、荷主や運送企業の76%が期待 普及は30年代か 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC246YP0U6A221C2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "Google遭網路攻擊，Gemini程式碼外洩",
-      "score": 15,
-      "reason": "AI軟體安全事件，非硬體",
-      "tags": [],
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-30 07:00:18",
-      "titles": [
-        "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
-        "米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で 1:36"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-        "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/"
-      ],
-      "sources": [
-        "itmedia",
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "三社電機開發6款高耐壓大電流產品，支援產業裝置",
-      "score": 15,
-      "reason": "產業裝置用電源元件，規模有限",
+      "reason": "工業電源具體新品，規模偏小",
       "tags": [
         "電子零組件"
       ],
@@ -458,9 +419,49 @@
       ]
     },
     {
-      "event": "內閣府新設AI安全保障與科技智庫",
-      "score": 12,
-      "reason": "政府政策單位，對產業方向影響間接",
+      "event": "東洋炭素取得下一代SMR高溫氣冷爐石墨訂單",
+      "score": 18,
+      "reason": "核能材料訂單，與電子產業關聯度低",
+      "tags": [
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 05:31:01",
+      "titles": [
+        "次世代SMR「高温ガス炉」向け…東洋炭素、黒鉛製品受注"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51223"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "調查：76%貨主與運輸商期待自動駕駛卡車",
+      "score": 18,
+      "reason": "問卷調查性質，缺乏具體承諾",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-29 04:00:43",
+      "titles": [
+        "自動運転トラック、荷主や運送企業の76%が期待 普及は30年代か 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC246YP0U6A221C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "內閣府新設安全保障與AI科技智庫",
+      "score": 15,
+      "reason": "政策機構設立，尚無具體產業承諾",
       "tags": [
         "電子政策"
       ],
@@ -478,9 +479,29 @@
       ]
     },
     {
-      "event": "美國當局調查豐田370萬輛電動門把手缺陷",
-      "score": 10,
-      "reason": "純車款缺陷調查，無電子供應鏈內涵",
+      "event": "實體AI匯入人力服務並最佳化資料收集",
+      "score": 15,
+      "reason": "產業趨勢觀察，無具體投資或承諾",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 05:30:10",
+      "titles": [
+        "急拡大するフィジカルAI、人に応用…データ収集しサービス最適化"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51239"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "美當局調查豐田370萬輛電動門把缺陷",
+      "score": 15,
+      "reason": "純車用召回調查，電子含量低",
       "tags": [
         "車用電子"
       ],
@@ -498,10 +519,36 @@
       ]
     },
     {
-      "event": "2026年注目科技與汽車文章精選",
-      "score": 5,
-      "reason": "年度回顧文章，無具體產業事件",
-      "tags": [],
+      "event": "Google遭網路攻擊Gemini模型程式碼外洩",
+      "score": 12,
+      "reason": "AI軟體安全事件，非硬體製造層",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-30 07:00:18",
+      "titles": [
+        "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+        "米Google、生成AI「ジェミニ」のコード流出 サイバー攻撃で 1:36"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
+        "https://www.nikkei.com/article/DGXZQOGN293JW0Z21C26A2000000/"
+      ],
+      "sources": [
+        "itmedia",
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "2026年焦點科技報導：全固態電池與鎧俠等",
+      "score": 12,
+      "reason": "年度回顧彙編，非單一具體事件",
+      "tags": [
+        "電池",
+        "太陽能"
+      ],
       "coherent": false,
       "size": 2,
       "max_crawled_at": "2026-12-30 05:30:10",
@@ -516,6 +563,46 @@
       "sources": [
         "newswitch",
         "newswitch"
+      ]
+    },
+    {
+      "event": "美投資家分析2027年日本半導體與防衛技術趨勢",
+      "score": 12,
+      "reason": "預測與觀點性報導，無具體事件",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 07:30:36",
+      "titles": [
+        "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/30/news001.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "BYD技術解析：車用電子與動力系統拆解",
+      "score": 10,
+      "reason": "媒體拆解報導，非具體產業事件",
+      "tags": [
+        "車用電子"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 08:30:21",
+      "titles": [
+        "NIKKEI Mobility BYDラッコ解剖 読まれた記事〜テクノロジー編"
+      ],
+      "urls": [
+        "https://www.nikkei.com/prime/mobility/article/DGXZQOUC226SB0S6A221C2000000"
+      ],
+      "sources": [
+        "nikkei_jp"
       ]
     }
   ]
