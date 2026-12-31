@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 03:15:00",
+  "generated": "2027-01-01 07:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,60 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 41,
-  "events": 15,
+  "input_titles": 76,
+  "events": 24,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 8.9,
-    "stage2_name_score": 22.3,
-    "total": 31.2
+    "stage1_cluster": 10.4,
+    "stage2_name_score": 29.1,
+    "total": 39.5
   },
   "stories": [
     {
-      "event": "九州產學官共築半導體人才與技術基盤",
-      "score": 38,
-      "reason": "九州半導體聚落基盤，屬區域產官組織",
+      "event": "廣島吳市轉型為半導體裝置基地",
+      "score": 45,
+      "reason": "舊製鐵所轉型半導體裝置生產",
+      "tags": [
+        "半導體設備",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "広島・呉、旧海軍の街が半導体装置の拠点に 製鉄所閉鎖を乗り越え 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC29AL40Z21C26A0000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "富士通投資3000億日圓搶進量子運算",
+      "score": 42,
+      "reason": "大型量子運算投資，屬AI算力基礎設施",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 04:00:33",
+      "titles": [
+        "富士通が量子分野に3000億円 社長「総合力で勝負」、供給網の構築も 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC04BCK0U6A201C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "九州產學官共組半導體產業組織",
+      "score": 40,
+      "reason": "九州半導體聚落產學官整合",
       "tags": [
         "半導體",
         "供應鏈"
@@ -41,32 +82,32 @@
       ]
     },
     {
-      "event": "自動卡車生態系追加採購7億日圓",
+      "event": "國產抗輻射MPU效能提升十倍",
       "score": 38,
-      "reason": "自駕卡車生態系具體追加採購",
+      "reason": "衛星用抗輻射MPU技術突破",
       "tags": [
         "車用電子",
-        "機器人"
+        "防衛宇宙"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 15:30:23",
+      "max_crawled_at": "2027-01-01 05:30:47",
       "titles": [
-        "自動運転トラック運用エコシステム構築へ…ロボトラック、7億円を追加調達"
+        "国産MPU性能10倍超、誤動作発生率1500年に1度…放射線に強い衛星の“頭脳”がすごい"
       ],
       "urls": [
-        "https://newswitch.jp/p/51167"
+        "https://newswitch.jp/p/51238"
       ],
       "sources": [
         "newswitch"
       ]
     },
     {
-      "event": "美國中國車排除法三讀，日本車廠受夾擊",
-      "score": 32,
-      "reason": "美立法排除中國車，日本車廠受擠壓",
+      "event": "美國中國車排除法成立，日本車廠受矚",
+      "score": 35,
+      "reason": "美國中國車禁令，日本車廠美中夾擊",
       "tags": [
-        "車用電子",
+        "電子政策",
         "供應鏈"
       ],
       "coherent": true,
@@ -86,11 +127,11 @@
       ]
     },
     {
-      "event": "美國總統簽署禁止中國車銷售法案",
-      "score": 30,
-      "reason": "美禁中車衝擊日本車廠在美佈局",
+      "event": "美國總統川普簽署禁止中國車銷售法案",
+      "score": 35,
+      "reason": "美國立法禁止中國車，衝擊車用供應鏈",
       "tags": [
-        "車用電子",
+        "電子政策",
         "供應鏈"
       ],
       "coherent": true,
@@ -107,29 +148,90 @@
       ]
     },
     {
-      "event": "富士通投入3000億日圓搶進量子運算",
-      "score": 22,
-      "reason": "量子運算屬前瞻運算佈局，非核心電子硬體",
+      "event": "Key Technology與雅馬哈推基板檢查自動化",
+      "score": 32,
+      "reason": "基板檢查自動化方案，屬具體商業合作",
       "tags": [
-        "AI算力"
+        "電子零組件"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 04:00:33",
+      "max_crawled_at": "2027-01-01 04:30:43",
       "titles": [
-        "富士通が量子分野に3000億円 社長「総合力で勝負」、供給網の構築も 5:00"
+        "キーサイト・テクノロジー、基板検査の自動化を支援　ヤマハファインテックと共同で提案"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC04BCK0U6A201C2000000/"
+        "https://dempa-digital.com/article/735463"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "美中對立與美國半導體出口規制升溫",
+      "score": 30,
+      "reason": "美國對中半導體出口規制地緣風險",
+      "tags": [
+        "半導體",
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 06:30:22",
+      "titles": [
+        "レアアース株が映す米中対立の行方、米国の半導体輸出規制が火種"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGN303I80Q6A231C2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "遠端遙控機器人kubi 2.0移回國內生產",
-      "score": 22,
-      "reason": "小型遙控機器人量產，規模有限",
+      "event": "NEC啟動AI員工運用中心，目標千名",
+      "score": 30,
+      "reason": "NEC部署237名AI員工，具體營運目標",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "NEC、AI社員237体を人が統治　運用センター「AIOC」始動　年度末1000体視野"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735460"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "機器人產業以協業與技術革新求突破",
+      "score": 28,
+      "reason": "機器人產業趨勢評論，無具體事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 05:30:47",
+      "titles": [
+        "新たな成長局面、協業と技術革新を軸に進化する「ロボット業界」の行方"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51255"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "朝日電子遠端操作機器人kubi 2.0國內生產",
+      "score": 28,
+      "reason": "機器人產品落地生產，屬具體承諾",
       "tags": [
         "機器人"
       ],
@@ -147,13 +249,62 @@
       ]
     },
     {
-      "event": "AI機器人安全議題成日本突圍路線",
-      "score": 20,
-      "reason": "產業趨勢評論，無具體事件",
+      "event": "電線需求受電網與資料中心支撐",
+      "score": 25,
+      "reason": "電線產業需求展望，屬市場預測",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "電線需要、電力網・DCが下支え　人材確保へ支援センター始動　「DC投資は遅れてもなくならない」　日本電線工業会の井上治会長に聞く"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735088"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "2027年IT與電機市場展望出爐",
+      "score": 22,
+      "reason": "年度市場預測展望，缺乏具體承諾",
+      "tags": [
+        "AI算力"
+      ],
+      "coherent": false,
+      "size": 4,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "【2027年のIT・電機市場展望㊤】AI前提の変革、信頼が競争力に　デジタル市場、30年に12兆ドル超へ　フィジカルＡＩに期待、セキュリティーは経営課題に",
+        "【2027年のIT・電機市場展望㊤】信頼と共創、成長の力に　業界団体トップの年頭所感から新年占う　AI活用から設備更新まで、安全・安心重視",
+        "【2027年のIT・電機市場展望㊤】フィジカルAI視野に多様な現場を下支え　FA・製造装置、電気計測器の市場展望",
+        "【2027年のIT・電機市場展望㊤】複合機、AIで情報活用のハブへ　メーカー間連携進展、業界再編も視野　事務機業界の市場展望"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735049",
+        "https://dempa-digital.com/article/735056",
+        "https://dempa-digital.com/article/735071",
+        "https://dempa-digital.com/article/735059"
+      ],
+      "sources": [
+        "dempa",
+        "dempa",
+        "dempa",
+        "dempa"
+      ]
+    },
+    {
+      "event": "AI機器人安全議題成日本突圍方向",
+      "score": 22,
+      "reason": "機器人安全趨勢評論，無具體承諾",
       "tags": [
         "機器人"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-31 05:30:08",
       "titles": [
@@ -167,47 +318,47 @@
       ]
     },
     {
-      "event": "銅精礦事業整合加速，對抗中國同業",
-      "score": 20,
-      "reason": "銅精礦整併屬上游金屬，電子關聯低",
+      "event": "自動駕駛卡車新創Robo Truck追加募資7億日圓",
+      "score": 22,
+      "reason": "自駕卡車生態系募資，屬車用電子邊緣事件",
       "tags": [
-        "供應鏈"
+        "車用電子"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 05:30:08",
+      "max_crawled_at": "2026-12-31 15:30:23",
       "titles": [
-        "非鉄業界の再編進む…「銅精鉱」事業統合加速、中国勢に対抗"
+        "自動運転トラック運用エコシステム構築へ…ロボトラック、7億円を追加調達"
       ],
       "urls": [
-        "https://newswitch.jp/p/51234"
+        "https://newswitch.jp/p/51167"
       ],
       "sources": [
         "newswitch"
       ]
     },
     {
-      "event": "稀土股反映美中對抗與半導體出口管制",
-      "score": 18,
-      "reason": "市場投資分析報導，無具體產業決策",
+      "event": "核廢料除役現場成為實體AI訓練場",
+      "score": 20,
+      "reason": "實體AI應用於除役，屬概念性嘗試",
       "tags": [
-        "供應鏈"
+        "機器人"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 06:30:22",
+      "max_crawled_at": "2027-01-01 05:30:47",
       "titles": [
-        "レアアース株が映す米中対立の行方、米国の半導体輸出規制が火種"
+        "廃炉現場、フィジカルAIの訓練場に…「産業界に展開できれば復興の推進力になる」"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOGN303I80Q6A231C2000000/"
+        "https://newswitch.jp/p/51237"
       ],
       "sources": [
-        "nikkei_jp"
+        "newswitch"
       ]
     },
     {
-      "event": "日本探測器飛往火星，美中也將發射",
+      "event": "日本探測器飛往火星軌道，國際競爭升溫",
       "score": 18,
       "reason": "太空探測任務，電子產業關聯度低",
       "tags": [
@@ -227,48 +378,12 @@
       ]
     },
     {
-      "event": "前田建設開發電動重卡車效能直逼柴油",
-      "score": 15,
-      "reason": "工程車輛電動化，非車用電子核心",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 05:30:08",
-      "titles": [
-        "ディーゼル並み実現…前田建設が開発、電動重ダンプの性能"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51236"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "產業界提高再生能源使用熱度",
-      "score": 12,
-      "reason": "能源趨勢評論，無具體投資案",
+      "event": "國產無人機與EV補助等2026產業政策話題",
+      "score": 18,
+      "reason": "年度產業政策回顧，非單一具體事件",
       "tags": [
-        "太陽能"
+        "電子政策"
       ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 05:30:08",
-      "titles": [
-        "化石燃料依存、日本の弱点浮き彫り…産業界、再生エネ拡大へ熱量高める"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51268"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "2026年產業政策三大亮點文章回顧",
-      "score": 10,
-      "reason": "年度回顧文章整理，無具體事件",
-      "tags": [],
       "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-31 05:30:08",
@@ -283,39 +398,117 @@
       ]
     },
     {
-      "event": "NIKKEI Tech Foresight精選訪談集",
-      "score": 5,
-      "reason": "媒體訪談合集，無具體產業事件",
-      "tags": [],
-      "coherent": false,
+      "event": "總務省擬提法案防制資通裝置成駭客跳板",
+      "score": 15,
+      "reason": "資通安全立法，對電子裝置有合規影響",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 08:00:58",
+      "max_crawled_at": "2027-01-01 04:30:43",
       "titles": [
-        "NIKKEI Tech Foresight 核融合・日揮HDのCTO・ソニーAI インタビュー厳選10本"
+        "総務省、サイバー攻撃「踏み台」対策強化　通信情報で指令サーバー検知　27年通常国会へ法案提出視野"
       ],
       "urls": [
-        "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC251NJ0V21C26A2000000"
+        "https://dempa-digital.com/article/735470"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "SKY Perfect JSAT自有觀測衛星瞄準防衛需求",
+      "score": 14,
+      "reason": "衛星防衛需求，電子含量偏低",
+      "tags": [
+        "防衛宇宙"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:00:48",
+      "titles": [
+        "スカパーJSAT、自社観測衛星で再び株高軌道へ 防衛需要に照準 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB3024K0Q6A231C2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "EE Times Japan 2026年文章排行出爐",
-      "score": 3,
-      "reason": "媒體年度排行，無產業意義",
+      "event": "松下HD社長楠見表示將持續轉型求復活",
+      "score": 12,
+      "reason": "集團經營方向談話，無具體電子投資",
       "tags": [],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 08:30:41",
+      "max_crawled_at": "2027-01-01 04:30:43",
       "titles": [
-        "2026年のEE Times Japan記事ランキング トップ10"
+        "パナソニックHD復活へ、みせるか底力 楠見社長「変わり続ける」 5:00"
       ],
       "urls": [
-        "https://eetimes.itmedia.co.jp/ee/articles/2612/31/news010.html"
+        "https://www.nikkei.com/article/DGXZQOJE23BBT0T21C26A2000000/"
       ],
       "sources": [
-        "itmedia"
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "銅精礦事業加速整併以對抗中國廠商",
+      "score": 10,
+      "reason": "銅精礦整併，僅間接影響材料供應鏈",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 05:30:08",
+      "titles": [
+        "非鉄業界の再編進む…「銅精鉱」事業統合加速、中国勢に対抗"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51234"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "日本照明工業會會長：LED汰換需求帶動成長",
+      "score": 8,
+      "reason": "照明產業展望評論，無具體事件",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "【年頭所感】LEDへの更新需要がけん引、照明は四つの価値を生む社会インフラへ　日本照明工業会　熊澤龍也会長"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735032"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "電波新聞社長年頭所感談AI產業變革",
+      "score": 3,
+      "reason": "媒體社長新年感言，屬意見評論",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:00:48",
+      "titles": [
+        "【年頭所感】AIがもたらす産業変革、共創で新たな成長へ　電波新聞社社長・平山 勉"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735073"
+      ],
+      "sources": [
+        "dempa"
       ]
     }
   ]
