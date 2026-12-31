@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 11:15:00",
+  "generated": "2026-12-31 15:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 75,
+  "input_titles": 77,
   "events": 25,
   "kana_residue_rows": 1,
   "timings_seconds": {
-    "stage1_cluster": 8.8,
-    "stage2_name_score": 34.0,
-    "total": 42.8
+    "stage1_cluster": 9.1,
+    "stage2_name_score": 36.5,
+    "total": 45.6
   },
   "stories": [
     {
-      "event": "東京威力科創半導體檢查裝置出貨年增60%",
+      "event": "東京威力科創半導體檢測裝置出貨年增60%",
       "score": 62,
-      "reason": "半導體裝置出貨大增，反映產能擴張",
+      "reason": "裝置出貨大幅成長，產能擴張明確",
       "tags": [
         "半導體設備",
         "擴產投資"
@@ -41,9 +41,9 @@
       ]
     },
     {
-      "event": "富士通投入3000億日圓佈局量子領域",
+      "event": "富士通宣佈投資3,000億日圓進軍量子運算",
       "score": 42,
-      "reason": "大型量子投資，屬前瞻算力佈局",
+      "reason": "大型量子投資，屬AI算力基礎設施",
       "tags": [
         "AI算力"
       ],
@@ -61,9 +61,9 @@
       ]
     },
     {
-      "event": "蘋果與美光簽記憶體長期供應契約",
+      "event": "Apple與美光簽長約確保記憶體長期供應",
       "score": 38,
-      "reason": "美光為非日廠，對日產業間接影響",
+      "reason": "大廠長期供約，具體商業承諾",
       "tags": [
         "記憶體",
         "供應鏈"
@@ -82,9 +82,30 @@
       ]
     },
     {
-      "event": "富士通描繪空間理解實體AI技術藍圖",
+      "event": "Stellantis出售美國電池工廠股權預三星",
+      "score": 32,
+      "reason": "電池資產出售，具體交易事件",
+      "tags": [
+        "電池",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 22:30:01",
+      "titles": [
+        "ステランティス、米電池工場の株式をサムスンに売却 コスト削減急ぐ 23:05"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOGN302YW0Q6A231C2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "富士通描繪空間理解型實體AI技術藍圖",
       "score": 28,
-      "reason": "實體AI技術概念，尚無具體承諾",
+      "reason": "技術概念展示，尚無具體承諾",
       "tags": [
         "機器人"
       ],
@@ -105,48 +126,50 @@
       ]
     },
     {
-      "event": "Stellantis出售美國電池工廠股權預三星",
-      "score": 22,
-      "reason": "電池資產出售，非日本企業事件",
+      "event": "九州產學官半導體產業組織現況盤點",
+      "score": 28,
+      "reason": "產業組織概覽，無具體承諾事件",
       "tags": [
-        "電池",
+        "半導體",
         "供應鏈"
       ],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
-      "max_crawled_at": "2026-12-30 22:30:01",
+      "max_crawled_at": "2026-12-31 13:30:42",
       "titles": [
-        "ステランティス、米電池工場の株式をサムスンに売却 コスト削減急ぐ 23:05"
+        "産学官で基盤固める。九州の半導体組織の現在地"
       ],
       "urls": [
-        "https://www.nikkei.com/article/DGXZQOGN302YW0Q6A231C2000000/"
+        "https://newswitch.jp/p/51116"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "Telexistence於菲律賓設實體AI資料收集基地",
+      "score": 28,
+      "reason": "海外資料基地，具體佈局但規模有限",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 20:00:07",
+      "titles": [
+        "新興テレイグジスタンス、フィリピンでフィジカルAIのデータ収集拠点 20:44"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC178LH0X11C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "富士軟片等開發影像診斷輔助AI",
-      "score": 22,
-      "reason": "醫療AI應用，非電子核心業務",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 17:30:21",
-      "titles": [
-        "画像診断の支援AI、医師と同時解析 富士フイルムなど規制緩和にらむ 18:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC179FE0X11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "美國半導體出口規制衝擊稀土市場",
-      "score": 20,
-      "reason": "出口管制政策影響供應鏈，非新措施",
+      "event": "美國對日半導體出口規製成稀土股漲跌導火線",
+      "score": 25,
+      "reason": "地緣政治評論，無具體政策出爐",
       "tags": [
         "電子政策",
         "供應鏈"
@@ -165,50 +188,12 @@
       ]
     },
     {
-      "event": "新興公司在菲律賓設實體AI資料中心",
-      "score": 20,
-      "reason": "海外資料收集據點，規模有限",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 20:00:07",
-      "titles": [
-        "新興テレイグジスタンス、フィリピンでフィジカルAIのデータ収集拠点 20:44"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUC178LH0X11C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "朝日電子遠隔操作機器人kubi 2.0實現國內生產",
-      "score": 20,
-      "reason": "小型機器人產品國產化，產業影響力有限",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 11:00:12",
-      "titles": [
-        "アサヒ電子、遠隔操作ロボット「kubi 2.0」が国内生産へ AIエージェント連携に対応、教育や医療での活用も想定"
-      ],
-      "urls": [
-        "https://ai.watch.impress.co.jp/docs/news/2167746.html"
-      ],
-      "sources": [
-        "impress"
-      ]
-    },
-    {
-      "event": "Google遭網路攻擊Gemini程式碼外洩",
-      "score": 18,
+      "event": "Google遭網路攻擊，Gemini AI模型程式碼外洩",
+      "score": 22,
       "reason": "AI軟體安全事件，非硬體製造",
-      "tags": [],
+      "tags": [
+        "AI算力"
+      ],
       "coherent": true,
       "size": 3,
       "max_crawled_at": "2026-12-31 08:00:58",
@@ -229,89 +214,11 @@
       ]
     },
     {
-      "event": "實體AI擴充至人力服務與資料收集",
-      "score": 18,
-      "reason": "實體AI應用趨勢，缺乏具體承諾",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 05:30:10",
-      "titles": [
-        "急拡大するフィジカルAI、人に応用…データ収集しサービス最適化"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51239"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "2027年技術趨勢：半導體與防衛勝機",
-      "score": 15,
-      "reason": "年度技術趨勢預測，無具體事件",
-      "tags": [
-        "半導體"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 07:30:36",
-      "titles": [
-        "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説"
-      ],
-      "urls": [
-        "https://www.itmedia.co.jp/business/articles/2612/30/news001.html"
-      ],
-      "sources": [
-        "itmedia"
-      ]
-    },
-    {
-      "event": "AI機器人安全標準能否成日本勝機",
-      "score": 15,
-      "reason": "評論性文章，無具體事件",
-      "tags": [
-        "機器人"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 05:30:08",
-      "titles": [
-        "AIロボット、「安全」は日本の勝ち筋になるか"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51233"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "非鐵金屬銅精礦事業整合對抗中國",
-      "score": 15,
-      "reason": "銅精礦屬上游材料，非電子核心",
-      "tags": [],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 05:30:08",
-      "titles": [
-        "非鉄業界の再編進む…「銅精鉱」事業統合加速、中国勢に対抗"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51234"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "AI特需下半導體裝置與企業獲利分析",
-      "score": 12,
+      "event": "AI半導體需求熱潮下企業獲利盤點",
+      "score": 22,
       "reason": "年度回顧文章，非具體事件",
       "tags": [
-        "半導體設備"
+        "半導體"
       ],
       "coherent": false,
       "size": 2,
@@ -330,9 +237,172 @@
       ]
     },
     {
+      "event": "非鐵金屬產業銅精礦事業整合加速對抗中國",
+      "score": 22,
+      "reason": "上游金屬整併，非電子核心領域",
+      "tags": [
+        "供應鏈"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 05:30:08",
+      "titles": [
+        "非鉄業界の再編進む…「銅精鉱」事業統合加速、中国勢に対抗"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51234"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "遠端操作機器人kubi 2.0將國內生產",
+      "score": 22,
+      "reason": "小型機器人量產，規模與指標性有限",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 11:00:12",
+      "titles": [
+        "アサヒ電子、遠隔操作ロボット「kubi 2.0」が国内生産へ AIエージェント連携に対応、教育や医療での活用も想定"
+      ],
+      "urls": [
+        "https://ai.watch.impress.co.jp/docs/news/2167746.html"
+      ],
+      "sources": [
+        "impress"
+      ]
+    },
+    {
+      "event": "AI機器人安全標準能否成為日本致勝關鍵",
+      "score": 20,
+      "reason": "產業評論文章，無具體事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 05:30:08",
+      "titles": [
+        "AIロボット、「安全」は日本の勝ち筋になるか"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51233"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "實體AI快速擴張，資料收集驅動服務最佳化",
+      "score": 20,
+      "reason": "產業趨勢概述，無具體事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 05:30:10",
+      "titles": [
+        "急拡大するフィジカルAI、人に応用…データ収集しサービス最適化"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51239"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "2027年技術趨勢十大展望（半導體・防衛・宇宙）",
+      "score": 18,
+      "reason": "預測展望文章，無具體事件",
+      "tags": [
+        "半導體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 07:30:36",
+      "titles": [
+        "【2027年の技術トレンド10選】　半導体、防衛、宇宙……日本の勝機は？　OpenAIに出資した米投資家が解説"
+      ],
+      "urls": [
+        "https://www.itmedia.co.jp/business/articles/2612/30/news001.html"
+      ],
+      "sources": [
+        "itmedia"
+      ]
+    },
+    {
+      "event": "富士軟片等推AI影像診斷，瞄準法規鬆綁",
+      "score": 18,
+      "reason": "醫療AI屬軟性應用，對電子供應鏈影響有限",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 17:30:21",
+      "titles": [
+        "画像診断の支援AI、医師と同時解析 富士フイルムなど規制緩和にらむ 18:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC179FE0X11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "2026年產業政策與科技年度回顧文章選",
+      "score": 15,
+      "reason": "年度回顧彙編，非單一事件",
+      "tags": [
+        "電子政策"
+      ],
+      "coherent": false,
+      "size": 2,
+      "max_crawled_at": "2026-12-31 05:30:08",
+      "titles": [
+        "国産ドローン本腰・EV補助金…2026年に注目を集めた「産業政策」記事３選",
+        "凧揚げ発電・ペロブス電池・核融合…2026年に注目を集めた「テック」記事３選"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51149",
+        "https://newswitch.jp/p/51146"
+      ],
+      "sources": [
+        "newswitch",
+        "newswitch"
+      ]
+    },
+    {
+      "event": "H3火箭新型態升空，民間化商用元年",
+      "score": 15,
+      "reason": "火箭商業化進展，非電子核心環節",
+      "tags": [
+        "防衛宇宙"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 14:30:30",
+      "titles": [
+        "H3新形態打ち上げ、民間移行で商用化…26年は宇宙開発変革の年だった"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51165"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
       "event": "村田製作所市值暴增63%達10兆日圓",
       "score": 12,
-      "reason": "被動元件大廠市值暴增，屬股價事件",
+      "reason": "被動元件大廠市值暴增，屬股價表現",
       "tags": [
         "電子零組件"
       ],
@@ -350,7 +420,7 @@
       ]
     },
     {
-      "event": "村田製作所遭疑不正存取恐個資外洩",
+      "event": "村田製作所遭不正存取，個資恐外洩",
       "score": 10,
       "reason": "被動元件大廠資安事件，非結構性影響",
       "tags": [
@@ -373,54 +443,13 @@
       ]
     },
     {
-      "event": "2026年產業政策與科技年度回顧",
+      "event": "資料中心與地方共生，JANA-Riner談區域共存",
       "score": 8,
-      "reason": "年度回顧文章，非具體事件",
-      "tags": [],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2026-12-31 05:30:08",
-      "titles": [
-        "国産ドローン本腰・EV補助金…2026年に注目を集めた「産業政策」記事３選",
-        "凧揚げ発電・ペロブス電池・核融合…2026年に注目を集めた「テック」記事３選"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51149",
-        "https://newswitch.jp/p/51146"
-      ],
-      "sources": [
-        "newswitch",
-        "newswitch"
-      ]
-    },
-    {
-      "event": "H3火箭新構型發射與民間商用化進展",
-      "score": 8,
-      "reason": "火箭商用化年度回顧，無具體電子事件",
-      "tags": [
-        "防衛宇宙"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 14:30:30",
-      "titles": [
-        "H3新形態打ち上げ、民間移行で商用化…26年は宇宙開発変革の年だった"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51165"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "資料中心與地方共生議題訪談",
-      "score": 5,
-      "reason": "資料中心議題訪談，無具體投資事件",
+      "reason": "資料中心營運訪談，無具體投資承諾",
       "tags": [
         "AI算力"
       ],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-30 16:00:34",
       "titles": [
@@ -434,31 +463,11 @@
       ]
     },
     {
-      "event": "產業界加速擴大再生能源使用",
-      "score": 5,
-      "reason": "產業界再生能源趨勢，無具體製造事件",
-      "tags": [
-        "太陽能"
-      ],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 05:30:08",
-      "titles": [
-        "化石燃料依存、日本の弱点浮き彫り…産業界、再生エネ拡大へ熱量高める"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51268"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "Sakana AI執行長談製造業AI應用",
-      "score": 3,
-      "reason": "AI軟體公司CEO訪談，非硬體事件",
+      "event": "Sakana AI執行長：製造業匯入AI提效",
+      "score": 6,
+      "reason": "AI新創CEO訪談，屬軟體應用層",
       "tags": [],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-30 04:00:15",
       "titles": [
@@ -472,27 +481,47 @@
       ]
     },
     {
-      "event": "日經汽車科技文章精選 roundup",
-      "score": 0,
-      "reason": "文章精選連結，非具體產業事件",
+      "event": "產業界提高用能，加速再生能源擴張",
+      "score": 5,
+      "reason": "總體能源政策，與電子供應鏈間接",
       "tags": [],
-      "coherent": false,
+      "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-30 08:30:21",
+      "max_crawled_at": "2026-12-31 05:30:08",
       "titles": [
-        "NIKKEI Mobility BYDラッコ解剖 読まれた記事〜テクノロジー編"
+        "化石燃料依存、日本の弱点浮き彫り…産業界、再生エネ拡大へ熱量高める"
       ],
       "urls": [
-        "https://www.nikkei.com/prime/mobility/article/DGXZQOUC226SB0S6A221C2000000"
+        "https://newswitch.jp/p/51268"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "鎧俠四日市廠區與三菱UFJ存款專題",
+      "score": 5,
+      "reason": "媒體專題報導，非具體產業事件",
+      "tags": [
+        "記憶體"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 04:00:33",
+      "titles": [
+        "キオクシアと富の新景色、三菱UFJの預金･･･金融PLUS読まれた5本"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUB291790Z21C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
       ]
     },
     {
-      "event": "日經科技前瞻訪談精選（核融合・索尼AI）",
-      "score": 0,
-      "reason": "訪談精選連結，無具體產業事件",
+      "event": "日經Tech Foresight精選訪談集",
+      "score": 3,
+      "reason": "訪談合集，無具體產業事件",
       "tags": [],
       "coherent": false,
       "size": 1,
@@ -502,24 +531,6 @@
       ],
       "urls": [
         "https://www.nikkei.com/prime/tech-foresight/article/DGXZQOUC251NJ0V21C26A2000000"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "日經金融與科技文章精選連結",
-      "score": 0,
-      "reason": "文章精選連結，非具體產業事件",
-      "tags": [],
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 04:00:33",
-      "titles": [
-        "キオクシアと富の新景色、三菱UFJの預金･･･金融PLUS読まれた5本"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOUB291790Z21C26A2000000/"
       ],
       "sources": [
         "nikkei_jp"
