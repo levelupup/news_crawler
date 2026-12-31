@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 10:00:01",
+  "generated": "2026-12-31 22:00:00",
   "window_days": 2,
   "sources": [
     "business_standard",
@@ -8,38 +8,403 @@
     "livemint",
     "moneycontrol"
   ],
-  "input_titles": 281,
-  "events": 37,
+  "input_titles": 406,
+  "events": 48,
   "timings_seconds": {
-    "stage1_cluster": 11.2,
-    "stage2_name_score": 44.1,
-    "total": 55.3
+    "stage1_cluster": 13.4,
+    "stage2_name_score": 48.6,
+    "total": 62.0
   },
-  "gated_out": 21,
+  "gated_out": 26,
   "score_floor": 40,
   "stories": [
     {
-      "event": "Dixon Tech終止與HKC顯示器合資，擬獨立自建產線",
+      "event": "Assam政府批准₹1,618億半導體及國防設施投資",
+      "score": 75,
+      "score_model": 72,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "independent_outlets": 4,
+      "mirror_urls": 1,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-31",
+      "recur_days": 1,
+      "reason": "邦政府批准具體投資，含SiC及國防設施",
+      "coherent": true,
+      "size": 5,
+      "max_crawled_at": "2026-12-31 14:30:29",
+      "titles": [
+        "Assam Cabinet Approves Rs 1,618-Crore Semiconductor Plant In Dibrugarh, Defence Facility In Sonapur - NDTV",
+        "Assam approves ₹1,618-crore semiconductor wafer plant in Dibrugarh - electronics.economictimes.indiatimes.com",
+        "Assam says chip exports will start in April 2027, but the plant will not make wafers · Business Upturn",
+        "Assam Approves Investments for Facilities across Defence and SiC - Bisinfotech",
+        "Assam to start exporting chips from Tata's Jagiroad plant in April 2027"
+      ],
+      "urls": [
+        "https://www.ndtv.com/india-news/assam-cabinet-approves-rs-1-618-crore-semiconductor-plant-in-dibrugarh-defence-facility-in-sonapur-12527466",
+        "https://electronics.economictimes.indiatimes.com/news/manufacturing/assam-approves-1618-crore-semiconductor-wafer-plant-in-dibrugarh/137156772",
+        "https://businessupturn.com/technology/assam-says-chip-exports-will-start-in-april-2027-but-the-plant-will-not-make-wafers/",
+        "https://www.bisinfotech.com/assam-cabinet-approves-rs-1618-crore-projects-including-integrated-defence-and-semiconductor-manufacturing-facilities/",
+        "https://semiconweekly.in/story-assam-chip-exports-april-2027"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "政府：110家晶片設計新創及MSME獲DLI計劃支持",
+      "score": 72,
+      "score_model": 62,
+      "breadth_bonus": 10,
+      "recur_penalty": 0,
+      "independent_outlets": 15,
+      "mirror_urls": 1,
+      "recur_flag": "new",
+      "recur_first_seen": "2026-08-15",
+      "recur_days": 70,
+      "reason": "半導體設計激励計劃具體成果，國家級方案",
+      "coherent": true,
+      "size": 18,
+      "max_crawled_at": "2026-12-31 20:30:09",
+      "titles": [
+        "110 chip design start-ups, MSMEs receive support under semiconductor incentive scheme: Govt",
+        "India Supports 110 Chip Design Startups Under ₹1,000 Crore DLI Scheme - Lapaas Voice",
+        "India’s Chip Dreams Gain Momentum, ₹1,000 Crore Semiconductor Scheme Backs 110 Startups & MSMEs",
+        "110 chip design startups, MSMEs receive support under semiconductor incentive scheme: Govt - ET Manufacturing",
+        "110 chip design startups, MSMEs receive support under semiconductor incentive scheme: Govt - cfo.economictimes.indiatimes.com",
+        "110 chip design startups, MSMEs receive support under semiconductor incentive scheme: Govt - The Tribune",
+        "India Supports 110 Chip Designers Under Incentive Scheme - GK Today",
+        "Government Steps Up Support for Deep Tech Startups with AI, Semiconductor and Funding Schemes",
+        "Semicon 2.0 Design Pillar Focuses On Homegrown Chips And Indian-owned IP - BW Businessworld",
+        "Top semiconductor design trends to watch in 2027",
+        "India's chip startups gear up for more tape-outs, foreign capital in 2027 - Moneycontrol.com",
+        "India's semiconductor startups attract foreign investors as 2027 nears - NewsBytes",
+        "India's ₹1,000 Crore DLI Scheme Backs 110 Chip Design Start-ups and MSMEs — Chip Dispatch",
+        "Building a Globally Competitive Semiconductor Industry in India | Akka IAS",
+        "India's semiconductor movement: Moving from services to deep-tech leadership - ET Manufacturing",
+        "India 2027 Semiconductor Outlook: CG Semi, Kaynes & L&T 1,200V SiC",
+        "MeitY's Rs 490 crore GENESIS scheme supports over 610 startups across India"
+      ],
+      "urls": [
+        "https://www.aninews.in/news/business/110-chip-design-startups-msmes-receive-support-under-semiconductor-incentive-scheme-govt20261231084109/",
+        "https://www.thehindubusinessline.com/info-tech/110-chip-design-start-ups-msmes-receive-support-under-semiconductor-incentive-scheme-govt/article71875255.ece",
+        "https://lapaasvoice.com/india-supports-110-chip-design-startups-under-%E2%82%B91000-crore-dli-scheme",
+        "https://www.freepressjournal.in/business/indias-chip-dreams-gain-momentum-1000-crore-semiconductor-scheme-backs-110-startups-msmes",
+        "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/110-chip-design-startups-msmes-receive-support-under-semiconductor-incentive-scheme-govt/137187883",
+        "https://cfo.economictimes.indiatimes.com/news/policy/110-chip-design-startups-msmes-receive-support-under-semiconductor-incentive-scheme-govt/137186898",
+        "https://www.tribuneindia.com/news/business/110-chip-design-startups-msmes-receive-support-under-semiconductor-incentive-scheme-govt/",
+        "https://www.gktoday.in/india-supports-110-chip-designers-under-incentive-scheme/",
+        "https://www.autocarpro.in/news/government-steps-up-support-for-deep-tech-startups-with-ai-semiconductor-and-funding-schemes-136926",
+        "https://www.businessworld.in/article/semicon-2-0-design-pillar-focuses-on-homegrown-chips-and-indian-owned-ip-640783",
+        "https://www.dqindia.com/semiconductors/top-semiconductor-design-trends-to-watch-in-2027-12965439",
+        "https://www.moneycontrol.com/news/business/startup/india-s-chip-startups-gear-up-for-more-tape-outs-foreign-capital-in-2027-14114621.html",
+        "https://www.newsbytesapp.com/news/business/indias-semiconductor-startups-attract-foreign-investors-as-2027-nears/tldr",
+        "https://chipdispatch.com/articles/india-backs-as-many-as-110-chip-design-firms-via-1-000-crore-dli",
+        "https://akkaias.com/building-a-globally-competitive-semiconductor-industry-in-india/",
+        "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/indias-semiconductor-movement-moving-from-services-to-deep-tech-leadership/137195134",
+        "https://www.collegesimplified.in/blogs/india-2027-semiconductor-outlook-cg-semi-kaynes-osat-lt-1200v-sic-mosfet",
+        "https://www.storyboard18.com/digital/meity-backs-over-610-startups-under-genesis-scheme-ws-l-117774.htm"
+      ],
+      "sources": [
+        "india_electronics",
+        "hindubusinessline",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "PLI計劃吸引₹5,491億投資，四企業建40GWh產能",
       "score": 66,
       "score_model": 60,
+      "breadth_bonus": 6,
+      "recur_penalty": 0,
+      "independent_outlets": 7,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-30",
+      "recur_days": 1,
+      "reason": "電池PLI具體投資與產能，國家級計劃",
+      "coherent": true,
+      "size": 8,
+      "max_crawled_at": "2026-12-31 18:00:34",
+      "titles": [
+        "India-made Battery Ecosystem Set To Scale Up With Four Firms Building 40 GWh Capacity - ETV Bharat",
+        "India-made battery ecosystem poised to take off with 4 firms setting up 40GWh capacity - tennews.in",
+        "India-made battery ecosystem poised to take off with 4 firms setting up 40GWh capacity",
+        "Battery PLI Scheme Secures ₹5,491 Crore Investment, India Charges Ahead In Energy Storage",
+        "Battery manufacturing under PLI scheme attracts investment of Rs 5,491 crore: Govt",
+        "India’s EV Battery Bottleneck: 4 GWh Installed Against 236 GWh Demand by 2032 - Autocar Professional",
+        "Cost disadvantage threatens India's battery manufacturing ambitions",
+        "PLI-Auto, PM E-DRIVE boost Tamil Nadu's electric mobility ecosystem"
+      ],
+      "urls": [
+        "https://www.etvbharat.com/en/bharat/india-made-battery-ecosystem-set-to-scale-up-with-four-firms-building-40-gwh-capacity-enn26122907980",
+        "https://tennews.in/india-made-battery-ecosystem-poised-to-take-off-with-4-firms-setting-up-40gwh-capacity/",
+        "https://cfo.economictimes.indiatimes.com/news/news/india-made-battery-ecosystem-poised-to-take-off-with-4-firms-setting-up-40gwh-capacity/137156924",
+        "https://www.freepressjournal.in/business/battery-pli-scheme-secures-5491-crore-investment-india-charges-ahead-in-energy-storage",
+        "https://www.tribuneindia.com/news/business/battery-manufacturing-under-pli-scheme-attracts-investment-of-rs-5491-crore-govt/",
+        "https://www.autocarpro.in/news/indias-ev-battery-bottleneck-4-gwh-installed-against-236-gwh-demand-by-2032-136924",
+        "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
+        "https://www.thehindubusinessline.com/economy/policy/pli-auto-pm-e-drive-boost-tamil-nadus-electric-mobility-ecosystem/article71871292.ece"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "政府：ECMS預計產值₹5.73兆、創造81,755就業",
+      "score": 62,
+      "score_model": 52,
+      "breadth_bonus": 10,
+      "recur_penalty": 0,
+      "independent_outlets": 31,
+      "mirror_urls": 4,
+      "recur_flag": "new",
+      "recur_first_seen": "2026-08-17",
+      "recur_days": 9,
+      "reason": "國家級電子元件計劃預測，屬政策意圖",
+      "coherent": true,
+      "size": 45,
+      "max_crawled_at": "2026-12-31 21:00:27",
+      "titles": [
+        "ECMS Projects to Generate Rs 5.73 Lakh Crore and 81,755 Direct Jobs | Asianet Newsable",
+        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt - The Tribune",
+        "ECMS Projects To Generate Rs 5.73 Lakh Crore And 81,755 Direct Jobs",
+        "Electronics component scheme projects to generate Rs 5.73 lakh crore in production - The HinduBusinessLine",
+        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt - english.punjabkesari.com",
+        "Electronics component scheme to create over 81,700 jobs: Govt",
+        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: JItin Pr.. - ETHRWorld",
+        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: Jitin Pr.. - ET Government",
+        "India's Electronics Exports Reach USD 45.59 Billion In Apr-Nov, Industry Projects USD 60 Billion In FY27",
+        "India's Rs 40,000 crore electronics component scheme could create over 81,000 direct jobs - The Economic Times",
+        "ECMS Will Generate More Than 81,000 Direct Jobs: Govt - Electronics For You BUSINESS",
+        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: Jitin Pr.. - ET Manufacturing",
+        "India Set to Cross $60 Billion in Electronics Exports in FY27 as Chip Units Start",
+        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: JItin Pr.. - ET Telecom",
+        "India's Electronics Exports Soar, Policies Drive Value Growth",
+        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: JItin Pr.. - electronics.economictimes.indiatimes.com",
+        "India's Electronics Exports Reach Record ₹4.24 Lakh Crore in Fiscal Year 2025-26 - The Morning Voice",
+        "India expands electronics scheme to create jobs, boost output",
+        "Policies put electronics sector in top gear in 2026, exports to cross $60B | Communications Today",
+        "Government approves 29 more proposals under the Electronics Component Manufacturing Scheme (ECMS)",
+        "India’s electronics exports race towards $60 billion as policy push changes the game - The Pamphlet",
+        "India's Electronics Exports surge to ₹4.24 lakh crore in 2025-26",
+        "India's Electronics Exports Surge Over Threefold To Rs 4.24 Lakh Crore In Five Years: Govt | Nation",
+        "India's Electronics Exports Surge 30% To Rs 4.24 Lakh Cr In FY26 - BW Businessworld",
+        "India's Electronics Exports Triple in Five Years, Reach ₹4.24 Lakh Crore: Government | Bumppy",
+        "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27 | Communications Today",
+        "Behind the News: India’s Electronics Exports Surge to Rs. 4.24 Lakh Crore in 2025-26 - Jharkhand State News",
+        "India’s Electronics Exports Reach ₹4.24 Lakh Crore in 2025-26 - www.newsage.in",
+        "PLI Schemes Drive 7-Fold Growth in Electronics Production and 11-Fold Rise in Exports Over the Last Decade - Bisinfotech",
+        "Electronics PLI Scheme Exceeds Investment And Export Targets By 2026 | Asianet Newsable",
+        "India’s Electronics Exports surge to ₹4.24 lakh crore in 2025-26 - India Shipping News",
+        "India’s electronics exports reach $45.59 billion in eight months as full-year forecast tops $60 billion - Maritime Gateway",
+        "India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26 - A2Z Taxcorp LLP",
+        "Industry: 2027 must be the year India's chip plans deliver",
+        "AI, Semiconductor Push and Record Electronics Exports Shape India’s Digital Progress in 2026 - Kashmir Convener",
+        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt - https://www.indiagazette.com/",
+        "Export: FTAs facilitate greater market access foe electronics – Fiinews",
+        "MeitY review cites AI, semiconductor and electronics gains in 2026",
+        "India's Digital Push Moves from Foundations to Delivery in 2026",
+        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt",
+        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt - ANI News",
+        "India's electronics component scheme to generate ₹5.73 lakh crore, create 81,700 jobs | News Minimalist",
+        "PLI paradox: Mobile phone success masks wider manufacturing shortfalls - Business Standard",
+        "Electronics PLI Scheme Exceeds Investment And Export Targets By 2026",
+        "Despite global turmoil, India's exports surge ahead"
+      ],
+      "urls": [
+        "https://newsable.asianetnews.com/business/ecms-projects-to-generate-rs-5-73-lakh-crore-and-81-755-direct-jobs-articleshow-1cc0iph",
+        "https://www.tribuneindia.com/news/domestic-component-production/electronics-component-scheme-to-generate-rs-5-73-lakh-crore-in-production-create-over-81700-jobs-govt",
+        "https://menafn.com/1112180350/ECMS-Projects-To-Generate-Rs-573-Lakh-Crore-And-81755-Direct-Jobs",
+        "https://www.thehindubusinessline.com/info-tech/ecms-clears-118-projects-across-16-states-expects-81755-direct-jobs/article71872204.ece",
+        "https://english.punjabkesari.com/business/electronics-component-scheme-to-generate-rs-5-73-lakh-crore-in-production-create-over-81700-jobs-govt",
+        "https://www.edexlive.com/news/electronics-component-scheme-to-generate-rs-5-73-lakh-crore-in-production-create-over-81-700-jobs-govt",
+        "https://hr.economictimes.indiatimes.com/amp/news/industry/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137171722",
+        "https://government.economictimes.indiatimes.com/amp/news/technology/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137175431",
+        "https://menafn.com/1112177877/Indias-Electronics-Exports-Reach-USD-4559-Billion-In-Apr-Nov-Industry-Projects-USD-60-Billion-In-FY27",
+        "https://m.economictimes.com/news/economy/policy/indias-rs-40000-crore-electronics-component-scheme-could-create-over-81000-direct-jobs/articleshow/137166865.cms",
+        "https://www.electronicsforyou.biz/industry-buzz/ecms-will-generate-more-than-81000-direct-jobs-govt/",
+        "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137172518",
+        "https://circuitdigest.com/news/india-set-to-cross-60-billion-in-electronics-exports-in-fy27-as-chip-units-start",
+        "https://telecom.economictimes.indiatimes.com/news/ecms-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137168043",
+        "https://money.rediff.com/news/market/indian-electronics-exports-to-cross-60b-by-fy27-end/61001720261229",
+        "https://electronics.economictimes.indiatimes.com/news/components-hardware/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137168164",
+        "https://tmv.in/article/indias-electronics-exports-reach-record-424-lakh-crore-in-fiscal-year-2025-26",
+        "https://www.newsbytesapp.com/news/business/india-expands-electronics-scheme-to-create-jobs-boost-output/tldr",
+        "https://www.communicationstoday.co.in/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b/",
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247040&reg=3&lang=2",
+        "https://thepamphlet.in/indias-electronics-exports-race-towards-60-billion-as-policy-push-changes-the-game/",
+        "https://indiashippingnews.com/export/indias-electronics-exports-surge-to-₹4-24-lakh-crore-in-2025-26/",
+        "https://ommcomnews.com/india-news/indias-electronics-exports-surge-over-threefold-to-rs-4-24-lakh-crore-in-five-years-govt/",
+        "https://www.businessworld.in/article/india-s-electronics-exports-surge-30-to-rs-4-24-lakh-cr-in-fy26-640556",
+        "https://www.bumppy.com/news/business/indias-electronics-exports-triple-in-five-years-reach-424-lakh-crore-government",
+        "https://www.communicationstoday.co.in/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b-by-end-of-fy27/",
+        "https://jharkhandstatenews.com/article/top-stories/12559/behind-the-news-indias-electronics-exports-surge-to-rs-424-lakh-crore-in-2025-26",
+        "https://www.newsage.in/indias-electronics-exports-2025-26/",
+        "https://www.bisinfotech.com/pli-schemes-drive-7-fold-growth-in-electronics-production-and-11-fold-rise-in-exports-over-the-last-decade/",
+        "https://newsable.asianetnews.com/business/electronics-pli-scheme-exceeds-investment-and-export-targets-by-2026-articleshow-pgvay69",
+        "https://indiashippingnews.com/export/indias-electronics-exports-surge-to-%E2%82%B94-24-lakh-crore-in-2025-26/",
+        "https://www.maritimegateway.com/indias-electronics-exports-reach-45-59-billion-in-eight-months-as-full-year-forecast-tops-60-billion/",
+        "https://a2ztaxcorp.net/indias-electronics-exports-surge-to-%E2%82%B94-24-lakh-crore-in-2025-26/",
+        "https://semiconweekly.in/story-electronics-2027-execution",
+        "https://kashmirconvener.com/ai-semiconductor-push-and-record-electronics-exports-shape-indias-digital-progress-in-2026/",
+        "https://www.indiagazette.com/news/279533402/electronics-component-scheme-to-generate-rs-573-lakh-crore-in-production-create-over-81700-jobs-govt",
+        "https://fiinews.com/2026/12/31/export-ftas-facilitate-greater-market-access-foe-electronics/",
+        "https://indianopinion.org/meity-review-cites-ai-semiconductor-and-electronics-gains-in-2026",
+        "https://risingkashmir.com/opinion/indias-digital-push-moves-from-foundations-to-delivery-in-2026-12966191",
+        "https://www.aninews.in/news/business/electronics-component-scheme-to-generate-rs-573-lakh-crore-in-production-create-over-81700-jobs-govt20261230145652/",
+        "https://www.aninews.in/news/business/electronics-component-scheme-to-generate-rs-573-lakh-crore-in-production-create-over-81700-jobs-govt20261230145652",
+        "https://www.newsminimalist.com/articles/indias-electronics-component-scheme-to-generate-indian-rupee573-lakh-crore-create-81700-jobs-a2905a9d",
+        "https://www.business-standard.com/industry/news/pli-paradox-mobile-phone-success-masks-wider-manufacturing-shortfalls-126122901180_1.html",
+        "https://www.msn.com/en-in/news/other/electronics-pli-scheme-exceeds-investment-and-export-targets-by-2026/ar-AA2kBccS",
+        "https://www.bizzbuzz.news/national/despite-global-turmoil-indias-exports-surge-ahead-1422767"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "中國機械出口限制衝擊印度手機製造業",
+      "score": 61,
+      "score_model": 58,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "independent_outlets": 5,
+      "mirror_urls": 2,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-29",
+      "recur_days": 3,
+      "reason": "中國出口管制直接影響印度手機供應鏈",
+      "coherent": true,
+      "size": 9,
+      "max_crawled_at": "2026-12-31 21:00:27",
+      "titles": [
+        "How China's machinery export curbs threaten India's smartphone manufacturing ambitions: What it means for Dixon, Lava",
+        "China export curbs squeeze Dixon and Indian phone makers - machinetools.economictimes.indiatimes.com",
+        "China’s machinery curbs squeeze India’s handset makers - machinetools.economictimes.indiatimes.com",
+        "China export curbs squeeze India’s handset makers - machinetools.economictimes.indiatimes.com",
+        "India's electronics industry faces supply-chain risks amid China's export curbs - NewsBytes",
+        "Xi's China Tightens Export Curbs, Threatening India's Smartphone Boom? - Firstpost",
+        "After Dixon-HKC setback, electronics industry fears more China hurdles in 2027",
+        "BT ANALYSIS | Why Apple’s foldable iPhone skipped its manufacturing debut in India - Business Today"
+      ],
+      "urls": [
+        "https://www.msn.com/en-in/money/general/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava/ar-AA2kyiBn",
+        "https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html",
+        "https://machinetools.economictimes.indiatimes.com/news/capacity-expansion-order/china-export-curbs-squeeze-dixon-and-indian-phone-makers/137136574",
+        "https://machinetools.economictimes.indiatimes.com/news/capacity-expansion-order/chinas-machinery-curbs-squeeze-indias-handset-makers/137181496",
+        "https://machinetools.economictimes.indiatimes.com/news/capacity-expansion-order/china-export-curbs-squeeze-indias-handset-makers/137136768",
+        "https://www.newsbytesapp.com/news/business/china-s-export-restrictions-could-disrupt-india-s-electronics-manufacturing/story",
+        "https://www.firstpost.com/videos/vantage/xis-china-tightens-export-curbs-threatening-indias-smartphone-boom--vd2458845/",
+        "https://www.moneycontrol.com/technology/after-dixon-hkc-setback-electronics-industry-fears-more-china-hurdles-in-2027-article-14114430.html",
+        "https://www.businesstoday.in/technology/news/story/bt-analysis-why-apples-foldable-iphone-skipped-its-manufacturing-debut-in-india-576581-2026-12-31"
+      ],
+      "sources": [
+        "india_electronics",
+        "livemint",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "moneycontrol",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "Dixon Tech终止與HKC顯示器合資協議",
+      "score": 61,
+      "score_model": 55,
       "breadth_bonus": 6,
       "recur_penalty": 0,
       "independent_outlets": 8,
       "mirror_urls": 0,
       "recur_flag": "",
       "recur_first_seen": "2026-12-30",
-      "recur_days": 1,
-      "reason": "具體商業決定，影響印度顯示器自主",
+      "recur_days": 2,
+      "reason": "具體商業決策，影響印度顯示器國產化",
       "coherent": true,
-      "size": 9,
-      "max_crawled_at": "2026-12-31 09:00:26",
+      "size": 11,
+      "max_crawled_at": "2026-12-31 16:00:24",
       "titles": [
         "Dixon Technologies shares fall 12% after HKC JV termination - Multibagg AI",
         "Dixon terminates display unit JV pact with Chinese firm HKC Overseas",
+        "Dixon Technologies (India) Limited Ends HKC Display Venture - Multibagg AI",
         "Dixon Tech Shares Crash 10% After Ending China's HKC Joint Venture",
         "Dixon Technologies scraps HKC Overseas JV deal, pursues display manufacturing independently",
         "Dixon Technologies Ends Proposed HKC JV as Conditions Remain Unmet - Multibagg AI",
         "Dixon calls off HKC JV, to go solo on displays - The Economic Times",
+        "Dixon-HKC electronic display JV scrapped as China dilly-dallies on approvals - ET Manufacturing",
         "Dixon Technologies Terminates HKC Joint Venture; Shares Fall Around 5.1%",
         "Dixon Technologies shares plunge 14% as China’s HKC joint venture collapses; company to go solo on display manufacturing - SME Futures",
         "Dixon Retains Display Business Targets Despite Scrapped China JV - Bloomberg.com"
@@ -47,10 +412,12 @@
       "urls": [
         "https://www.multibagg.ai/market-pulse/articles/dixon-technologies-hkc-jv-termination",
         "https://www.thehindubusinessline.com/companies/dixon-terminates-display-unit-jv-pact-with-chinese-firm-hkc-overseas/article71872396.ece",
+        "https://www.multibagg.ai/market-pulse/articles/dixon-technologies-india-limited-ends-announcement",
         "https://lapaasvoice.com/dixon-tech-shares-crash-10-after-ending-chinas-hkc-joint-venture/",
         "https://askfuzz.ai/discover/news/companies/dixon-technologies-scraps-hkc-overseas-jv-deal",
         "https://www.multibagg.ai/market-pulse/articles/dixon-ends-hkc-joint-venture",
         "https://m.economictimes.com/industry/cons-products/electronics/dixon-calls-off-hkc-jv-to-go-solo-on-displays/articleshow/137149194.cms",
+        "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/dixon-hkc-electronic-display-jv-scrapped-as-china-dilly-dallies-on-approvals/137186824",
         "https://hdfcsky.com/news/dixon-technologies-shares-fall-after-hkc-joint-venture-termination",
         "https://smefutures.com/dixon-technologies-share-price-hkc-joint-venture/",
         "https://www.bloomberg.com/news/articles/2026-12-30/dixon-retains-display-business-targets-despite-scrapped-china-jv"
@@ -64,269 +431,23 @@
         "india_electronics",
         "india_electronics",
         "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "政府：電子元件計劃預計產值₹5.73萬億億、創8.17萬就業",
-      "score": 65,
-      "score_model": 55,
-      "breadth_bonus": 10,
-      "recur_penalty": 0,
-      "independent_outlets": 31,
-      "mirror_urls": 4,
-      "recur_flag": "new",
-      "recur_first_seen": "2026-08-17",
-      "recur_days": 8,
-      "reason": "PLI計劃官方預測，非具體落地",
-      "coherent": true,
-      "size": 48,
-      "max_crawled_at": "2026-12-31 09:30:08",
-      "titles": [
-        "ECMS Projects to Generate Rs 5.73 Lakh Crore and 81,755 Direct Jobs | Asianet Newsable",
-        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt - The Tribune",
-        "Electronics component scheme projects to generate Rs 5.73 lakh crore in production - The HinduBusinessLine",
-        "India's Electronics Exports Reach USD 45.59 Billion In Apr-Nov, Industry Projects USD 60 Billion In FY27",
-        "Electronics component scheme to create over 81,700 jobs: Govt",
-        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: JItin Pr.. - ETHRWorld",
-        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: Jitin Pr.. - ET Government",
-        "India Set to Cross $60 Billion in Electronics Exports in FY27 as Chip Units Start",
-        "India's Rs 40,000 crore electronics component scheme could create over 81,000 direct jobs - The Economic Times",
-        "India's Electronics Exports Soar, Policies Drive Value Growth",
-        "ECMS Will Generate More Than 81,000 Direct Jobs: Govt - Electronics For You BUSINESS",
-        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: Jitin Pr.. - ET Manufacturing",
-        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: JItin Pr.. - ET Telecom",
-        "India's Electronics Exports Reach Record ₹4.24 Lakh Crore in Fiscal Year 2025-26 - The Morning Voice",
-        "Electronics component scheme to generate ₹5.73 lakh crore in production, create over 81,700 jobs: JItin Pr.. - electronics.economictimes.indiatimes.com",
-        "Policies put electronics sector in top gear in 2026, exports to cross $60B | Communications Today",
-        "India’s electronics exports race towards $60 billion as policy push changes the game - The Pamphlet",
-        "India expands electronics scheme to create jobs, boost output",
-        "India's Electronics Exports Surge 30% To Rs 4.24 Lakh Cr In FY26 - BW Businessworld",
-        "Policies put electronics sector in top gear in 2026, exports to cross $60B by end of FY27 | Communications Today",
-        "India's Electronics Exports surge to ₹4.24 lakh crore in 2025-26",
-        "India's Electronics Exports Surge Over Threefold To Rs 4.24 Lakh Crore In Five Years: Govt | Nation",
-        "India's Electronics Exports Triple in Five Years, Reach ₹4.24 Lakh Crore: Government | Bumppy",
-        "Electronics PLI Scheme Exceeds Investment And Export Targets By 2026 | Asianet Newsable",
-        "India’s Electronics Exports Reach ₹4.24 Lakh Crore in 2025-26 - www.newsage.in",
-        "Behind the News: India’s Electronics Exports Surge to Rs. 4.24 Lakh Crore in 2025-26 - Jharkhand State News",
-        "India’s electronics exports reach $45.59 billion in eight months as full-year forecast tops $60 billion - Maritime Gateway",
-        "Industry: 2027 must be the year India's chip plans deliver",
-        "India’s Electronics Exports surge to ₹4.24 lakh crore in 2025-26 - India Shipping News",
-        "AI, Semiconductor Push and Record Electronics Exports Shape India’s Digital Progress in 2026 - Kashmir Convener",
-        "India’s Electronics Exports Surge to ₹4.24 Lakh Crore in 2025-26 - A2Z Taxcorp LLP",
-        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt - https://www.indiagazette.com/",
-        "MeitY review cites AI, semiconductor and electronics gains in 2026",
-        "India's Digital Push Moves from Foundations to Delivery in 2026",
-        "India-made Battery Ecosystem Set To Scale Up With Four Firms Building 40 GWh Capacity - ETV Bharat",
-        "PLI paradox: Mobile phone success masks wider manufacturing shortfalls - Business Standard",
-        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt",
-        "Electronics component scheme to generate Rs 5.73 lakh crore in production, create over 81,700 jobs: Govt - ANI News",
-        "India Electronics Exports 2026: India Electronics Exports Set to Cross $60 Billion in FY27 as New Policies Boost Manufacturing, ETManufacturing - EUROPE SAYS",
-        "Electronics PLI Scheme Exceeds Investment And Export Targets By 2026",
-        "India's electronics component scheme to generate ₹5.73 lakh crore, create 81,700 jobs | News Minimalist",
-        "India-made battery ecosystem poised to take off with 4 firms setting up 40GWh capacity - tennews.in",
-        "Despite global turmoil, India's exports surge ahead",
-        "Battery PLI Scheme Secures ₹5,491 Crore Investment, India Charges Ahead In Energy Storage",
-        "India-made battery ecosystem poised to take off with 4 firms setting up 40GWh capacity",
-        "Battery manufacturing under PLI scheme attracts investment of Rs 5,491 crore: Govt",
-        "Cost disadvantage threatens India's battery manufacturing ambitions",
-        "PLI-Auto, PM E-DRIVE boost Tamil Nadu's electric mobility ecosystem"
-      ],
-      "urls": [
-        "https://newsable.asianetnews.com/business/ecms-projects-to-generate-rs-5-73-lakh-crore-and-81-755-direct-jobs-articleshow-1cc0iph",
-        "https://www.tribuneindia.com/news/domestic-component-production/electronics-component-scheme-to-generate-rs-5-73-lakh-crore-in-production-create-over-81700-jobs-govt",
-        "https://www.thehindubusinessline.com/info-tech/ecms-clears-118-projects-across-16-states-expects-81755-direct-jobs/article71872204.ece",
-        "https://menafn.com/1112177877/Indias-Electronics-Exports-Reach-USD-4559-Billion-In-Apr-Nov-Industry-Projects-USD-60-Billion-In-FY27",
-        "https://www.edexlive.com/news/electronics-component-scheme-to-generate-rs-5-73-lakh-crore-in-production-create-over-81-700-jobs-govt",
-        "https://hr.economictimes.indiatimes.com/amp/news/industry/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137171722",
-        "https://government.economictimes.indiatimes.com/amp/news/technology/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137175431",
-        "https://circuitdigest.com/news/india-set-to-cross-60-billion-in-electronics-exports-in-fy27-as-chip-units-start",
-        "https://m.economictimes.com/news/economy/policy/indias-rs-40000-crore-electronics-component-scheme-could-create-over-81000-direct-jobs/articleshow/137166865.cms",
-        "https://money.rediff.com/news/market/indian-electronics-exports-to-cross-60b-by-fy27-end/61001720261229",
-        "https://www.electronicsforyou.biz/industry-buzz/ecms-will-generate-more-than-81000-direct-jobs-govt/",
-        "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137172518",
-        "https://telecom.economictimes.indiatimes.com/news/ecms-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137168043",
-        "https://tmv.in/article/indias-electronics-exports-reach-record-424-lakh-crore-in-fiscal-year-2025-26",
-        "https://electronics.economictimes.indiatimes.com/news/components-hardware/electronics-component-scheme-to-generate-5-73-lakh-crore-in-production-create-over-81700-jobs-jitin-prasada/137168164",
-        "https://www.communicationstoday.co.in/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b/",
-        "https://thepamphlet.in/indias-electronics-exports-race-towards-60-billion-as-policy-push-changes-the-game/",
-        "https://www.newsbytesapp.com/news/business/india-expands-electronics-scheme-to-create-jobs-boost-output/tldr",
-        "https://www.businessworld.in/article/india-s-electronics-exports-surge-30-to-rs-4-24-lakh-cr-in-fy26-640556",
-        "https://www.communicationstoday.co.in/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60b-by-end-of-fy27/",
-        "https://indiashippingnews.com/export/indias-electronics-exports-surge-to-₹4-24-lakh-crore-in-2025-26/",
-        "https://ommcomnews.com/india-news/indias-electronics-exports-surge-over-threefold-to-rs-4-24-lakh-crore-in-five-years-govt/",
-        "https://www.bumppy.com/news/business/indias-electronics-exports-triple-in-five-years-reach-424-lakh-crore-government",
-        "https://newsable.asianetnews.com/business/electronics-pli-scheme-exceeds-investment-and-export-targets-by-2026-articleshow-pgvay69",
-        "https://www.newsage.in/indias-electronics-exports-2025-26/",
-        "https://jharkhandstatenews.com/article/top-stories/12559/behind-the-news-indias-electronics-exports-surge-to-rs-424-lakh-crore-in-2025-26",
-        "https://www.maritimegateway.com/indias-electronics-exports-reach-45-59-billion-in-eight-months-as-full-year-forecast-tops-60-billion/",
-        "https://semiconweekly.in/story-electronics-2027-execution",
-        "https://indiashippingnews.com/export/indias-electronics-exports-surge-to-%E2%82%B94-24-lakh-crore-in-2025-26/",
-        "https://kashmirconvener.com/ai-semiconductor-push-and-record-electronics-exports-shape-indias-digital-progress-in-2026/",
-        "https://a2ztaxcorp.net/indias-electronics-exports-surge-to-%E2%82%B94-24-lakh-crore-in-2025-26/",
-        "https://www.indiagazette.com/news/279533402/electronics-component-scheme-to-generate-rs-573-lakh-crore-in-production-create-over-81700-jobs-govt",
-        "https://indianopinion.org/meity-review-cites-ai-semiconductor-and-electronics-gains-in-2026",
-        "https://risingkashmir.com/opinion/indias-digital-push-moves-from-foundations-to-delivery-in-2026-12966191",
-        "https://www.etvbharat.com/en/bharat/india-made-battery-ecosystem-set-to-scale-up-with-four-firms-building-40-gwh-capacity-enn26122907980",
-        "https://www.business-standard.com/industry/news/pli-paradox-mobile-phone-success-masks-wider-manufacturing-shortfalls-126122901180_1.html",
-        "https://www.aninews.in/news/business/electronics-component-scheme-to-generate-rs-573-lakh-crore-in-production-create-over-81700-jobs-govt20261230145652/",
-        "https://www.aninews.in/news/business/electronics-component-scheme-to-generate-rs-573-lakh-crore-in-production-create-over-81700-jobs-govt20261230145652",
-        "https://www.europesays.com/3476254/",
-        "https://www.msn.com/en-in/news/other/electronics-pli-scheme-exceeds-investment-and-export-targets-by-2026/ar-AA2kBccS",
-        "https://www.newsminimalist.com/articles/indias-electronics-component-scheme-to-generate-indian-rupee573-lakh-crore-create-81700-jobs-a2905a9d",
-        "https://tennews.in/india-made-battery-ecosystem-poised-to-take-off-with-4-firms-setting-up-40gwh-capacity/",
-        "https://www.bizzbuzz.news/national/despite-global-turmoil-indias-exports-surge-ahead-1422767",
-        "https://www.freepressjournal.in/business/battery-pli-scheme-secures-5491-crore-investment-india-charges-ahead-in-energy-storage",
-        "https://cfo.economictimes.indiatimes.com/news/news/india-made-battery-ecosystem-poised-to-take-off-with-4-firms-setting-up-40gwh-capacity/137156924",
-        "https://www.tribuneindia.com/news/business/battery-manufacturing-under-pli-scheme-attracts-investment-of-rs-5491-crore-govt/",
-        "https://www.thehindubusinessline.com/economy/cost-disadvantage-threatens-indias-battery-manufacturing-ambitions/article71869546.ece",
-        "https://www.thehindubusinessline.com/economy/policy/pli-auto-pm-e-drive-boost-tamil-nadus-electric-mobility-ecosystem/article71871292.ece"
-      ],
-      "sources": [
         "india_electronics",
         "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "Assam批准₹1,618億半導體晶圓廠落戶Dibrugarh",
-      "score": 63,
-      "score_model": 62,
-      "breadth_bonus": 1,
-      "recur_penalty": 0,
-      "independent_outlets": 3,
-      "mirror_urls": 1,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "州府批准具體晶圓廠投資，含國防設施",
-      "coherent": false,
-      "size": 4,
-      "max_crawled_at": "2026-12-31 01:30:34",
-      "titles": [
-        "Assam approves ₹1,618-crore semiconductor wafer plant in Dibrugarh - electronics.economictimes.indiatimes.com",
-        "Assam Cabinet Approves Rs 1,618-Crore Semiconductor Plant In Dibrugarh, Defence Facility In Sonapur - NDTV",
-        "Assam says chip exports will start in April 2027, but the plant will not make wafers · Business Upturn",
-        "Odisha receives investment proposals worth Rs 23,600 Cr in semiconductor sector - Industry Odisha"
-      ],
-      "urls": [
-        "https://electronics.economictimes.indiatimes.com/news/manufacturing/assam-approves-1618-crore-semiconductor-wafer-plant-in-dibrugarh/137156772",
-        "https://www.ndtv.com/india-news/assam-cabinet-approves-rs-1-618-crore-semiconductor-plant-in-dibrugarh-defence-facility-in-sonapur-12527466",
-        "https://businessupturn.com/technology/assam-says-chip-exports-will-start-in-april-2027-but-the-plant-will-not-make-wafers/",
-        "https://www.industryodisha.com/odisha-1/odisha-receives-investment-proposals-worth-rs-23600-cr-in-semiconductor-sector"
-      ],
-      "sources": [
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "中國機械出口管制威脅印度智慧機製造業",
-      "score": 61,
-      "score_model": 58,
-      "breadth_bonus": 3,
-      "recur_penalty": 0,
-      "independent_outlets": 4,
-      "mirror_urls": 1,
-      "recur_flag": "",
-      "recur_first_seen": "2026-12-29",
-      "recur_days": 2,
-      "reason": "出口管制直接衝擊印度手機供應鏈",
-      "coherent": true,
-      "size": 9,
-      "max_crawled_at": "2026-12-31 09:00:26",
-      "titles": [
-        "How China's machinery export curbs threaten India's smartphone manufacturing ambitions: What it means for Dixon, Lava",
-        "China export curbs squeeze Dixon and Indian phone makers - machinetools.economictimes.indiatimes.com",
-        "China export curbs squeeze India’s handset makers - machinetools.economictimes.indiatimes.com",
-        "Average selling price of smartphones up at ₹34,500 in 2026 from ₹14,500 in 2021: Govt - ET Manufacturing",
-        "Xi's China Tightens Export Curbs, Threatening India's Smartphone Boom? - Firstpost",
-        "After 2026's price shock, why smartphones, laptops, TVs and ACs could get costlier in 2027",
-        "Average selling price of smartphones up at  ₹34,500 in 2026 from  ₹14,500 in 2021: Govt",
-        "Chinese electronics brands defy India's electronics market slowdown with up to 66% revenue growth"
-      ],
-      "urls": [
-        "https://www.msn.com/en-in/money/general/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava/ar-AA2kyiBn",
-        "https://www.livemint.com/technology/how-china-s-machinery-export-curbs-threaten-india-s-smartphone-manufacturing-ambitions-what-it-means-for-dixon-lava-11798559220808.html",
-        "https://machinetools.economictimes.indiatimes.com/news/capacity-expansion-order/china-export-curbs-squeeze-dixon-and-indian-phone-makers/137136574",
-        "https://machinetools.economictimes.indiatimes.com/news/capacity-expansion-order/china-export-curbs-squeeze-indias-handset-makers/137136768",
-        "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/average-selling-price-of-smartphones-up-at-34500-in-2026-from-14500-in-2021-govt/137170842",
-        "https://www.firstpost.com/videos/vantage/xis-china-tightens-export-curbs-threatening-indias-smartphone-boom--vd2458845/",
-        "https://www.moneycontrol.com/news/consumer/2026-s-price-shock-sets-up-a-tougher-2027-for-india-s-consumer-tech-industry-14113632.html",
-        "https://www.livemint.com/technology/average-selling-price-of-smartphones-up-at-rs-34-500-in-2026-from-rs-14-500-in-2021-govt-11798633113734.html",
-        "https://economictimes.indiatimes.com/industry/cons-products/electronics/chinese-electronics-brands-defy-indias-electronics-market-slowdown-with-up-to-66-revenue-growth/articleshow/137180271.cms"
-      ],
-      "sources": [
-        "india_electronics",
-        "livemint",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "moneycontrol",
-        "livemint",
         "india_electronics"
       ]
     },
     {
       "event": "ICRA預測印度資料中心產能2029年翻倍至3.9GW",
-      "score": 55,
-      "score_model": 52,
+      "score": 58,
+      "score_model": 55,
       "breadth_bonus": 3,
       "recur_penalty": 0,
       "independent_outlets": 6,
       "mirror_urls": 0,
       "recur_flag": "",
       "recur_first_seen": "2026-12-30",
-      "recur_days": 1,
-      "reason": "大型預測含₹1.7萬億億投資，屬預測性質",
+      "recur_days": 2,
+      "reason": "大規模資料中心投資預測，₹1.7兆規模",
       "coherent": true,
       "size": 9,
       "max_crawled_at": "2026-12-31 03:30:56",
@@ -365,7 +486,41 @@
       ]
     },
     {
-      "event": "印度電子出口五年增三倍至₹4.24萬億億",
+      "event": "Brandworks於Gwalior奠基₹200億通訊製造廠",
+      "score": 53,
+      "score_model": 50,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "independent_outlets": 4,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "2026-12-31",
+      "recur_days": 1,
+      "reason": "具體投資奠基，通訊製造產能擴展",
+      "coherent": true,
+      "size": 4,
+      "max_crawled_at": "2026-12-31 14:00:54",
+      "titles": [
+        "Brandworks Technologies Lays Foundation for INR 200 Crore Telecom Manufacturing Facility at Asia's First TMZ in Gwalior - India's News.Net",
+        "Brandworks Technologies Lays Foundation for INR 200 Crore Telecom Manufacturing Facility at Asia's First TMZ in Gwalior - Big News Network.com",
+        "Brandworks Begins ₹200 Crore Telecom Manufacturing Project in Gwalior",
+        "Sparsh CCTV Advances Indigenous Manufacturing Ambitions with ₹332.6 Crore Investment in Telecom Manufacturing Zone, Gwalior"
+      ],
+      "urls": [
+        "https://www.indiasnews.net/news/279529323/brandworks-technologies-lays-foundation-for-inr-200-crore-telecom-manufacturing-facility-at-asia-first-tmz-in-gwalior",
+        "https://www.bignewsnetwork.com/news/279529323/brandworks-technologies-lays-foundation-for-inr-200-crore-telecom-manufacturing-facility-at-asia-first-tmz-in-gwalior",
+        "https://themachinemaker.com/news/brandworks-begins-₹200-crore-telecom-manufacturing-project-in-gwalior/",
+        "https://cxotoday.com/media-coverage/sparsh-cctv-advances-indigenous-manufacturing-ambitions-with-₹332-6-crore-investment-in-telecom-manufacturing-zone-gwalior/"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "政府：印度電子出口五年增三倍至₹4.24兆",
       "score": 49,
       "score_model": 48,
       "breadth_bonus": 1,
@@ -373,9 +528,9 @@
       "independent_outlets": 3,
       "mirror_urls": 0,
       "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "出口數據統計，非新政策或投資",
+      "recur_first_seen": "2026-12-31",
+      "recur_days": 1,
+      "reason": "電子出口具體數據，反映製造業增長",
       "coherent": true,
       "size": 4,
       "max_crawled_at": "2026-12-30 17:00:31",
@@ -399,96 +554,9 @@
       ]
     },
     {
-      "event": "Brandworks於Gwalior TMZ奠基₹200億電信製造廠",
-      "score": 49,
-      "score_model": 48,
-      "breadth_bonus": 1,
-      "recur_penalty": 0,
-      "independent_outlets": 3,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "具體奠基投資，規模中等",
-      "coherent": true,
-      "size": 3,
-      "max_crawled_at": "2026-12-30 19:00:08",
-      "titles": [
-        "Brandworks Technologies Lays Foundation for INR 200 Crore Telecom Manufacturing Facility at Asia's First TMZ in Gwalior - India's News.Net",
-        "Brandworks Technologies Lays Foundation for INR 200 Crore Telecom Manufacturing Facility at Asia's First TMZ in Gwalior - Big News Network.com",
-        "Brandworks Begins ₹200 Crore Telecom Manufacturing Project in Gwalior"
-      ],
-      "urls": [
-        "https://www.indiasnews.net/news/279529323/brandworks-technologies-lays-foundation-for-inr-200-crore-telecom-manufacturing-facility-at-asia-first-tmz-in-gwalior",
-        "https://www.bignewsnetwork.com/news/279529323/brandworks-technologies-lays-foundation-for-inr-200-crore-telecom-manufacturing-facility-at-asia-first-tmz-in-gwalior",
-        "https://themachinemaker.com/news/brandworks-begins-₹200-crore-telecom-manufacturing-project-in-gwalior/"
-      ],
-      "sources": [
-        "india_electronics",
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "Hirain與Spark Minda簽約合作開發印度車用電子",
-      "score": 39,
+      "event": "PHDCCI要求預算2027調高消費品進口關稅",
+      "score": 41,
       "score_model": 38,
-      "breadth_bonus": 1,
-      "recur_penalty": 0,
-      "independent_outlets": 2,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "車用電子合作，屬Adjacent工業+具體協議",
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-30 15:00:18",
-      "titles": [
-        "Hirain and Spark Minda Sign Agreement for Exploring India’s Automotive Manufacturing Industry - Bisinfotech",
-        "Spark Minda, Hirain To Work On Automotive Electronics For Indian Market - Electronics For You BUSINESS"
-      ],
-      "urls": [
-        "https://www.bisinfotech.com/hirain-and-spark-minda-sign-agreement-for-exploring-indias-automotive-manufacturing-industry/",
-        "https://www.electronicsforyou.biz/industry-buzz/spark-minda-hirain-to-work-on-automotive-electronics-for-indian-market/"
-      ],
-      "sources": [
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "印度五家企業將國產稀土磁鐵",
-      "score": 37,
-      "score_model": 42,
-      "breadth_bonus": 1,
-      "recur_penalty": 6,
-      "independent_outlets": 2,
-      "mirror_urls": 0,
-      "recur_flag": "followup",
-      "recur_first_seen": "2026-12-09",
-      "recur_days": 4,
-      "reason": "稀土磁鐵國產化，規模未明",
-      "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-31 06:00:44",
-      "titles": [
-        "India's Big Move Against China! 5 Companies Set To Manufacture Rare Earth Magnets At Home",
-        "Rare Earth Magnets: Can India Build Its Own Supply Chain for EVs and Defence?"
-      ],
-      "urls": [
-        "https://indianmasterminds.com/news/india-rare-earth-magnet-manufacturing-scheme-262555/",
-        "https://www.ibef.org/blogs/rare-earth-magnets-can-india-build-its-own-supply-chain-for-evs-and-defence"
-      ],
-      "sources": [
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "PHDCCI要求預算2027調高消費性電子進口關稅",
-      "score": 33,
-      "score_model": 30,
       "breadth_bonus": 3,
       "recur_penalty": 0,
       "independent_outlets": 4,
@@ -496,7 +564,7 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "業界訴求，非政府決定",
+      "reason": "業界向政府提出關稅建議，尚未成政策",
       "coherent": true,
       "size": 4,
       "max_crawled_at": "2026-12-31 02:00:25",
@@ -520,9 +588,40 @@
       ]
     },
     {
-      "event": "GTRI建議政府延長RoDTEP出口獎勵方案五年",
-      "score": 30,
-      "score_model": 30,
+      "event": "Aimtron Electronics獲68億盧比Edge AI及智慧能源訂單",
+      "score": 39,
+      "score_model": 38,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "independent_outlets": 3,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "印度EMS廠商具體訂單，規模偏小",
+      "coherent": true,
+      "size": 3,
+      "max_crawled_at": "2026-12-31 21:00:27",
+      "titles": [
+        "Aimtron Electronics Secures ₹68 Crore Orders in Edge AI and Smart Energy - Machine Maker",
+        "Aimtron Electronics secures ₹68 crore in orders across Edge AI, IIoT",
+        "Aimtron Electronics secures orders worth Rs 68 crore - Manufacturing Today India"
+      ],
+      "urls": [
+        "https://themachinemaker.com/news/aimtron-electronics-secures-%E2%82%B968-crore-orders-in-edge-ai-and-smart-energy/",
+        "https://electronics.economictimes.indiatimes.com/news/components-hardware/aimtron-electronics-secures-68-crore-in-orders-across-edge-ai-iiot/137188984",
+        "https://www.manufacturingtodayindia.com/aimtron-electronics-secures-orders"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "印度擬定電池儲能設備在地化規則，允許進口電芯",
+      "score": 38,
+      "score_model": 38,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "independent_outlets": 1,
@@ -530,48 +629,85 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "出口獎勵政策影響製造業成本結構",
+      "reason": "儲能設備在地化規則，屬製造業政策但規模有限",
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-30 15:30:48",
+      "max_crawled_at": "2026-12-31 18:00:34",
       "titles": [
-        "Govt should announce 5-yr extension of export incentive scheme RoDTEP: GTRI - Business Standard"
+        "India proposes local battery storage equipment rules, would allow imported cells"
       ],
       "urls": [
-        "https://www.business-standard.com/economy/news/govt-should-announce-5-yr-extension-of-export-incentive-scheme-rodtep-gtri-126123000398_1.html"
+        "https://economictimes.indiatimes.com/industry/renewables/india-proposes-local-battery-storage-equipment-rules-would-allow-imported-cells/articleshow/137188565.cms"
       ],
       "sources": [
         "india_electronics"
       ]
     },
     {
-      "event": "印度就出口商問題向中方反映市場准入壁壘",
-      "score": 29,
-      "score_model": 28,
+      "event": "五家企業將在印度國產稀土磁鐵",
+      "score": 37,
+      "score_model": 42,
       "breadth_bonus": 1,
-      "recur_penalty": 0,
+      "recur_penalty": 6,
       "independent_outlets": 2,
-      "mirror_urls": 2,
+      "mirror_urls": 0,
+      "recur_flag": "followup",
+      "recur_first_seen": "2026-12-09",
+      "recur_days": 4,
+      "reason": "稀土磁鐵國產化對EV及國防供應鏈重要",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-31 06:00:44",
+      "titles": [
+        "India's Big Move Against China! 5 Companies Set To Manufacture Rare Earth Magnets At Home",
+        "Rare Earth Magnets: Can India Build Its Own Supply Chain for EVs and Defence?"
+      ],
+      "urls": [
+        "https://indianmasterminds.com/news/india-rare-earth-magnet-manufacturing-scheme-262555/",
+        "https://www.ibef.org/blogs/rare-earth-magnets-can-india-build-its-own-supply-chain-for-evs-and-defence"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "印度在議會就出口問題向中方提出關切",
+      "score": 33,
+      "score_model": 30,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "independent_outlets": 4,
+      "mirror_urls": 1,
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "印中貿易壁壘影響出口导向製造",
-      "coherent": true,
-      "size": 4,
-      "max_crawled_at": "2026-12-30 18:00:11",
+      "reason": "混合多項貿易政策討論，無單一事件",
+      "coherent": false,
+      "size": 7,
+      "max_crawled_at": "2026-12-31 19:00:11",
       "titles": [
-        "India has flagged issues of exporters with China: Prasada - cfo.economictimes.indiatimes.com",
         "India Flags Exporter Issues with China on Market Access",
         "India's exports to China grow faster than imports, but trade deficit widens",
-        "India has flagged issues of exporters with China: Prasada"
+        "India has flagged issues of exporters with China: Prasada - cfo.economictimes.indiatimes.com",
+        "Don’t trade away ‘Make in India’: Why domestic manufacturing must take priority over free trade deals - The Economic Times",
+        "India-EU FTA Benefits for Electronics: Tariff Concessions and Market Access - India Briefing",
+        "Government in Parliament: Balancing raw material imports with Make in India using duties, PLI schemes - CNBC TV18",
+        "A New Gateway: India-EU FTA to open up opportunities in telecom and chip investments"
       ],
       "urls": [
-        "https://cfo.economictimes.indiatimes.com/amp/news/policy/india-has-flagged-issues-of-exporters-with-china-prasada/137156917",
         "https://money.rediff.com/news/market/india-flags-exporter-issues-with-china-on-market-access/61053820261229",
         "https://www.cnbctv18.com/economy/indias-exports-to-china-grow-faster-than-imports-but-trade-deficit-widens-20062404.htm",
-        "https://www.msn.com/en-in/news/other/india-has-flagged-issues-of-exporters-with-china-prasada/ar-AA2kzP03"
+        "https://cfo.economictimes.indiatimes.com/amp/news/policy/india-has-flagged-issues-of-exporters-with-china-prasada/137156917",
+        "https://m.economictimes.com/opinion/et-commentary/dont-trade-away-make-in-india-why-domestic-manufacturing-must-take-priority-over-free-trade-deals/articleshow/137177617.cms",
+        "https://www.india-briefing.com/news/india-eu-fta-electronics-sector-48403.html/",
+        "https://www.cnbctv18.com/business/government-in-parliament-balancing-raw-material-imports-with-make-in-india-using-duties-pli-schemes-20062371.htm",
+        "https://tele.net.in/special/a-new-gateway-india-eu-fta-to-open-up-opportunities-in-telecom-and-chip-investments-12963495"
       ],
       "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
         "india_electronics",
         "india_electronics",
         "india_electronics",
@@ -579,7 +715,93 @@
       ]
     },
     {
-      "event": "印度批准Starlink、Jio及OneWeb衛星互聯網服務",
+      "event": "印度電子出口預計FY27突破600億美元",
+      "score": 32,
+      "score_model": 35,
+      "breadth_bonus": 3,
+      "recur_penalty": 6,
+      "independent_outlets": 4,
+      "mirror_urls": 2,
+      "recur_flag": "followup",
+      "recur_first_seen": "2026-08-15",
+      "recur_days": 4,
+      "reason": "多篇不同主題評論彙編，無單一事件",
+      "coherent": false,
+      "size": 6,
+      "max_crawled_at": "2026-12-31 19:00:11",
+      "titles": [
+        "Why China is trying to strangle India’s smartphone manufacturing, and how India is emerging as its biggest challenger - OpIndia",
+        "What lies ahead for India’s semiconductor industry in 2027? - Manufacturing Today India",
+        "Design in India, Make in India: 5 Semiconductor Stocks to Watch",
+        "India Electronics Exports 2026: India Electronics Exports Set to Cross $60 Billion in FY27 as New Policies Boost Manufacturing, ETManufacturing - EUROPE SAYS",
+        "Don't trade away 'Make in India': Why domestic manufacturing must take priority over free trade deals",
+        "Chinese exporters face choice as India tariffs phone cases: relocate or lose out? - South China Morning Post"
+      ],
+      "urls": [
+        "https://www.opindia.com/2026/12/why-china-trying-to-strangle-indias-smartphone-manufacturing-how-india-emerging-biggest-challenger/",
+        "https://www.manufacturingtodayindia.com/indias-semiconductor-industry-2027",
+        "https://www.equitymaster.com/detail.asp?date=12%2F29%2F2026&story=4",
+        "https://www.europesays.com/3476254/",
+        "https://www.msn.com/en-in/money/economy/don-t-trade-away-make-in-india-why-domestic-manufacturing-must-take-priority-over-free-trade-deals/ar-AA2kCPq9",
+        "https://amp.scmp.com/economy/global-economy/article/3379816/chinese-exporters-face-choice-india-tariffs-phone-cases-relocate-or-risk-losing-out"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "政府：印度手機均價五年翻倍至₹34,500",
+      "score": 31,
+      "score_model": 28,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "independent_outlets": 4,
+      "mirror_urls": 1,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "消費端價格數據，非製造業結構性變化",
+      "coherent": true,
+      "size": 8,
+      "max_crawled_at": "2026-12-31 21:30:44",
+      "titles": [
+        "Average selling price of smartphones up at ₹34,500 in 2026 from ₹14,500 in 2021: Govt - ET Retail",
+        "Average selling price of smartphones up at ₹34,500 in 2026 from ₹14,500 in 2021: Govt - ET Manufacturing",
+        "Average selling price of smartphones up at  ₹34,500 in 2026 from  ₹14,500 in 2021: Govt",
+        "Average selling price of smartphones up at ₹34,500 in 2026 from ₹14,500 in 2021: Jitin Prasada - electronics.economictimes.indiatimes.com",
+        "Average smartphone selling price in India more than doubles to Rs 34,500 in Q3 2026, as per electronics and IT minister",
+        "Average smartphone prices more than double to Rs 34,500 in five years as memory costs surge: Govt - The Economic Times",
+        "After 2026's price shock, why smartphones, laptops, TVs and ACs could get costlier in 2027",
+        "Goodbye, 2026! Smartphone prices rose 26%, shipments fell 23%—What changed in India's smartphone market?"
+      ],
+      "urls": [
+        "https://retail.economictimes.indiatimes.com/news/consumer-durables-and-information-technology/average-selling-price-of-smartphones-up-at-34500-in-2026-from-14500-in-2021-govt/137186010",
+        "https://manufacturing.economictimes.indiatimes.com/news/hi-tech/average-selling-price-of-smartphones-up-at-34500-in-2026-from-14500-in-2021-govt/137170842",
+        "https://www.livemint.com/technology/average-selling-price-of-smartphones-up-at-rs-34-500-in-2026-from-rs-14-500-in-2021-govt-11798633113734.html",
+        "https://electronics.economictimes.indiatimes.com/news/consumer-electronics/average-selling-price-of-smartphones-up-at-34500-in-2026-from-14500-in-2021-jitin-prasada/137186374",
+        "https://tele.net.in/national-news/average-smartphone-selling-price-in-india-more-than-doubles-to-rs-34500-in-q3-2026-as-per-electronics-and-it-minister-12967717",
+        "https://m.economictimes.com/industry/cons-products/electronics/average-smartphone-prices-more-than-double-to-rs-34500-in-five-years-as-memory-costs-surge-govt/articleshow/137170890.cms",
+        "https://www.moneycontrol.com/news/consumer/2026-s-price-shock-sets-up-a-tougher-2027-for-india-s-consumer-tech-industry-14113632.html",
+        "https://www.msn.com/en-in/news/other/year-ender-2026-smartphone-prices-rose-26-shipments-fell-23-what-changed-in-indias-smartphone-market/ar-AA2kENb7"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "livemint",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "moneycontrol",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "Hirain與Spark Minda簽署協議開發印度汽車電子",
       "score": 29,
       "score_model": 28,
       "breadth_bonus": 1,
@@ -587,9 +809,62 @@
       "independent_outlets": 2,
       "mirror_urls": 0,
       "recur_flag": "",
+      "recur_first_seen": "2026-12-31",
+      "recur_days": 1,
+      "reason": "汽車電子合作，屬Adjacent工業+具體協議",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-30 15:00:18",
+      "titles": [
+        "Hirain and Spark Minda Sign Agreement for Exploring India’s Automotive Manufacturing Industry - Bisinfotech",
+        "Spark Minda, Hirain To Work On Automotive Electronics For Indian Market - Electronics For You BUSINESS"
+      ],
+      "urls": [
+        "https://www.bisinfotech.com/hirain-and-spark-minda-sign-agreement-for-exploring-indias-automotive-manufacturing-industry/",
+        "https://www.electronicsforyou.biz/industry-buzz/spark-minda-hirain-to-work-on-automotive-electronics-for-indian-market/"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "MP要求為AI算力、半導體及資料中心提供特殊優惠",
+      "score": 28,
+      "score_model": 28,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "衛星通訊設備需求，間接利好製造",
+      "reason": "部長級意向聲明，尚無具體政策決定",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 02:30:49",
+      "titles": [
+        "MP seeks special incentives for AI computing infra, semiconductor and data centre development - The Hindu"
+      ],
+      "urls": [
+        "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-special-incentives-for-ai-computing-infra-semiconductor-and-data-centre-development/article71869275.ece"
+      ],
+      "sources": [
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "印度批准Starlink、Jio及OneWeb衛星互聯網服務",
+      "score": 26,
+      "score_model": 25,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "衛星互聯網牌照，非核心電子製造",
       "coherent": true,
       "size": 2,
       "max_crawled_at": "2026-12-30 20:30:23",
@@ -607,7 +882,7 @@
       ]
     },
     {
-      "event": "MP要求為AI算力、半導體及資料中心提供特別優惠",
+      "event": "Dixon、Cyient DLM、Kaynes等EMS股票三日暴跌達33%",
       "score": 25,
       "score_model": 25,
       "breadth_bonus": 0,
@@ -617,47 +892,78 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "單一邦層面政策訴求，無具體決定",
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 02:30:49",
+      "reason": "EMS股票價格波動，非結構性產業事件",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-30 19:30:52",
       "titles": [
-        "MP seeks special incentives for AI computing infra, semiconductor and data centre development - The Hindu"
+        "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you buy the dip?",
+        "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you bu - The Economic Times"
       ],
       "urls": [
-        "https://www.thehindu.com/news/national/andhra-pradesh/mp-seeks-special-incentives-for-ai-computing-infra-semiconductor-and-data-centre-development/article71869275.ece"
+        "https://economictimes.indiatimes.com/markets/stocks/news/explained-why-dixon-tech-cyient-dlm-kaynes-other-ems-stocks-crashed-up-to-33-in-3-days-should-you-buy-the-dip/articleshow/137159205.cms",
+        "https://m.economictimes.com/markets/stocks/news/explained-why-dixon-tech-cyient-dlm-kaynes-other-ems-stocks-crashed-up-to-33-in-3-days-should-you-buy-the-dip/articleshow/137159205.cms"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "半導體協會回應美國出口管制立法",
+      "score": 25,
+      "score_model": 25,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "業界對政策回應，無具體印度產能變化",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 21:30:44",
+      "titles": [
+        "Semiconductor Association responds to passage of U.S. export control legislation"
+      ],
+      "urls": [
+        "https://datacenters.economictimes.indiatimes.com/news/ai-compute-infrastructure/semiconductor-association-responds-to-passage-of-u-s-export-control-legislation/137194811"
       ],
       "sources": [
         "india_electronics"
       ]
     },
     {
-      "event": "班加羅爾Articulus Surgical推出國產外科手術機器人",
-      "score": 25,
-      "score_model": 25,
-      "breadth_bonus": 0,
+      "event": "GTRI建議政府延長RoDTEP出口獎勵計劃五年",
+      "score": 23,
+      "score_model": 22,
+      "breadth_bonus": 1,
       "recur_penalty": 0,
-      "independent_outlets": 1,
+      "independent_outlets": 2,
       "mirror_urls": 0,
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "印度國產醫療電子設備，具指標意義",
+      "reason": "出口補貼建議，尚無政策決定",
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 20:30:23",
+      "size": 2,
+      "max_crawled_at": "2026-12-31 14:00:54",
       "titles": [
-        "Bengaluru's Articulus Surgical unveils India-made Pulsar surgical robot: What makes it different? Inside its development"
+        "Remission of Duties and Taxes on Exported Products Scheme - GK Today",
+        "Govt should announce 5-yr extension of export incentive scheme RoDTEP: GTRI - Business Standard"
       ],
       "urls": [
-        "https://www.livemint.com/technology/bengalurus-articulus-surgical-unveils-india-made-pulsar-surgical-robot-what-makes-it-different-inside-its-development-11798630189800.html"
+        "https://www.gktoday.in/remission-of-duties-and-taxes-on-exported-products-scheme/",
+        "https://www.business-standard.com/economy/news/govt-should-announce-5-yr-extension-of-export-incentive-scheme-rodtep-gtri-126123000398_1.html"
       ],
       "sources": [
-        "livemint"
+        "india_electronics",
+        "india_electronics"
       ]
     },
     {
-      "event": "AdaniConneX獲母公司追加6500萬美元投資",
+      "event": "中國電子品牌在印度市場逆勢成長，營收最高增66%",
       "score": 22,
       "score_model": 22,
       "breadth_bonus": 0,
@@ -667,7 +973,32 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "資料中心建設，間接支撐AI基礎設施",
+      "reason": "市場銷售趨勢報導，非具體製造投資事件",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 09:00:26",
+      "titles": [
+        "Chinese electronics brands defy India's electronics market slowdown with up to 66% revenue growth"
+      ],
+      "urls": [
+        "https://economictimes.indiatimes.com/industry/cons-products/electronics/chinese-electronics-brands-defy-indias-electronics-market-slowdown-with-up-to-66-revenue-growth/articleshow/137180271.cms"
+      ],
+      "sources": [
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "AdaniConneX獲6500萬美元追加投資",
+      "score": 22,
+      "score_model": 22,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "數據中心融資，非印度製造核心",
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-30 09:00:08",
@@ -682,7 +1013,7 @@
       ]
     },
     {
-      "event": "Apple據報批准Samsung下一代OLED供iPhone 20 Pro",
+      "event": "班加羅爾Articulus Surgical推出自製Pulsar手術機器人",
       "score": 22,
       "score_model": 22,
       "breadth_bonus": 0,
@@ -692,88 +1023,115 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "Samsung OLED技術，間接利好印度面板產能",
+      "reason": "醫療設備本土製造，規模尚小",
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 01:30:34",
+      "max_crawled_at": "2026-12-30 20:30:23",
       "titles": [
-        "Apple reportedly approves Samsung's next-gen OLED technology for iPhone 20 Pro: What's new in M17 display?"
+        "Bengaluru's Articulus Surgical unveils India-made Pulsar surgical robot: What makes it different? Inside its development"
       ],
       "urls": [
-        "https://www.livemint.com/technology/apple-reportedly-approves-samsungs-next-gen-oled-technology-for-iphone-20-pro-whats-new-in-m17-display-11798646944933.html"
+        "https://www.livemint.com/technology/bengalurus-articulus-surgical-unveils-india-made-pulsar-surgical-robot-what-makes-it-different-inside-its-development-11798630189800.html"
       ],
       "sources": [
         "livemint"
       ]
     },
     {
-      "event": "MeitY提議前沿AI模型強制安全測試及數據管制",
+      "event": "MeitY擬訂前沿AI強制安全測試，禁敏感資料上傳未核准平台",
       "score": 22,
       "score_model": 12,
       "breadth_bonus": 10,
       "recur_penalty": 0,
-      "independent_outlets": 22,
+      "independent_outlets": 27,
       "mirror_urls": 0,
       "recur_flag": "new",
       "recur_first_seen": "2026-10-09",
       "recur_days": 8,
-      "reason": "AI監管政策，與製造業間接相關",
+      "reason": "AI監管政策，非電子製造或半導體產業事件",
       "coherent": true,
-      "size": 25,
-      "max_crawled_at": "2026-12-31 06:30:22",
+      "size": 37,
+      "max_crawled_at": "2026-12-31 21:30:44",
       "titles": [
         "MeitY proposes mandatory safety tests for frontier AI models",
+        "Ai Regulation In India: Will AI companies face mandatory safety tests in India? IT ministry paper raises questions on model liability, deepfakes and AI agents - The Times of India",
         "India Bans Uploading Sensitive Government Data to Unapproved AI Platforms",
         "India launches consultation on regulatory framework for AI - Digital Watch Observatory",
         "Particle: India Proposes Risk-Based AI Rules and Seeks Comments on Safety Tests and Liability",
-        "Government Lists Indian AI Models Departments Can Host for Official Document Work - The Policy Edge",
-        "India Bans Uploading Sensitive Government Data to Unapproved AI Platforms - Lapaas Voice",
+        "MeitY Restricts Uploading Sensitive Government Data to Unapproved AI Platforms - CXO Digitalpulse",
         "India Deepfake Rules: MeitY Proposes Platform Safeguards",
+        "India Bans Uploading Sensitive Government Data to Unapproved AI Platforms - Lapaas Voice",
+        "Government Lists Indian AI Models Departments Can Host for Official Document Work - The Policy Edge",
         "India: Indian Government Warns Employees Against Uploading Sensitive Data to Unapproved AI Platforms, Says Official Secrets Act Applies · Ministry of Cyber Affairs",
-        "India's AI Regulation Paper: What It Asks (Dec 2026)",
         "MeitY seeks views on regulating AI training data, user privacy and copyright",
+        "India's AI Regulation Paper: What It Asks (Dec 2026)",
+        "India Proposes Tougher AI Safety and Accountability Rules : ITDC INDIA EPRESS",
         "India bars sensitive data from unapproved AI platforms",
         "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: MeitY",
-        "India Has No Immediate Plans for Separate AI Law, Centre Tells Parliament - The420",
         "MeitY Seeks Online Safety Compliance From Platforms — Tulsian AI",
-        "Legal Experts Debate India's Proposed Regulatory Framework for AI | Asianet Newsable",
+        "Particle: India Permits Homegrown AI on Secure Government Networks While Warning Against External Uploads",
+        "India steers official documents to homegrown AI",
+        "India Has No Immediate Plans for Separate AI Law, Centre Tells Parliament - The420",
+        "MeitY seeks industry views on AI liability and accountability frameworks - TechGig",
+        "India flags foreign AI privacy risks as it moves official work to homegrown models",
         "MeitY online safety: New consultation paper proposes strict digital rules",
+        "MeitY proposes stricter compliance rules for digital services in India - Indian Television Dot Com",
+        "Legal Experts Debate India's Proposed Regulatory Framework for AI | Asianet Newsable",
         "MeitY’s online safety paper proposes a new law but doesn’t speak of the IT Rules - MediaNama",
         "Govt bars sensitive data uploads to unapproved AI platforms, permits indigenous models on secure networks: - The Economic Times",
         "Safe innovation - Opinion News | The Financial Express",
+        "MeitY online safety paper balances platform accountability with privacy - ET Datacenters",
+        "MeitY proposes disclosure rules to curb harmful bot activity online - Indian Television Dot Com",
         "India proposes source code disclosure for feeds",
         "India's MeitY Draft Ties AI Agent Liability to Authority",
         "India Names AI Models for Official Documents — CASRAI",
-        "MeitY's Rs 490 crore GENESIS scheme supports over 610 startups across India"
+        "MeitY to hold multi-city outreach on online harms paper, starting with Kolkata | KhanList",
+        "Frontier AI labs need clear limits on user monitoring, independent oversight: Debjani Ghosh",
+        "AI competition in 2027 to hinge on cybersecurity, intellectual property and computing access: Debjani Ghosh"
       ],
       "urls": [
         "https://www.illustrateddailynews.com/tech-news/meity-proposes-mandatory-safety-tests-for-frontier-ai-models-876297",
+        "https://timesofindia.indiatimes.com/technology/aiq/will-ai-companies-face-mandatory-safety-tests-in-india-it-ministry-paper-raises-questions-on-model-liability-deepfakes-and-ai-agents/articleshow/137150483.cms",
         "https://lapaasvoice.com/india-bans-uploading-sensitive-government-data-to-unapproved-ai-platforms/",
         "https://dig.watch/updates/india-consultation-regulatory-framework-ai",
         "https://particle.news/story/india-proposes-risk-based-ai-rules-and-seeks-comments-on-safety-tests-and-liability",
-        "https://www.policyedge.in/p/government-lists-indian-ai-models-departments-can-host-for-official-document-work",
-        "https://lapaasvoice.com/india-bans-uploading-sensitive-government-data-to-unapproved-ai-platforms",
+        "https://www.cxodigitalpulse.com/meity-restricts-uploading-sensitive-government-data-to-unapproved-ai-platforms/",
         "https://techgenyz.com/artificial-intelligence/india-deepfake-rules/",
+        "https://lapaasvoice.com/india-bans-uploading-sensitive-government-data-to-unapproved-ai-platforms",
+        "https://www.policyedge.in/p/government-lists-indian-ai-models-departments-can-host-for-official-document-work",
         "https://ministryofcyberaffairs.com/news/india-indian-government-warns-employees-against-uploading-sensitive-data-to-unapproved-ai-platforms-says-official-secrets-act-applies-e45845ae-2052-4eff-91a5-a13508c01248",
-        "https://sidharthpandit.com/blog/ai-updates-india-ai-regulation-consultation-25-december-2026",
         "https://www.medianama.com/2026/12/223-meity-ai-consultation-personal-data-consent-copyright/",
+        "https://sidharthpandit.com/blog/ai-updates-india-ai-regulation-consultation-25-december-2026",
+        "https://itdcindia.com/india-proposes-tougher-ai-safety-accountability-rules/",
         "https://www.aiaffairs.com/government/india-sensitive-data-unapproved-ai-government-models/",
         "https://asiainsurancepost.com/archives/87419",
         "https://www.thehindubusinessline.com/info-tech/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/article71872245.ece",
         "https://www.livemint.com/technology/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity-11798623855278.html",
-        "https://the420.in/india-ai-law-regulatory-framework/",
         "https://news.tulsian.ai/news/sector-market/meity-seeks-online-safety-compliance-from-platforms.html",
-        "https://newsable.asianetnews.com/india/legal-experts-debate-india-s-proposed-regulatory-framework-for-ai-articleshow-5avo4ym",
+        "https://particle.news/story/india-permits-homegrown-ai-on-secure-government-networks-while-warning-against-external-uploads",
+        "https://theoutpost.ai/news-story/government-turns-official-document-work-to-homegrown-ai-and-warns-staff-off-unapproved-platforms-38952/",
+        "https://the420.in/india-ai-law-regulatory-framework/",
+        "https://techgig.com/news/governance-policy/meity-seeks-industry-views-on-ai-liability-and-accountability-frameworks/137186158",
+        "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/india-flags-foreign-ai-privacy-risks-as-it-moves-official-work-to-homegrown-models/137169632",
         "https://www.deccanherald.com/opinion/editorial/reframing-the-terms-of-online-safety-4272972",
+        "https://indiantelevision.com/iworld/meity-proposes-stricter-compliance-rules-for-digital-services-in-india/",
+        "https://newsable.asianetnews.com/india/legal-experts-debate-india-s-proposed-regulatory-framework-for-ai-articleshow-5avo4ym",
         "https://www.medianama.com/2026/12/223-meity-online-safety-paper-a-new-law/",
         "https://m.economictimes.com/news/economy/policy/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/articleshow/137165988.cms",
         "https://www.financialexpress.com/opinion/safe-innovation/4421774/",
+        "https://datacenters.economictimes.indiatimes.com/news/policy-land-power/meity-online-safety-paper-balances-platform-accountability-with-privacy/137195042",
+        "https://indiantelevision.com/technology/meity-proposes-disclosure-rules-to-curb-harmful-bot-activity-online/",
         "https://www.medianama.com/2026/12/223-online-safety-paper-transparent-fair-non-addictive/",
         "https://agora-intelligence.com/en/blog/india-meity-ai-consultation-agent-liability-written-mandate/",
         "https://casrai.org/news/india-ai-models-official-documents-limited-safety-measures-2026",
-        "https://www.storyboard18.com/digital/meity-backs-over-610-startups-under-genesis-scheme-ws-l-117774.htm"
+        "https://khanlist.com/story/meity-to-hold-multi-city-outreach-on-online-harms-paper-11726041",
+        "https://www.livemint.com/technology/frontier-ai-labs-need-clear-limits-on-user-monitoring-independent-oversight-debjani-ghosh-11798607750883.html",
+        "https://www.livemint.com/technology/ai-competition-in-2027-to-hinge-on-cybersecurity-intellectual-property-and-computing-access-debjani-ghosh-11798694488243.html"
       ],
       "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
         "india_electronics",
         "india_electronics",
         "india_electronics",
@@ -798,47 +1156,22 @@
         "india_electronics",
         "india_electronics",
         "india_electronics",
-        "india_electronics"
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "livemint",
+        "livemint"
       ]
     },
     {
-      "event": "鋁業團體要求預算2027取消鋁進口關稅",
-      "score": 21,
+      "event": "Anupam Rasayan看好半導體化學品與資料中心冷卻成長機會",
+      "score": 18,
       "score_model": 18,
-      "breadth_bonus": 3,
-      "recur_penalty": 0,
-      "independent_outlets": 4,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "鋁關稅訴求，與電子製造間接相關",
-      "coherent": true,
-      "size": 4,
-      "max_crawled_at": "2026-12-31 02:00:25",
-      "titles": [
-        "ALEMAI Urges PM Modi to Scrap 7.5% Aluminium Import Duty in Budget 2027",
-        "Aluminium makers urge PM to scrap import duty, cite ₹5,600 crore burden - Business Standard",
-        "Aluminium makers' body says zero duty on primary metal to cut input cost by ₹5,600 cr annually - ET Manufacturing",
-        "Government in Parliament: Balancing raw material imports with Make in India using duties, PLI schemes - CNBC TV18"
-      ],
-      "urls": [
-        "https://lapaasvoice.com/alemai-urges-pm-modi-to-scrap-7-5-aluminium-import-duty-in-budget-2027/",
-        "https://www.business-standard.com/industry/news/aluminium-makers-urge-pm-to-scrap-import-duty-cite-5-600-crore-burden-126123001007_1.html",
-        "https://manufacturing.economictimes.indiatimes.com/news/industry/aluminium-makers-body-says-zero-duty-on-primary-metal-to-cut-input-cost-by-5600-cr-annually/137166999?frmsrc=amp_news",
-        "https://www.cnbctv18.com/business/government-in-parliament-balancing-raw-material-imports-with-make-in-india-using-duties-pli-schemes-20062371.htm"
-      ],
-      "sources": [
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "Anupam Rasayan看好半導體化學品與資料中心冷卻",
-      "score": 20,
-      "score_model": 20,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "independent_outlets": 1,
@@ -846,8 +1179,8 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "單一公司成長機會陳述",
-      "coherent": false,
+      "reason": "公司高層展望性言論，無具體承諾",
+      "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-30 22:30:01",
       "titles": [
@@ -861,7 +1194,7 @@
       ]
     },
     {
-      "event": "Hugging Face共同創辦人AI新創獲Nvidia以129億美元收購",
+      "event": "印度機器人新創獲投資者青睞但仍面臨障礙",
       "score": 18,
       "score_model": 18,
       "breadth_bonus": 0,
@@ -871,66 +1204,60 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "AI新創收購，與印度製造業間接相關",
+      "reason": "機器人創投趨勢，偏宏觀展望",
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2026-12-31 02:00:25",
+      "max_crawled_at": "2026-12-31 15:00:24",
       "titles": [
-        "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia"
+        "Investors warm to India’s robotics startups, but hurdles remain"
       ],
       "urls": [
-        "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html"
+        "https://www.livemint.com/companies/start-ups/indian-robotics-startups-venture-capital-funding-11798685428189.html"
       ],
       "sources": [
         "livemint"
       ]
     },
     {
-      "event": "政府警告AI或致印度15-20萬科技崗位流失",
-      "score": 16,
-      "score_model": 10,
-      "breadth_bonus": 6,
+      "event": "美國銅關稅衝擊印度空調及電線股",
+      "score": 18,
+      "score_model": 15,
+      "breadth_bonus": 3,
       "recur_penalty": 0,
-      "independent_outlets": 7,
+      "independent_outlets": 6,
       "mirror_urls": 1,
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "就業預測，非製造業實質影響",
+      "reason": "關稅影響股市，非製造業政策",
       "coherent": true,
-      "size": 12,
-      "max_crawled_at": "2026-12-31 07:30:16",
+      "size": 10,
+      "max_crawled_at": "2026-12-31 18:00:34",
       "titles": [
-        "AI Could Displace Up To 20 Lakh Jobs in India by 2031 Says Govt | Asianet Newsable",
-        "AI might displace 15-20L tech jobs in India by 2031 - NewsBytes",
-        "Govt warns AI could displace 15-20 lakh tech jobs by 2031 | Tap to know more | Inshorts - Inshorts",
-        "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - ETHRWorld",
-        "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - The Economic Times",
-        "AI jobs in India by 2031: AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - The Economic Times",
-        "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031 - The Times of India",
-        "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
-        "India’s government warns AI could displace up to 20 lakh tech jobs by 2031 - Crypto Briefing",
-        "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt - The Statesman",
-        "India’s 2027 jobs test: Can labour codes protect workers as AI reshapes work? - The Economic Times",
-        "OPINION | Are India's engineering graduates future-ready?"
+        "Trump Tariffs Impact: Voltas, Blue Star Lead Losses As AC Stocks Fall After US Copper Tariff Order - NDTV Profit",
+        "Trump Imposes 15% Tariff on Refined Copper Imports, Trigger… - Gujarat Samachar",
+        "Hindustan Copper, Polycab, KEI Industries Rally Up To 9% As US Copper Tariffs Lift Prices - NDTV Profit",
+        "Copper tariff shock: Why metal and wire stocks are cheering while AC stocks are hurting",
+        "Polycab shares jump 10% as Trump's tariff move sends copper price soaring - The Economic Times",
+        "US copper tariffs hit Voltas, Blue Star, LG Electronics India",
+        "Voltas Share Price Falls 6% in Early Trade as US Copper Tariff Raises Cost Concerns for Air Conditioner Makers Ahead of 2027 - Kotak Neo",
+        "Voltas, Blue Star, LG Electronics shares fall up to 6% on Thursday; here's why",
+        "US Tariff on Copper Won’t Hurt India, Say Experts - Industry Odisha",
+        "Trump imposes 15% tariff on refined copper imports from January 1 - ET Manufacturing"
       ],
       "urls": [
-        "https://newsable.asianetnews.com/business/ai-could-displace-up-to-20-lakh-jobs-in-india-by-2031-says-govt-articleshow-snibgx0",
-        "https://www.newsbytesapp.com/news/business/ai-may-displace-15-20l-tech-jobs-in-india-government/story",
-        "https://inshorts.com/en/news/ai-may-displace-15-20l-tech-jobs-in-india-by-2031--govt-1798633009435",
-        "https://hr.economictimes.indiatimes.com/news/industry/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government/137171344",
-        "https://m.economictimes.com/tech/artificial-intelligence/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government/articleshow/137169680.cms",
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government/articleshow/137169680.cms",
-        "https://timesofindia.indiatimes.com/business/india-business/ai-may-replace-up-to-20-lakh-indian-tech-jobs-but-generate-40-lakh-new-opportunities-by-2031/articleshow/137178358.cms",
-        "https://www.aninews.in/news/business/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government20261230171531/",
-        "https://cryptobriefing.com/india-ai-could-displace-20-lakh-tech-jobs/",
-        "https://www.thestatesman.com/india/ai-job-impact-20-lakh-jobs-at-risk-40-lakh-new-opportunities-expected-in-india-govt-1503680445.html",
-        "https://m.economictimes.com/jobs/hr-policies-trends/indias-2027-jobs-test-can-labour-codes-protect-workers-as-ai-reshapes-work/articleshow/137160339.cms",
-        "https://www.theweek.in/news/education/2026/12/30/guest-opinion-india-engineering-graduates-future-ready.html"
+        "https://www.ndtvprofit.com/markets/trump-tariffs-impact-voltas-blue-star-lead-losses-as-ac-stocks-fall-after-us-copper-tariff-order-12533241",
+        "https://english.gujaratsamachar.com/news/business/us-copper-tariff-triggers-global-price-rally-mcx-copper-jumps-6percent-indian-metal-and-cable-stocks-surge-39958144044",
+        "https://www.ndtvprofit.com/markets/hindustan-copper-polycab-kei-industries-rally-up-to-9-as-us-copper-tariffs-lift-prices-12533187",
+        "https://economictimes.indiatimes.com/markets/stocks/news/copper-tariff-shock-why-metal-and-wire-stocks-are-cheering-while-ac-stocks-are-hurting/articleshow/137191563.cms",
+        "https://m.economictimes.com/markets/stocks/news/polycab-shares-jump-10-as-trumps-tariff-move-sends-copper-price-soaring/articleshow/137189086.cms",
+        "https://www.newsbytesapp.com/news/business/us-copper-tariffs-hit-voltas-blue-star-lg-electronics-india/tldr",
+        "https://www.kotakneo.com/news/stocks/voltas-share-price-falls-6-percent-in-early-trade-as-us-copper-tariff-raises-cost-concerns-for-air-conditioner-makers-ahead-of-2027/",
+        "https://www.cnbctv18.com/market/voltas-blue-star-syrma-sgs-lg-electronics-share-price-copper-prices-jump-us-tariffs-january-1-input-costs-implications-20063267.htm",
+        "https://www.industryodisha.com/industry/us-tariff-on-copper-wont-hurt-india-say-experts",
+        "https://manufacturing.economictimes.indiatimes.com/news/industry/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1/137189681"
       ],
       "sources": [
-        "india_electronics",
-        "india_electronics",
         "india_electronics",
         "india_electronics",
         "india_electronics",
@@ -944,9 +1271,9 @@
       ]
     },
     {
-      "event": "Dixon等EMS股票三日暴跌最高33%",
-      "score": 15,
-      "score_model": 15,
+      "event": "海德拉巴新創打造336量子位元量子電腦，無需昂貴冷卻系統",
+      "score": 12,
+      "score_model": 12,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "independent_outlets": 1,
@@ -954,27 +1281,101 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "股價波動，非產業結構性事件",
+      "reason": "量子運算技術突破，與電子製造供應鏈關聯低",
       "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-30 19:30:52",
+      "size": 1,
+      "max_crawled_at": "2026-12-31 20:30:09",
       "titles": [
-        "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you buy the dip?",
-        "Explained: Why Dixon Tech, Cyient DLM, Kaynes, other EMS stocks crashed up to 33% in 3 days. Should you bu - The Economic Times"
+        "Planck 2 Quantum Computer: Hyderabad startup builds a 336-qubit quantum computer without costly cooling infrastructure; Planck 2 is already being tested by researchers and companies, while next-generation Planck 3 targets logical qubits by 2027 | Hyderabad News - The Times of India"
       ],
       "urls": [
-        "https://economictimes.indiatimes.com/markets/stocks/news/explained-why-dixon-tech-cyient-dlm-kaynes-other-ems-stocks-crashed-up-to-33-in-3-days-should-you-buy-the-dip/articleshow/137159205.cms",
-        "https://m.economictimes.com/markets/stocks/news/explained-why-dixon-tech-cyient-dlm-kaynes-other-ems-stocks-crashed-up-to-33-in-3-days-should-you-buy-the-dip/articleshow/137159205.cms"
+        "https://timesofindia.indiatimes.com/city/hyderabad/hyderabad-startup-builds-a-336-qubit-quantum-computer-without-costly-cooling-infrastructure-planck-2-is-already-being-tested-by-researchers-and-companies-while-next-generation-planck-3-targets-logical-qubits-by-2027/articleshow/137171503.cms"
       ],
       "sources": [
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "BBBS獲TDB計劃50億盧比用於太空AI影像處理",
+      "score": 12,
+      "score_model": 12,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "太空AI融資，非電子製造核心",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 17:30:21",
+      "titles": [
+        "BBBS to process satellite imagery in space with AI; secures ₹50 crore under TDB scheme"
+      ],
+      "urls": [
+        "https://www.thehindubusinessline.com/info-tech/bbbs-to-process-satellite-imagery-in-space-with-ai-secures-50-crore-under-tdb-scheme/article71871999.ece"
+      ],
+      "sources": [
+        "hindubusinessline"
+      ]
+    },
+    {
+      "event": "印度AI生態系統2026年融資17億美元，2027年聚焦商業落地",
+      "score": 8,
+      "score_model": 8,
+      "breadth_bonus": 6,
+      "recur_penalty": 6,
+      "independent_outlets": 7,
+      "mirror_urls": 0,
+      "recur_flag": "followup",
+      "recur_first_seen": "2026-09-17",
+      "recur_days": 5,
+      "reason": "AI產業綜述，非電子製造或半導體事件",
+      "coherent": false,
+      "size": 10,
+      "max_crawled_at": "2026-12-31 15:00:24",
+      "titles": [
+        "In 2026, India prioritised sovereign AI supply; now it must drum up demand",
+        "AI to reshape Indias tech, GCC landscape in 2027 as focus shifts from experimentation to business outcomes: Industry leaders",
+        "Indian AI Raised $1.7 Bn in 2026—And Left Most Startups Out in the Cold",
+        "2027: What Will Happen to India’s AI Ambition?",
+        "The Architects of Indian AI: 11 Leaders Who Shaped a Landmark 2026 - Analytics India Magazine",
+        "30 People Who Will Shape Indian AI in 2027, From Model Builders to Ministers - Analytics India Magazine",
+        "AI to reach India's small businesses in 2027 the way UPI did: Microsoft India President - ET Telecom",
+        "2026 tech recap: AI wars, semiconductor race and India’s digital revolution | THE WEEK Special - THE WEEK",
+        "AI in 2026: Reshaping Jobs, Investment and Global Policy - IndiaWest",
+        "AI colonialism, geopolitics will shape 2027. Is India prepared for the fallout? - The Indian Express"
+      ],
+      "urls": [
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/in-2026-india-prioritised-sovereign-ai-supply-now-it-must-drum-up-demand/articleshow/137136302.cms",
+        "https://www.livemint.com/technology/ai-to-reshape-indias-tech-gcc-landscape-in-2027-as-focus-shifts-from-experimentation-to-business-outcomes-industry-leaders-11798699595827.html",
+        "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
+        "https://ai4indiaweekly.substack.com/p/2027-what-will-happen-to-indias-ai",
+        "https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026",
+        "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027",
+        "https://telecom.economictimes.indiatimes.com/amp/news/internet/ai-to-reach-indias-small-businesses-in-2027-the-way-upi-did-microsoft-india-president/137138951",
+        "https://www.theweek.in/videos/current-affairs/2026/12/30/2026-tech-recap-ai-wars-semiconductor-race-and-indias-digital-revolution-the-week-special.html",
+        "https://indiawest.com/2026-ai-reshapes-and-is-reshaping-america-and-the-world/",
+        "https://indianexpress.com/article/opinion/columns/ai-colonialism-geopolitics-us-china-chip-war-india-strategy-11025566/"
+      ],
+      "sources": [
+        "india_electronics",
+        "livemint",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
         "india_electronics",
         "india_electronics"
       ]
     },
     {
-      "event": "Moglix創辦人預言2027年更多新創服務印度工廠",
-      "score": 15,
-      "score_model": 15,
+      "event": "Apple據報批准Samsung下一代OLED技術供iPhone 20 Pro",
+      "score": 8,
+      "score_model": 8,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "independent_outlets": 1,
@@ -982,7 +1383,32 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "工業電商展望，缺乏具體承諾",
+      "reason": "Apple供應鏈技術決策，與印度製造無直接連結",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 01:30:34",
+      "titles": [
+        "Apple reportedly approves Samsung's next-gen OLED technology for iPhone 20 Pro: What's new in M17 display?"
+      ],
+      "urls": [
+        "https://www.livemint.com/technology/apple-reportedly-approves-samsungs-next-gen-oled-technology-for-iphone-20-pro-whats-new-in-m17-display-11798646944933.html"
+      ],
+      "sources": [
+        "livemint"
+      ]
+    },
+    {
+      "event": "Moglix創辦人預言2027年更多服務工廠的新創",
+      "score": 8,
+      "score_model": 8,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "個人展望預測，無具體事件",
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-30 06:30:28",
@@ -997,9 +1423,67 @@
       ]
     },
     {
-      "event": "Google、Microsoft、Meta或減少對Nvidia晶片依賴",
-      "score": 12,
-      "score_model": 12,
+      "event": "政府警告AI或致印度200萬科技崗位流失",
+      "score": 8,
+      "score_model": 5,
+      "breadth_bonus": 3,
+      "recur_penalty": 0,
+      "independent_outlets": 6,
+      "mirror_urls": 1,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "IT服務就業預測，非製造業",
+      "coherent": true,
+      "size": 12,
+      "max_crawled_at": "2026-12-31 13:30:42",
+      "titles": [
+        "AI Could Displace Up To 20 Lakh Jobs in India by 2031 Says Govt | Asianet Newsable",
+        "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - cfo.economictimes.indiatimes.com",
+        "AI might displace 15-20L tech jobs in India by 2031 - NewsBytes",
+        "Govt warns AI could displace 15-20 lakh tech jobs by 2031 | Tap to know more | Inshorts - Inshorts",
+        "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - ETHRWorld",
+        "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - The Economic Times",
+        "AI jobs in India by 2031: AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government - The Economic Times",
+        "AI could displace 15-20 lakh tech jobs by 2031, create up to 40 lakh new roles: Government",
+        "AI may replace up to 20 lakh Indian tech jobs but generate 40 lakh new opportunities by 2031 - The Times of India",
+        "India’s government warns AI could displace up to 20 lakh tech jobs by 2031 - Crypto Briefing",
+        "AI job impact: 20 lakh jobs at risk, 40 lakh new opportunities expected in India: Govt - The Statesman",
+        "AI regulation in India: Legal experts flag job losses, data privacy and accountability concerns"
+      ],
+      "urls": [
+        "https://newsable.asianetnews.com/business/ai-could-displace-up-to-20-lakh-jobs-in-india-by-2031-says-govt-articleshow-snibgx0",
+        "https://cfo.economictimes.indiatimes.com/amp/news/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government/137186649",
+        "https://www.newsbytesapp.com/news/business/ai-may-displace-15-20l-tech-jobs-in-india-government/story",
+        "https://inshorts.com/en/news/ai-may-displace-15-20l-tech-jobs-in-india-by-2031--govt-1798633009435",
+        "https://hr.economictimes.indiatimes.com/news/industry/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government/137171344",
+        "https://m.economictimes.com/tech/artificial-intelligence/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government/articleshow/137169680.cms",
+        "https://economictimes.indiatimes.com/tech/artificial-intelligence/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government/articleshow/137169680.cms",
+        "https://www.aninews.in/news/business/ai-could-displace-15-20-lakh-tech-jobs-by-2031-create-up-to-40-lakh-new-roles-government20261230171531/",
+        "https://timesofindia.indiatimes.com/business/india-business/ai-may-replace-up-to-20-lakh-indian-tech-jobs-but-generate-40-lakh-new-opportunities-by-2031/articleshow/137178358.cms",
+        "https://cryptobriefing.com/india-ai-could-displace-20-lakh-tech-jobs/",
+        "https://www.thestatesman.com/india/ai-job-impact-20-lakh-jobs-at-risk-40-lakh-new-opportunities-expected-in-india-govt-1503680445.html",
+        "https://www.thestatesman.com/india/ai-regulation-in-india-legal-experts-flag-job-losses-data-privacy-and-accountability-concerns-1503680069.html"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "前Infosys實習生創辦的AI新創被Nvidia以129億美元收購",
+      "score": 5,
+      "score_model": 5,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "independent_outlets": 1,
@@ -1007,8 +1491,33 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "全球晶片採購格局，非印度製造核心",
-      "coherent": false,
+      "reason": "AI軟體新創收購，與電子製造業無直接關聯",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 02:00:25",
+      "titles": [
+        "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia"
+      ],
+      "urls": [
+        "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html"
+      ],
+      "sources": [
+        "livemint"
+      ]
+    },
+    {
+      "event": "Google、Microsoft、Meta或減少對Nvidia依賴，晶片版圖生變",
+      "score": 5,
+      "score_model": 5,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "全球AI晶片採購趨勢，非印度產業事件",
+      "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-30 22:00:14",
       "titles": [
@@ -1022,9 +1531,84 @@
       ]
     },
     {
-      "event": "Delta Electronics投資3.99億美元於泰國建PCB廠",
-      "score": 11,
-      "score_model": 10,
+      "event": "GSAS Micro Systems訪談談自主IP與全球市場策略",
+      "score": 5,
+      "score_model": 5,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "企業高管個人訪談，無具體事件",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 19:30:52",
+      "titles": [
+        "\"We Aim To Scale Responsibly, Build Customer Trust, Develop Our Own IP, And Serve Indian And Global Markets\"- Anvesh Gopalam, GSAS Micro Systems"
+      ],
+      "urls": [
+        "https://www.electronicsforyou.biz/eb-specials/leaders-talk-eb-specials/we-aim-to-scale-responsibly-build-customer-trust-develop-our-own-ip-and-serve-indian-and-global-markets-anvesh-gopalam-gsas-micro-systems/"
+      ],
+      "sources": [
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "印度科技淨增就業下滑13.5%，GCC逆勢成長",
+      "score": 5,
+      "score_model": 5,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "IT就業統計，非製造業",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 14:30:30",
+      "titles": [
+        "Indias tech net additions fall 13.5 pc to 2.57 lakh in 2026; GCCs buck trend: Quess Corp"
+      ],
+      "urls": [
+        "https://www.livemint.com/technology/indias-tech-net-additions-fall-13-5-pc-to-2-57-lakh-in-2026-gccs-buck-trend-quess-corp-11798611214988.html"
+      ],
+      "sources": [
+        "livemint"
+      ]
+    },
+    {
+      "event": "印度能否讓AI企業為其系統錯誤承擔責任",
+      "score": 5,
+      "score_model": 5,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "AI監管討論，非製造業實質事件",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 01:30:34",
+      "titles": [
+        "Can India Make AI Companies Answer For Their Systems’ Mistakes? - Inc42"
+      ],
+      "urls": [
+        "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/"
+      ],
+      "sources": [
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "Delta Electronics投資3.99億美元於泰國設PCB組裝廠",
+      "score": 4,
+      "score_model": 3,
       "breadth_bonus": 1,
       "recur_penalty": 0,
       "independent_outlets": 2,
@@ -1032,7 +1616,7 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "Delta為台廠，與印度供應鏈間接相關",
+      "reason": "事件發生於泰國，與印度製造業無關",
       "coherent": false,
       "size": 2,
       "max_crawled_at": "2026-12-30 17:00:31",
@@ -1050,9 +1634,37 @@
       ]
     },
     {
-      "event": "SK Hynix向ASML採購69億美元DUV光刻機",
-      "score": 8,
-      "score_model": 8,
+      "event": "印度MeitY要求Meta修正自動下架機制",
+      "score": 4,
+      "score_model": 3,
+      "breadth_bonus": 1,
+      "recur_penalty": 0,
+      "independent_outlets": 2,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "平台監管，與電子製造無關",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-31 14:30:29",
+      "titles": [
+        "India's MeitY tells Meta to fix automated takedowns",
+        "Meta's troubled 2026 in India: From Instagram's CSAM controversy to AI scrutiny"
+      ],
+      "urls": [
+        "https://dig.watch/updates/india-meity-meta-automated-content-takedowns",
+        "https://www.storyboard18.com/digital/meta-faces-mounting-scrutiny-lawsuits-and-regulatory-challenges-ws-l-117727.htm"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "投資人將太空視為AI基礎設施投資延伸領域",
+      "score": 3,
+      "score_model": 3,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "independent_outlets": 1,
@@ -1060,7 +1672,85 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "全球半導體設備採購，與印度無直接關聯",
+      "reason": "太空投資趨勢，與電子製造供應鏈無關",
+      "coherent": true,
+      "size": 2,
+      "max_crawled_at": "2026-12-30 23:30:46",
+      "titles": [
+        "Investors eye space as extension of AI infrastructure bets​ - The Economic Times",
+        "Investors eye space as extension of AI infrastructure bets​ - ET CIO"
+      ],
+      "urls": [
+        "https://m.economictimes.com/tech/artificial-intelligence/investors-eye-space-as-extension-of-ai-infrastructure-bets/articleshow/137168627.cms",
+        "https://cio.economictimes.indiatimes.com/news/data-center/investors-eye-space-as-extension-of-ai-infrastructure-bets/137169476"
+      ],
+      "sources": [
+        "india_electronics",
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "Infosys網羅十億美元級網路安全業務",
+      "score": 3,
+      "score_model": 3,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "IT服務業務擴展，非電子製造範疇",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-30 21:30:21",
+      "titles": [
+        "A billion-dollar cybersecurity business takes shape at Infosys"
+      ],
+      "urls": [
+        "https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html"
+      ],
+      "sources": [
+        "livemint"
+      ]
+    },
+    {
+      "event": "專家座談討論印度AI未來挑戰",
+      "score": 3,
+      "score_model": 3,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "AI趨勢座談，無製造業實質內容",
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2026-12-31 21:30:44",
+      "titles": [
+        "india's future challenges and ai's growing influence by 2027 debated in insightful panel"
+      ],
+      "urls": [
+        "https://www.indiatoday.in/india/video/panel-discussion-on-indias-future-challenges-and-ais-role-by-2027-ytvd-3072057-2026-12-30"
+      ],
+      "sources": [
+        "india_electronics"
+      ]
+    },
+    {
+      "event": "SK Hynix向ASML採購69億美元DUV微影設備",
+      "score": 2,
+      "score_model": 2,
+      "breadth_bonus": 0,
+      "recur_penalty": 0,
+      "independent_outlets": 1,
+      "mirror_urls": 0,
+      "recur_flag": "",
+      "recur_first_seen": "",
+      "recur_days": 0,
+      "reason": "韓國半導體設備採購，與印度產業無關",
       "coherent": true,
       "size": 1,
       "max_crawled_at": "2026-12-30 18:00:11",
@@ -1075,80 +1765,9 @@
       ]
     },
     {
-      "event": "GSAS Micro Systems創辦人談自主IP與規模化策略",
-      "score": 8,
-      "score_model": 8,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "新創訪談，無具體承諾",
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 19:30:52",
-      "titles": [
-        "\"We Aim To Scale Responsibly, Build Customer Trust, Develop Our Own IP, And Serve Indian And Global Markets\"- Anvesh Gopalam, GSAS Micro Systems"
-      ],
-      "urls": [
-        "https://www.electronicsforyou.biz/eb-specials/leaders-talk-eb-specials/we-aim-to-scale-responsibly-build-customer-trust-develop-our-own-ip-and-serve-indian-and-global-markets-anvesh-gopalam-gsas-micro-systems/"
-      ],
-      "sources": [
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "印度AI產業2026年融資$1.7B並展望2027",
-      "score": 7,
-      "score_model": 10,
-      "breadth_bonus": 3,
-      "recur_penalty": 6,
-      "independent_outlets": 6,
-      "mirror_urls": 0,
-      "recur_flag": "followup",
-      "recur_first_seen": "2026-09-17",
-      "recur_days": 5,
-      "reason": "AI軟體生態盤點，非製造業核心",
-      "coherent": false,
-      "size": 8,
-      "max_crawled_at": "2026-12-31 04:00:33",
-      "titles": [
-        "In 2026, India prioritised sovereign AI supply; now it must drum up demand",
-        "Indian AI Raised $1.7 Bn in 2026—And Left Most Startups Out in the Cold",
-        "The Architects of Indian AI: 11 Leaders Who Shaped a Landmark 2026 - Analytics India Magazine",
-        "30 People Who Will Shape Indian AI in 2027, From Model Builders to Ministers - Analytics India Magazine",
-        "2027: What Will Happen to India’s AI Ambition?",
-        "2026 tech recap: AI wars, semiconductor race and India’s digital revolution | THE WEEK Special - THE WEEK",
-        "AI colonialism, geopolitics will shape 2027. Is India prepared for the fallout? - The Indian Express",
-        "AI in 2026: Reshaping Jobs, Investment and Global Policy - IndiaWest"
-      ],
-      "urls": [
-        "https://economictimes.indiatimes.com/tech/artificial-intelligence/in-2026-india-prioritised-sovereign-ai-supply-now-it-must-drum-up-demand/articleshow/137136302.cms",
-        "https://analyticsindiamag.com/ai-startups/indian-ai-raised-17-bn-in-2026and-left-most-startups-out-in-the-cold",
-        "https://analyticsindiamag.com/ai-features/11-indian-ai-leaders-who-made-the-most-news-in-2026",
-        "https://analyticsindiamag.com/ai-features/30-people-shaping-indian-ai-in-2027",
-        "https://ai4indiaweekly.substack.com/p/2027-what-will-happen-to-indias-ai",
-        "https://www.theweek.in/videos/current-affairs/2026/12/30/2026-tech-recap-ai-wars-semiconductor-race-and-indias-digital-revolution-the-week-special.html",
-        "https://indianexpress.com/article/opinion/columns/ai-colonialism-geopolitics-us-china-chip-war-india-strategy-11025566/",
-        "https://indiawest.com/2026-ai-reshapes-and-is-reshaping-america-and-the-world/"
-      ],
-      "sources": [
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "Oracle借債160億美元採購OpenAI晶片",
-      "score": 6,
-      "score_model": 5,
+      "event": "Oracle借鉅資採購OpenAI自研晶片",
+      "score": 1,
+      "score_model": 0,
       "breadth_bonus": 1,
       "recur_penalty": 0,
       "independent_outlets": 3,
@@ -1156,7 +1775,7 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "全球AI晶片交易，與印度製造無關",
+      "reason": "純海外AI晶片交易，與印度無關",
       "coherent": true,
       "size": 3,
       "max_crawled_at": "2026-12-30 21:30:21",
@@ -1177,9 +1796,9 @@
       ]
     },
     {
-      "event": "投資人將太空視為AI基礎設施延伸投資方向",
-      "score": 5,
-      "score_model": 5,
+      "event": "三星股價或因AI疑慮面臨26年來最差季度",
+      "score": 0,
+      "score_model": 0,
       "breadth_bonus": 0,
       "recur_penalty": 0,
       "independent_outlets": 1,
@@ -1187,171 +1806,18 @@
       "recur_flag": "",
       "recur_first_seen": "",
       "recur_days": 0,
-      "reason": "太空投資趨勢，非電子製造範疇",
+      "reason": "純股價表現，無製造業實質影響",
       "coherent": true,
-      "size": 2,
-      "max_crawled_at": "2026-12-30 23:30:46",
-      "titles": [
-        "Investors eye space as extension of AI infrastructure bets​ - The Economic Times",
-        "Investors eye space as extension of AI infrastructure bets​ - ET CIO"
-      ],
-      "urls": [
-        "https://m.economictimes.com/tech/artificial-intelligence/investors-eye-space-as-extension-of-ai-infrastructure-bets/articleshow/137168627.cms",
-        "https://cio.economictimes.indiatimes.com/news/data-center/investors-eye-space-as-extension-of-ai-infrastructure-bets/137169476"
-      ],
-      "sources": [
-        "india_electronics",
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "Infosys旗下网络安全业务估值达十亿美元",
-      "score": 5,
-      "score_model": 5,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "IT服務領域，非電子製造",
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 21:30:21",
-      "titles": [
-        "A billion-dollar cybersecurity business takes shape at Infosys"
-      ],
-      "urls": [
-        "https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html"
-      ],
-      "sources": [
-        "livemint"
-      ]
-    },
-    {
-      "event": "印度AI責任監管框架討論",
-      "score": 0,
-      "score_model": 0,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "AI政策辯論，無製造業連結",
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-31 01:30:34",
-      "titles": [
-        "Can India Make AI Companies Answer For Their Systems’ Mistakes? - Inc42"
-      ],
-      "urls": [
-        "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/"
-      ],
-      "sources": [
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "印度科技業2026年淨增員工降13.5%至2.57萬",
-      "score": 0,
-      "score_model": 0,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "IT人力市場趨勢，非製造/半導體",
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 14:30:30",
-      "titles": [
-        "Indias tech net additions fall 13.5 pc to 2.57 lakh in 2026; GCCs buck trend: Quess Corp"
-      ],
-      "urls": [
-        "https://www.livemint.com/technology/indias-tech-net-additions-fall-13-5-pc-to-2-57-lakh-in-2026-gccs-buck-trend-quess-corp-11798611214988.html"
-      ],
-      "sources": [
-        "livemint"
-      ]
-    },
-    {
-      "event": "微軟印度預言AI將如UPI般滲透中小企業",
-      "score": 0,
-      "score_model": 0,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "AI服務展望，無製造業連結",
-      "coherent": false,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 01:30:10",
-      "titles": [
-        "AI to reach India's small businesses in 2027 the way UPI did: Microsoft India President - ET Telecom"
-      ],
-      "urls": [
-        "https://telecom.economictimes.indiatimes.com/amp/news/internet/ai-to-reach-indias-small-businesses-in-2027-the-way-upi-did-microsoft-india-president/137138951"
-      ],
-      "sources": [
-        "india_electronics"
-      ]
-    },
-    {
-      "event": "BBBS獲TDB ₹50億方案支持太空AI影像處理",
-      "score": 0,
-      "score_model": 0,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "太空AI應用，非電子/半導體製造",
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2026-12-30 17:30:21",
-      "titles": [
-        "BBBS to process satellite imagery in space with AI; secures ₹50 crore under TDB scheme"
-      ],
-      "urls": [
-        "https://www.thehindubusinessline.com/info-tech/bbbs-to-process-satellite-imagery-in-space-with-ai-secures-50-crore-under-tdb-scheme/article71871999.ece"
-      ],
-      "sources": [
-        "hindubusinessline"
-      ]
-    },
-    {
-      "event": "Debjani Ghosh要求AI實驗室設監控限制",
-      "score": 0,
-      "score_model": 0,
-      "breadth_bonus": 0,
-      "recur_penalty": 0,
-      "independent_outlets": 1,
-      "mirror_urls": 0,
-      "recur_flag": "",
-      "recur_first_seen": "",
-      "recur_days": 0,
-      "reason": "AI治理倡議，無製造業連結",
-      "coherent": false,
       "size": 1,
       "max_crawled_at": "2026-12-30 13:30:45",
       "titles": [
-        "Frontier AI labs need clear limits on user monitoring, independent oversight: Debjani Ghosh"
+        "Samsung shares poised for worst quarter in 26 years on AI doubts"
       ],
       "urls": [
-        "https://www.livemint.com/technology/frontier-ai-labs-need-clear-limits-on-user-monitoring-independent-oversight-debjani-ghosh-11798607750883.html"
+        "https://www.moneycontrol.com/news/markets/global-markets/samsung-shares-poised-for-worst-quarter-in-26-years-on-ai-doubts-14113568.html"
       ],
       "sources": [
-        "livemint"
+        "moneycontrol"
       ]
     }
   ]
