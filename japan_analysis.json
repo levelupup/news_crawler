@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 03:15:00",
+  "generated": "2027-01-02 07:15:00",
   "window_days": 2,
   "sources": [
     "dempa",
@@ -10,19 +10,19 @@
     "nikkan",
     "nikkei_jp"
   ],
-  "input_titles": 58,
-  "events": 17,
+  "input_titles": 73,
+  "events": 23,
   "kana_residue_rows": 0,
   "timings_seconds": {
-    "stage1_cluster": 8.8,
-    "stage2_name_score": 30.8,
-    "total": 39.6
+    "stage1_cluster": 9.2,
+    "stage2_name_score": 38.9,
+    "total": 48.1
   },
   "stories": [
     {
-      "event": "日立、索尼等11社產官學組織培育半導體設計人才",
-      "score": 38,
-      "reason": "產官學聯手解決設計人才短缺，具體組織將運作",
+      "event": "日立、索尼等11家產官學組織培育半導體設計人才",
+      "score": 48,
+      "reason": "產官學聯手解決設計人才缺口，影響長期競爭力",
       "tags": [
         "半導體",
         "供應鏈"
@@ -41,9 +41,9 @@
       ]
     },
     {
-      "event": "美國通過中國車排除法，禁止生產並加徵關稅",
-      "score": 35,
-      "reason": "美國立法排除中國車，衝擊全球車用供應鏈",
+      "event": "美國通過排除中國車法案，禁止生產與進口",
+      "score": 45,
+      "reason": "美國立法排除中國車，衝擊日本車廠全球供應鏈佈局",
       "tags": [
         "車用電子",
         "電子政策"
@@ -65,12 +65,12 @@
       ]
     },
     {
-      "event": "廣島吳市從製鐵轉型為半導體裝置基地",
-      "score": 30,
-      "reason": "舊製鐵基地轉型為半導體裝置聚落",
+      "event": "廣島吳市轉型為半導體裝置製造基地",
+      "score": 42,
+      "reason": "舊製鐵廠轉型半導體裝置聚落，具區域供應鏈意義",
       "tags": [
         "半導體設備",
-        "供應鏈"
+        "擴產投資"
       ],
       "coherent": true,
       "size": 1,
@@ -86,9 +86,51 @@
       ]
     },
     {
-      "event": "豐田參戰，日本進入自動駕駛計程車元年",
-      "score": 30,
-      "reason": "豐田投入自動駕駛計程車，屬車用電子里程碑",
+      "event": "KDDI將堺液晶工廠轉用為資料中心",
+      "score": 40,
+      "reason": "既有廠房轉用資料中心，具體設施變更具產業意義",
+      "tags": [
+        "AI算力",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-02 04:00:54",
+      "titles": [
+        "堺、KDDIが液晶工場をデータセンターに転用 新産業生む基盤に 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOUC179S00X11C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "國產抗輻射MPU效能提升十倍並降低誤動作率",
+      "score": 38,
+      "reason": "衛星用抗輻射MPU國產化，屬特殊應用晶片突破",
+      "tags": [
+        "車用電子",
+        "半導體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 05:30:47",
+      "titles": [
+        "国産MPU性能10倍超、誤動作発生率1500年に1度…放射線に強い衛星の“頭脳”がすごい"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51238"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "豐田參戰，2027年成為日本自動駕駛計程車元年",
+      "score": 38,
+      "reason": "豐田投入自動駕駛計程車，屬車用電子應用里程碑",
       "tags": [
         "車用電子"
       ],
@@ -106,30 +148,9 @@
       ]
     },
     {
-      "event": "國產MPU效能提升逾10倍，耐輻射衛星處理器突破",
-      "score": 25,
-      "reason": "耐輻射MPU屬太空與車用電子關鍵技術",
-      "tags": [
-        "車用電子",
-        "防衛宇宙"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2027-01-01 05:30:47",
-      "titles": [
-        "国産MPU性能10倍超、誤動作発生率1500年に1度…放射線に強い衛星の“頭脳”がすごい"
-      ],
-      "urls": [
-        "https://newswitch.jp/p/51238"
-      ],
-      "sources": [
-        "newswitch"
-      ]
-    },
-    {
-      "event": "東京大學開發半導體成膜新技術，可覆蓋孔洞溝槽內壁",
-      "score": 22,
-      "reason": "學術層級成膜技術突破，屬前瞻研究階段",
+      "event": "東京大學開發半導體成膜新技術，可增厚孔溝內壁",
+      "score": 35,
+      "reason": "成大學成膜技術，屬學術研究階段尚未量產",
       "tags": [
         "半導體設備",
         "半導體材料"
@@ -148,49 +169,49 @@
       ]
     },
     {
-      "event": "NEC啟動AI員工運用中心，年度末目標千個AI數位員工",
-      "score": 22,
-      "reason": "NEC具體啟動AI員工營運中心並設量化目標",
+      "event": "產總研以碳奈米管負極材料提升鋰離子電池容量",
+      "score": 32,
+      "reason": "產總研電池負極材料技術突破，屬研發階段",
       "tags": [
-        "AI算力"
+        "電池"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2027-01-01 04:30:43",
+      "max_crawled_at": "2027-01-02 04:00:54",
       "titles": [
-        "NEC、AI社員237体を人が統治　運用センター「AIOC」始動　年度末1000体視野"
+        "リチウムイオン電池、容量向上にカーボンナノチューブ負極材 産総研 5:00"
       ],
       "urls": [
-        "https://dempa-digital.com/article/735460"
+        "https://www.nikkei.com/article/DGXZQOSG217YD0R21C26A2000000/"
       ],
       "sources": [
-        "dempa"
+        "nikkei_jp"
       ]
     },
     {
-      "event": "機器人產業以協業與技術創新開創成長新局",
-      "score": 20,
-      "reason": "機器人產業趨勢評論，無具體承諾事件",
+      "event": "甜甜圈機器人開發成功，資訊處理速度提升六倍",
+      "score": 30,
+      "reason": "新型環形機器人開發，屬研發階段技術展示",
       "tags": [
         "機器人"
       ],
       "coherent": true,
       "size": 1,
-      "max_crawled_at": "2027-01-01 05:30:47",
+      "max_crawled_at": "2027-01-02 06:00:18",
       "titles": [
-        "新たな成長局面、協業と技術革新を軸に進化する「ロボット業界」の行方"
+        "情報処理速度6倍…ドーナッツロボが開発、ヒト型ロボット頭脳チップの機能"
       ],
       "urls": [
-        "https://newswitch.jp/p/51255"
+        "https://newswitch.jp/p/51171"
       ],
       "sources": [
         "newswitch"
       ]
     },
     {
-      "event": "Key Technology與山葉合作自動化電路板檢測方案",
-      "score": 20,
-      "reason": "電路板檢測自動化方案，屬裝置應用層",
+      "event": "Key Site Technology與山葉共同提案基板檢查自動化",
+      "score": 28,
+      "reason": "基板檢查自動化方案，屬具體商業合作提案",
       "tags": [
         "電子零組件",
         "半導體設備"
@@ -209,8 +230,8 @@
       ]
     },
     {
-      "event": "2027年IT與電機市場展望：實體AI與半導體成焦點",
-      "score": 18,
+      "event": "2027年IT與電機市場展望：AI與實體AI成關鍵變數",
+      "score": 22,
       "reason": "年度市場展望預測，缺乏具體承諾事件",
       "tags": [
         "AI算力",
@@ -242,9 +263,108 @@
       ]
     },
     {
-      "event": "廢爐現場作為實體AI訓練場，期拓展至產業界",
+      "event": "日揮HD等完成薄膜太陽電池「Sheet工法」屋頂實證",
+      "score": 22,
+      "reason": "薄膜太陽電池施工實證，屬能源電子範疇",
+      "tags": [
+        "太陽能"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-02 06:00:18",
+      "titles": [
+        "施工面積5割増…屋根にフィルム型太陽電池、日揮HDなどが「シート工法」実証"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51256"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "機器人產業以協作與技術創新開創成長新局",
+      "score": 20,
+      "reason": "產業趨勢評論，無具體承諾事件",
+      "tags": [
+        "機器人"
+      ],
+      "coherent": false,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 05:30:47",
+      "titles": [
+        "新たな成長局面、協業と技術革新を軸に進化する「ロボット業界」の行方"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51255"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "IBM材料伊比den 28年設新物流據點",
+      "score": 20,
+      "reason": "IC載板大廠設物流節點，屬具體投資",
+      "tags": [
+        "電子零組件",
+        "擴產投資"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 06:00:45",
+      "titles": [
+        "敷地面積3.9万㎡…イビデン産業、28年に新物流拠点"
+      ],
+      "urls": [
+        "https://newswitch.jp/p/51169"
+      ],
+      "sources": [
+        "newswitch"
+      ]
+    },
+    {
+      "event": "愛普生社長表示AI相關元件需求不看衰",
       "score": 18,
-      "reason": "實體AI應用於廢爐，屬概念性試點階段",
+      "reason": "社長展望性發言，無具體訂單或投資事件",
+      "tags": [
+        "電子零組件"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-02 04:00:54",
+      "titles": [
+        "セイコーエプソンの吉田潤吉社長、AI関連素子需要「落ち込み考えず」 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOCC098ZA0Z01C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "NEC啟動AI員工運用中心，目標年底1000體",
+      "score": 18,
+      "reason": "AI軟體與平臺應用，非硬體製造",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "NEC、AI社員237体を人が統治　運用センター「AIOC」始動　年度末1000体視野"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735460"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "廢爐現場作為實體AI訓練場，期望推廣至產業界",
+      "score": 15,
+      "reason": "實體AI應用於除役場景，屬概念性構想階段",
       "tags": [
         "機器人"
       ],
@@ -262,14 +382,11 @@
       ]
     },
     {
-      "event": "電線需求受電網與資料中心撐起，業界設人才中心",
-      "score": 18,
-      "reason": "電線產業展望訪談，缺乏具體承諾事件",
-      "tags": [
-        "電子零組件",
-        "AI算力"
-      ],
-      "coherent": true,
+      "event": "電線工業會：電力網與資料中心支撐線材需求",
+      "score": 15,
+      "reason": "電線產業需求訪談，非電子零元件核心",
+      "tags": [],
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2027-01-01 04:30:43",
       "titles": [
@@ -283,9 +400,45 @@
       ]
     },
     {
-      "event": "SKY Perfect JSAT以自製觀測衛星瞄準防衛需求",
-      "score": 18,
-      "reason": "衛星事業瞄準防衛市場，屬商業策略調整",
+      "event": "松下HD社長表示將持續變革以恢復成長動能",
+      "score": 12,
+      "reason": "社長展望性談話，無具體投資或產品事件",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "パナソニックHD復活へ、みせるか底力 楠見社長「変わり続ける」 5:00"
+      ],
+      "urls": [
+        "https://www.nikkei.com/article/DGXZQOJE23BBT0T21C26A2000000/"
+      ],
+      "sources": [
+        "nikkei_jp"
+      ]
+    },
+    {
+      "event": "總務省擬提法案強化駭客「跳板」伺服器防制",
+      "score": 12,
+      "reason": "網路安全政策，非硬體或半導體範疇",
+      "tags": [],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 04:30:43",
+      "titles": [
+        "総務省、サイバー攻撃「踏み台」対策強化　通信情報で指令サーバー検知　27年通常国会へ法案提出視野"
+      ],
+      "urls": [
+        "https://dempa-digital.com/article/735470"
+      ],
+      "sources": [
+        "dempa"
+      ]
+    },
+    {
+      "event": "SKY PerfecTV!母公司聚焦自製觀測衛星防衛需求",
+      "score": 10,
+      "reason": "衛星防衛需求，無明確電子硬體細節",
       "tags": [
         "防衛宇宙"
       ],
@@ -303,51 +456,11 @@
       ]
     },
     {
-      "event": "松下HD社長楠見表示將持續變革求復甦",
-      "score": 15,
-      "reason": "社長訪談展望，無具體投資或產品承諾",
-      "tags": [
-        "顯示面板"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2027-01-01 04:30:43",
-      "titles": [
-        "パナソニックHD復活へ、みせるか底力 楠見社長「変わり続ける」 5:00"
-      ],
-      "urls": [
-        "https://www.nikkei.com/article/DGXZQOJE23BBT0T21C26A2000000/"
-      ],
-      "sources": [
-        "nikkei_jp"
-      ]
-    },
-    {
-      "event": "總務省強化駭客跳板對策，擬提法案入通常國會",
-      "score": 12,
-      "reason": "資安法規擬議階段，對電子產業直接影響有限",
-      "tags": [
-        "電子政策"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2027-01-01 04:30:43",
-      "titles": [
-        "総務省、サイバー攻撃「踏み台」対策強化　通信情報で指令サーバー検知　27年通常国会へ法案提出視野"
-      ],
-      "urls": [
-        "https://dempa-digital.com/article/735470"
-      ],
-      "sources": [
-        "dempa"
-      ]
-    },
-    {
-      "event": "日本照明工業會年頭所感：LED更新需求帶動產業",
-      "score": 0,
-      "reason": "年頭所感屬意見評論，無具體產業事件",
+      "event": "日本照明工業會會長：LED替換需求帶動成長",
+      "score": 5,
+      "reason": "年度感言，無具體事件或投資",
       "tags": [],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
       "max_crawled_at": "2027-01-01 04:30:43",
       "titles": [
@@ -361,21 +474,21 @@
       ]
     },
     {
-      "event": "伊比DEN產業2028年設新物流據點",
+      "event": "電波新聞社長新年感言談AI產業變革",
       "score": 0,
-      "reason": "物流基礎設施投資，非電子零元件核心事件",
+      "reason": "媒體社長個人感言，無具體產業事件",
       "tags": [],
-      "coherent": true,
+      "coherent": false,
       "size": 1,
-      "max_crawled_at": "2027-01-01 06:00:45",
+      "max_crawled_at": "2027-01-01 04:00:48",
       "titles": [
-        "敷地面積3.9万㎡…イビデン産業、28年に新物流拠点"
+        "【年頭所感】AIがもたらす産業変革、共創で新たな成長へ　電波新聞社社長・平山 勉"
       ],
       "urls": [
-        "https://newswitch.jp/p/51169"
+        "https://dempa-digital.com/article/735073"
       ],
       "sources": [
-        "newswitch"
+        "dempa"
       ]
     }
   ]
