@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 09:15:01",
+  "generated": "2027-01-02 21:15:01",
   "window_days": 2,
   "sources": [
     "businesskorea",
@@ -9,18 +9,18 @@
     "yonhap",
     "zdkorea"
   ],
-  "input_titles": 76,
-  "events": 11,
+  "input_titles": 98,
+  "events": 16,
   "timings_seconds": {
-    "stage1_cluster": 9.7,
-    "stage2_name_score": 21.1,
-    "total": 30.8
+    "stage1_cluster": 10.3,
+    "stage2_name_score": 31.0,
+    "total": 41.3
   },
   "stories": [
     {
       "event": "韓國去年出口近1.2兆美元，半導體成長208%",
       "score": 52,
-      "reason": "半導體出口創紀錄，反映記憶體榮景與出口結構",
+      "reason": "統計資料，非具體決策，但反映半導體出口規模",
       "tags": [
         "記憶體",
         "半導體",
@@ -73,9 +73,9 @@
       ]
     },
     {
-      "event": "CES 2027預覽：三星SK海力士拉斯維加斯半導體業務戰",
+      "event": "CES 2027前哨：三星SK海力士拉斯維加斯半導體行銷",
       "score": 42,
-      "reason": "CES預覽聚焦AI終端與半導體行銷，無具體投資",
+      "reason": "預覽多篇，涵蓋機器人、AI家電、晶片",
       "tags": [
         "半導體",
         "AI算力",
@@ -104,12 +104,11 @@
       ]
     },
     {
-      "event": "4兆元中期研發補助制度全面重整",
-      "score": 38,
-      "reason": "政府研發補助制度具體調整，影響中小裝置材料廠",
+      "event": "政府整頓4兆元中期研發補助，強化產業化銜接",
+      "score": 40,
+      "reason": "具體預算規模與制度調整，影響研發鏈",
       "tags": [
         "電子政策",
-        "半導體設備",
         "半導體材料"
       ],
       "coherent": true,
@@ -126,60 +125,104 @@
       ]
     },
     {
-      "event": "SK集團新年社演說聚焦AI全棧佈局",
-      "score": 28,
-      "reason": "集團新年演說，僅口頭提及投資方向",
+      "event": "記憶體超級週期轉折：DRAM漲勢趨緩、NAND價格反轉",
+      "score": 38,
+      "reason": "市場價格趨勢分析，非具體事件",
       "tags": [
-        "AI軟體",
-        "擴產投資"
+        "記憶體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-02 15:30:34",
+      "titles": [
+        "[Weekly IT Report] Memory Supercycle's Turning Point: DRAM Price Growth Slows While NAND Prices Reverse"
+      ],
+      "urls": [
+        "https://www.businesskorea.co.kr/news/articleView.html?idxno=285129"
+      ],
+      "sources": [
+        "businesskorea"
+      ]
+    },
+    {
+      "event": "SK海力士日本首場技術說明會吸引大量人才",
+      "score": 35,
+      "reason": "人才招募活動，非技術或產能里程碑",
+      "tags": [
+        "記憶體",
+        "半導體"
       ],
       "coherent": false,
-      "size": 11,
-      "max_crawled_at": "2027-01-01 12:30:48",
+      "size": 3,
+      "max_crawled_at": "2027-01-02 11:30:45",
       "titles": [
-        "[신년사] 최태원 SK 회장 \"AI 플라이휠 힘차게 돌릴 때…상득익창 지혜로 미래 만들자\"",
-        "AI 풀스택 승부수 던진 SK…최태원 \"성취를 새 성장동력으로\"",
-        "[신년사] 박정원 두산 회장 \"AI 시대 적기 투자·신속 결정으로 성장 기반 공고히하자\"",
-        "4대 그룹 총수 새해 화두는 'AI 전환·신사업 가속'…미래 주도권 총력전",
-        "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
-        "박정원 \"AI 시대, 두산에 기회\"…반도체·전자소재 역대 최대 투자",
-        "김성수 SK브로드밴드 사장 \"AI로 일하는 방식·사업 구조 혁신\"",
-        "SKT CEO sets AI transformation and commercialization as priorities",
-        "허진규 일진그룹 회장, 中 기술 추격 경고…\"AI 역량은 생존 조건\"",
+        "[현장] \"연봉높은 韓대기업 갈래요\" SK하이닉스 日 첫 기술세미나에 몰린 인재들 [한일 경제협력, 새로운 미래로②]",
+        "[한일 경제협력, 새로운 미래로①] 'AI 패권·저성장 파고' 함께 넘는다 &lt;뉴시스 2027 신년 특별기획&gt;",
+        "[현장] \"삼전·닉스 덕에 큰 수혜\"…日최대 반도체 전시회서 '시선 집중' [한일 경제협력, 새로운 미래로⑦]"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261214_0003908450",
+        "https://www.newsis.com/view/NISX20261224_0003922580",
+        "https://www.newsis.com/view/NISX20261211_0003905165"
+      ],
+      "sources": [
+        "newsis",
+        "newsis",
+        "newsis"
+      ]
+    },
+    {
+      "event": "美國實施資料中心獨立電價制度，加重電力成本",
+      "score": 30,
+      "reason": "美國電力政策影響海外資料中心佈局",
+      "tags": [
+        "AI算力",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-02 10:30:19",
+      "titles": [
+        "美 데이터센터 별도 전기요금제 시행…전력망 비용 부담 강화"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20270102083608"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "三星盧泰文就任韓國電子資訊通訊產業振興會會長",
+      "score": 28,
+      "reason": "產業協會人事任命，具政策影響力",
+      "tags": [
+        "電子政策",
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 3,
+      "max_crawled_at": "2027-01-02 18:30:07",
+      "titles": [
+        "노태문 삼성전자 사장,  전자정보통신산업진흥회 21대 회장 취임",
         "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임",
         "Samsung's Roh Tae-moon takes helm of Korea Electronics Association"
       ],
       "urls": [
-        "https://www.newsis.com/view/NISX20270101_0003932144",
-        "https://zdnet.co.kr/view/?no=20270101110435",
-        "https://www.newsis.com/view/NISX20270101_0003932097",
-        "https://www.newsis.com/view/NISX20261231_0003931684",
-        "https://zdnet.co.kr/view/?no=20270101103823",
-        "https://zdnet.co.kr/view/?no=20270101124127",
-        "https://zdnet.co.kr/view/?no=20270101110329",
-        "https://biz.chosun.com/en/en-it/2027/01/01/UGU7NUQ6DBCMXJDLPICE7VSIOE/",
-        "https://zdnet.co.kr/view/?no=20270101125320",
+        "https://www.newsis.com/view/NISX20270102_0003932784",
         "https://zdnet.co.kr/view/?no=20270101110407",
         "https://biz.chosun.com/en/en-it/2027/01/01/D4KKFKQBDVDPRA6RFFIJIWWVO4/"
       ],
       "sources": [
         "newsis",
         "zdkorea",
-        "newsis",
-        "newsis",
-        "zdkorea",
-        "zdkorea",
-        "zdkorea",
-        "chosunbiz",
-        "zdkorea",
-        "zdkorea",
         "chosunbiz"
       ]
     },
     {
-      "event": "韓國副總理宣佈啟動前沿AI開發",
-      "score": 22,
-      "reason": "政府AI政策宣示意向，尚無具體預算或法規",
+      "event": "韓國副總理宣佈啟動前沿AI開發計畫",
+      "score": 28,
+      "reason": "政策意向宣告，缺乏具體承諾",
       "tags": [
         "AI軟體",
         "電子政策"
@@ -201,9 +244,140 @@
       ]
     },
     {
-      "event": "Anthropic鉅額算力支出契約遭SEC第六次查詢",
+      "event": "SK集團新年社論聚焦AI全棧策略與新成長動能",
+      "score": 25,
+      "reason": "新年致詞，意向性宣告無具體承諾",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": false,
+      "size": 11,
+      "max_crawled_at": "2027-01-02 09:30:15",
+      "titles": [
+        "[신년사] 최태원 SK 회장 \"AI 플라이휠 힘차게 돌릴 때…상득익창 지혜로 미래 만들자\"",
+        "AI 풀스택 승부수 던진 SK…최태원 \"성취를 새 성장동력으로\"",
+        "[신년사] 박정원 두산 회장 \"AI 시대 적기 투자·신속 결정으로 성장 기반 공고히하자\"",
+        "곽노정 SK하이닉스 사장 \"AI 속도보다 우리 변화가 더 빨라야\"",
+        "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
+        "4대 그룹 총수 새해 화두는 'AI 전환·신사업 가속'…미래 주도권 총력전",
+        "박정원 \"AI 시대, 두산에 기회\"…반도체·전자소재 역대 최대 투자",
+        "[신년사]곽노정 SK하이닉스 사장 \"AI가 세상 바꾸는 속도보다 빠르게 변화해야\"",
+        "김성수 SK브로드밴드 사장 \"AI로 일하는 방식·사업 구조 혁신\"",
+        "허진규 일진그룹 회장, 中 기술 추격 경고…\"AI 역량은 생존 조건\"",
+        "SKT CEO sets AI transformation and commercialization as priorities"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20270101_0003932144",
+        "https://zdnet.co.kr/view/?no=20270101110435",
+        "https://www.newsis.com/view/NISX20270101_0003932097",
+        "https://zdnet.co.kr/view/?no=20270102084305",
+        "https://zdnet.co.kr/view/?no=20270101103823",
+        "https://www.newsis.com/view/NISX20261231_0003931684",
+        "https://zdnet.co.kr/view/?no=20270101124127",
+        "https://www.newsis.com/view/NISX20270102_0003932590",
+        "https://zdnet.co.kr/view/?no=20270101110329",
+        "https://zdnet.co.kr/view/?no=20270101125320",
+        "https://biz.chosun.com/en/en-it/2027/01/01/UGU7NUQ6DBCMXJDLPICE7VSIOE/"
+      ],
+      "sources": [
+        "newsis",
+        "zdkorea",
+        "newsis",
+        "zdkorea",
+        "zdkorea",
+        "newsis",
+        "zdkorea",
+        "newsis",
+        "zdkorea",
+        "zdkorea",
+        "chosunbiz"
+      ]
+    },
+    {
+      "event": "新年公共IT市場開放，AI與雲端轉換案接連啟動",
+      "score": 25,
+      "reason": "軟體與服務採購，非硬體製造事件",
+      "tags": [
+        "AI軟體"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 11:30:03",
+      "titles": [
+        "새해 공공 IT 시장 열린다…AI·클라우드 전환 사업 잇따라"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20270101082049"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "iPhone 20 Pro傳取消邊框，採用光折射技術",
+      "score": 22,
+      "reason": "消費性產品傳聞，非具體訂單或量產",
+      "tags": [
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-02 11:30:45",
+      "titles": [
+        "\"아이폰20 프로, 베젤 없앤다\"…화면 가장자리 빛 굴절 기술 주목"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20270102073955"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "危險有害製程匯入實體AI，新年起實證計畫",
+      "score": 22,
+      "reason": "政策方向性宣告，尚無具體規模",
+      "tags": [
+        "AI軟體",
+        "供應鏈"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-01 09:30:51",
+      "titles": [
+        "\"위험·유해 공정에 피지컬AI 투입\"…실증해 본다[새해 달라지는 것]"
+      ],
+      "urls": [
+        "https://www.newsis.com/view/NISX20261231_0003931275"
+      ],
+      "sources": [
+        "newsis"
+      ]
+    },
+    {
+      "event": "Galaxy S27 Ultra模型流出，後置相機設計大變",
+      "score": 20,
+      "reason": "消費產品外觀洩漏，非產業結構性事件",
+      "tags": [
+        "顯示面板"
+      ],
+      "coherent": true,
+      "size": 1,
+      "max_crawled_at": "2027-01-02 10:30:19",
+      "titles": [
+        "갤럭시S27 울트라·프로 모형 유출…확 달라진 후면 카메라 눈길"
+      ],
+      "urls": [
+        "https://zdnet.co.kr/view/?no=20270102080049"
+      ],
+      "sources": [
+        "zdkorea"
+      ]
+    },
+    {
+      "event": "Anthropic鉅額運算支出契約遭美SEC第六次查詢",
       "score": 18,
-      "reason": "海外AI企業算力契約，對韓產業間接影響",
+      "reason": "美國AI公司事件，對韓產業間接影響",
       "tags": [
         "AI算力"
       ],
@@ -221,73 +395,8 @@
       ]
     },
     {
-      "event": "SK海力士日本首場技術說明會吸引人才",
-      "score": 15,
-      "reason": "人才招募活動，對產業結構影響有限",
-      "tags": [
-        "記憶體",
-        "供應鏈"
-      ],
-      "coherent": false,
-      "size": 2,
-      "max_crawled_at": "2027-01-01 08:30:06",
-      "titles": [
-        "[현장] \"연봉높은 韓대기업 갈래요\" SK하이닉스 日 첫 기술세미나에 몰린 인재들 [한일 경제협력, 새로운 미래로②]",
-        "[한일 경제협력, 새로운 미래로①] 'AI 패권·저성장 파고' 함께 넘는다 &lt;뉴시스 2027 신년 특별기획&gt;"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261214_0003908450",
-        "https://www.newsis.com/view/NISX20261224_0003922580"
-      ],
-      "sources": [
-        "newsis",
-        "newsis"
-      ]
-    },
-    {
-      "event": "危險有害製程匯入實體AI實證計畫上路",
-      "score": 15,
-      "reason": "政策實證計畫，對製造現場影響尚屬初期",
-      "tags": [
-        "電子政策",
-        "AI軟體"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2027-01-01 09:30:51",
-      "titles": [
-        "\"위험·유해 공정에 피지컬AI 투입\"…실증해 본다[새해 달라지는 것]"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261231_0003931275"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "現代摩比斯與HL萬達於CES競逐機器人新業務",
+      "event": "韓國設施因裝置老舊與資安薄弱暴露於網路攻擊",
       "score": 12,
-      "reason": "車用零元件廠跨入機器人，規模尚小",
-      "tags": [
-        "供應鏈"
-      ],
-      "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2027-01-02 05:00:19",
-      "titles": [
-        "로봇으로 맞붙는 車부품사들…현대모비스·HL만도, CES서 새 먹거리 경쟁"
-      ],
-      "urls": [
-        "https://www.newsis.com/view/NISX20261231_0003931476"
-      ],
-      "sources": [
-        "newsis"
-      ]
-    },
-    {
-      "event": "老舊裝置與資安漏洞使韓國設施暴露風險",
-      "score": 10,
       "reason": "資安風險報導，無具體產業決策",
       "tags": [
         "供應鏈"
@@ -306,22 +415,31 @@
       ]
     },
     {
-      "event": "小米人形機器人工廠連續20小時折箱成功",
-      "score": 5,
-      "reason": "中國企業機器人展示，與韓產業鏈關聯低",
+      "event": "金融AI代理內部管控與支付標準化啟動",
+      "score": 8,
+      "reason": "軟體與內部管控，無硬體製造關聯",
       "tags": [
         "AI軟體"
       ],
       "coherent": true,
-      "size": 1,
-      "max_crawled_at": "2027-01-01 12:30:48",
+      "size": 4,
+      "max_crawled_at": "2027-01-01 10:30:14",
       "titles": [
-        "샤오미 휴머노이드 로봇, 공장서 20시간 동안 박스 3294개 접기 성공"
+        "AI 에이전트 '블랙박스' 연다…신정원, 판단 근거 데이터 표준화 착수",
+        "[카드뉴스] AI에이전트 결제, 이런 사고 막는다",
+        "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+        "프롬프트 공격부터 킬스위치까지…금융사 AI 내부통제 청사진 꺼냈다"
       ],
       "urls": [
-        "https://zdnet.co.kr/view/?no=20270101095321"
+        "https://zdnet.co.kr/view/?no=20270101080344",
+        "https://zdnet.co.kr/view/?no=20270101084300",
+        "https://zdnet.co.kr/view/?no=20270101073504",
+        "https://zdnet.co.kr/view/?no=20261230114148"
       ],
       "sources": [
+        "zdkorea",
+        "zdkorea",
+        "zdkorea",
         "zdkorea"
       ]
     }
